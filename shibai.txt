@@ -1,6 +1,6 @@
-TVBox 抓取失败接口报告  20261128_192642
+TVBox 抓取失败接口报告  20261129_193719
 ==============================================================
-失败接口数: 17 / 总数: 102
+失败接口数: 18 / 总数: 102
 ==============================================================
 
 [1] X4更新专用接口
@@ -70,22 +70,30 @@ TVBox 抓取失败接口报告  20261128_192642
     尝试过的源 (1 个):
       - http://rihou.vip:55/天天开心
 
-[14] 酷喵看了么
+[14] 潇洒
+    状态: FAILED
+    尝试过的源 (4 个):
+      - https://9877.kstore.space/sun.json
+      - https://9877.kstore.space/one.json
+      - https://9877.kstore.space/ONE/one.json
+      - https://9877.kstore.space/AnotherD/api.json
+
+[15] 酷喵看了么
     状态: FAILED
     尝试过的源 (1 个):
       - https://wp.kayyw.com/f/9lvgIR/kanlema.txt
 
-[15] 澜露
+[16] 澜露
     状态: FAILED
     尝试过的源 (1 个):
       - https://gitee.com/hulanlu/04/raw/master/lanlu.json
 
-[16] 蜀山
+[17] 蜀山
     状态: FAILED
     尝试过的源 (1 个):
       - https://raw.githubusercontent.com/tianjitop/xiaosa/main/sun.json
 
-[17] 兔小贝
+[18] 兔小贝
     状态: FAILED
     尝试过的源 (1 个):
       - https://raw.githubusercontent.com/lubin776/0/refs/heads/main/tvbox/b1.json
