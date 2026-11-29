@@ -3,99 +3,115 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="注意事项" tvg-logo="https://cdn.jsdelivr.net/gh/iptvorganization/first/notice.jpg" group-title="注意事项",注意事项
 https://cdn.jsdelivr.net/gh/iptvorganization/first/group.ts
-#EXTINF:-1 tvg-name="白俄超 鲍里索夫巴特 vs 伊斯洛奇" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/e7475cfacb0bebd6ab81ae3f09efdb28.png" group-title="足球",白俄超 鲍里索夫巴特 vs 伊斯洛奇
-http://47.100.99.38:28989/football/8331962
-#EXTINF:-1 tvg-name="白俄超 博布鲁伊斯克 vs ML麦克斯林" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/e7475cfacb0bebd6ab81ae3f09efdb28.png" group-title="足球",白俄超 博布鲁伊斯克 vs ML麦克斯林
-http://47.100.99.38:28989/football/8331963
-#EXTINF:-1 tvg-name="白俄超 纳夫坦诺瓦洛克 vs 明斯克迪纳摩" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/e7475cfacb0bebd6ab81ae3f09efdb28.png" group-title="足球",白俄超 纳夫坦诺瓦洛克 vs 明斯克迪纳摩
-http://47.100.99.38:28989/football/8331965
-#EXTINF:-1 tvg-name="白俄超 维捷布斯克 vs 捷尔任斯克兵工厂" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/e7475cfacb0bebd6ab81ae3f09efdb28.png" group-title="足球",白俄超 维捷布斯克 vs 捷尔任斯克兵工厂
-http://47.100.99.38:28989/football/8331968
-#EXTINF:-1 tvg-name="意青联甲 AC米兰U20 vs 莱切U20" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/b0ee786578f1e9c7c648c9536197b452.png" group-title="足球",意青联甲 AC米兰U20 vs 莱切U20
-http://47.100.99.38:28989/football/8415088
-#EXTINF:-1 tvg-name="罗乙 蒂米什瓦拉 vs 奥拉迪亚" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/484e577e79960be6becc45ab3dd12ae3.png" group-title="足球",罗乙 蒂米什瓦拉 vs 奥拉迪亚
-http://47.100.99.38:28989/football/8445559
-#EXTINF:-1 tvg-name="越南甲 同塔 vs 贝卡麦克斯" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/0edff1472edca4aeeec7534f0bceb230.png" group-title="足球",越南甲 同塔 vs 贝卡麦克斯
-http://47.100.99.38:28989/football/8499717
-#EXTINF:-1 tvg-name="爱沙乙 塔林FC vs 土勒维克" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/dde44558274f5fa146c8856817409989.png" group-title="足球",爱沙乙 塔林FC vs 土勒维克
-http://47.100.99.38:28989/football/8552205
-#EXTINF:-1 tvg-name="爱沙甲 库雷撒勒 vs 维米斯" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/c9c624c99f42be9d4c4f39a4477f02f4.png" group-title="足球",爱沙甲 库雷撒勒 vs 维米斯
-http://47.100.99.38:28989/football/8552208
-#EXTINF:-1 tvg-name="乌克甲 普里卡帕亚 vs 库利基夫" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/08da9e783b17c27bf0bf454ad318b9f6.png" group-title="足球",乌克甲 普里卡帕亚 vs 库利基夫
-http://47.100.99.38:28989/football/8435901
-#EXTINF:-1 tvg-name="土甲 班德尔马体育 vs 贝特曼" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/d09a3b1ab92ce378a5277b79a98dac59.png" group-title="足球",土甲 班德尔马体育 vs 贝特曼
-http://47.100.99.38:28989/football/8428650
-#EXTINF:-1 tvg-name="土甲 锡瓦斯 vs 波德鲁姆" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/d09a3b1ab92ce378a5277b79a98dac59.png" group-title="足球",土甲 锡瓦斯 vs 波德鲁姆
-http://47.100.99.38:28989/football/8428656
-#EXTINF:-1 tvg-name="保甲 普罗夫迪夫火车头 vs 华纳斯巴达" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/38c435a724b4ab69e11ed2b65ed923bb.png" group-title="足球",保甲 普罗夫迪夫火车头 vs 华纳斯巴达
-http://47.100.99.38:28989/football/8397605
-#EXTINF:-1 tvg-name="葡甲 阿维什镇 vs 雷克索斯" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/a725e20ce8fe99d067b01c91abd88e43.png" group-title="足球",葡甲 阿维什镇 vs 雷克索斯
-http://47.100.99.38:28989/football/8422326
-#EXTINF:-1 tvg-name="菲律甲 达沃鹰 vs 马尼拉挖掘者" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/d6e6a60bf5b3c6792d23655c8623ed19.png" group-title="足球",菲律甲 达沃鹰 vs 马尼拉挖掘者
-http://47.100.99.38:28989/football/8502714
-#EXTINF:-1 tvg-name="乌克乙 普迪亚 vs 特诺皮尔B队" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/2f03c19714a5bb4559b7e633dfb62604.png" group-title="足球",乌克乙 普迪亚 vs 特诺皮尔B队
-http://47.100.99.38:28989/football/8443347
-#EXTINF:-1 tvg-name="乌克超 基辅迪纳摩 vs 敖德萨黑海人" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/9422aa91b72373c4d69f6dcf477aceb2.png" group-title="足球",乌克超 基辅迪纳摩 vs 敖德萨黑海人
-http://47.100.99.38:28989/football/8414120
-#EXTINF:-1 tvg-name="乌克超 奥博隆 vs 索尔亚" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/9422aa91b72373c4d69f6dcf477aceb2.png" group-title="足球",乌克超 奥博隆 vs 索尔亚
-http://47.100.99.38:28989/football/8414126
-#EXTINF:-1 tvg-name="国际友谊 拉脱维亚女足 vs 立陶宛女足" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/4e7c9460ee862d47c2ce6debfef6aace.png" group-title="足球",国际友谊 拉脱维亚女足 vs 立陶宛女足
-http://47.100.99.38:28989/football/8555344
-#EXTINF:-1 tvg-name="波兰丙 莱茨纳 vs 斯威特什切青" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/a0371cae016f535937b347bcea8f3432.png" group-title="足球",波兰丙 莱茨纳 vs 斯威特什切青
-http://47.100.99.38:28989/football/8435580
-#EXTINF:-1 tvg-name="越南联 胡志明市公安 vs 嘉莱黄英" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/0402fbeb5c375de21ee74f868d2b5f0b.png" group-title="足球",越南联 胡志明市公安 vs 嘉莱黄英
-http://47.100.99.38:28989/football/8496198
-#EXTINF:-1 tvg-name="越南联 北宁 vs 岘港" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/0402fbeb5c375de21ee74f868d2b5f0b.png" group-title="足球",越南联 北宁 vs 岘港
-http://47.100.99.38:28989/football/8496199
-#EXTINF:-1 tvg-name="泰甲 猜那犀鸟 vs 庄他武里" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/d2f9575cacf67f4141fc8dc62f311696.png" group-title="足球",泰甲 猜那犀鸟 vs 庄他武里
-http://47.100.99.38:28989/football/8446687
-#EXTINF:-1 tvg-name="俄超 喀山红宝石 vs 阿克隆陶里亚蒂" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/d4d461679eedfed50374d47d84431ef3.png" group-title="足球",俄超 喀山红宝石 vs 阿克隆陶里亚蒂
-http://47.100.99.38:28989/football/8408195
-#EXTINF:-1 tvg-name="越南甲 广宁 vs 胡志明市" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/0edff1472edca4aeeec7534f0bceb230.png" group-title="足球",越南甲 广宁 vs 胡志明市
-http://47.100.99.38:28989/football/8499718
-#EXTINF:-1 tvg-name="越南甲 归仁联 vs 庆和烟草" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/0edff1472edca4aeeec7534f0bceb230.png" group-title="足球",越南甲 归仁联 vs 庆和烟草
-http://47.100.99.38:28989/football/8499719
-#EXTINF:-1 tvg-name="泰超 北大年府 vs 清莱联" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/568f4b544f3d286be88ecffebb132726.png" group-title="足球",泰超 北大年府 vs 清莱联
-http://47.100.99.38:28989/football/8499774
-#EXTINF:-1 tvg-name="乌兹超 费尔干纳石油工人 vs 萨马尔罕迪纳摩" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/1cf230cafec68bdffd2f7e87d9f6f511.png" group-title="足球",乌兹超 费尔干纳石油工人 vs 萨马尔罕迪纳摩
-http://47.100.99.38:28989/football/8313340
-#EXTINF:-1 tvg-name="乌兹超 克孜勒库姆 vs 塔什干棉农" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/1cf230cafec68bdffd2f7e87d9f6f511.png" group-title="足球",乌兹超 克孜勒库姆 vs 塔什干棉农
-http://47.100.99.38:28989/football/8313342
-#EXTINF:-1 tvg-name="虔超 兴国队 vs 会昌队" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/675d24e0ea4ddc79f6a22d1e1112aed3.png" group-title="足球",虔超 兴国队 vs 会昌队
-http://47.100.99.38:28989/football/8551061
-#EXTINF:-1 tvg-name="虔超 赣州经开区队 vs 定南队" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/675d24e0ea4ddc79f6a22d1e1112aed3.png" group-title="足球",虔超 赣州经开区队 vs 定南队
-http://47.100.99.38:28989/football/8551063
-#EXTINF:-1 tvg-name="泰甲 孔敬联 vs 泰国农业大学" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/d2f9575cacf67f4141fc8dc62f311696.png" group-title="足球",泰甲 孔敬联 vs 泰国农业大学
-http://47.100.99.38:28989/football/8446688
-#EXTINF:-1 tvg-name="新加坡联 马里士他卡沙 vs 后港联队" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/f673935d115d19fd412bcedf9ac3f936.png" group-title="足球",新加坡联 马里士他卡沙 vs 后港联队
-http://47.100.99.38:28989/football/8447015
-#EXTINF:-1 tvg-name="琼超 儋州队 vs 海口队" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/f7fbd1b1ec90176d9fcbe3e264061234.png" group-title="足球",琼超 儋州队 vs 海口队
-http://47.100.99.38:28989/football/8526759
-#EXTINF:-1 tvg-name="中台P联 桃园领航猿 vs 洋基工程" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/b/a34782960f358bd99e9f18bc9c59439a.png" group-title="篮球",中台P联 桃园领航猿 vs 洋基工程
-http://47.100.99.38:28989/basketball/8555720
-#EXTINF:-1 tvg-name="土篮甲 奥尔曼安卡拉 vs 科斯欧仁" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/b/623029cda90fa2de8075af6292367ac6.png" group-title="篮球",土篮甲 奥尔曼安卡拉 vs 科斯欧仁
-http://47.100.99.38:28989/basketball/8463601
-#EXTINF:-1 tvg-name="乌女超 基辅女篮 vs 布迪维尔尼克女篮" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/b/be5863d2aa29c9e273e8d10016d96184.png" group-title="篮球",乌女超 基辅女篮 vs 布迪维尔尼克女篮
-http://47.100.99.38:28989/basketball/8556647
-#EXTINF:-1 tvg-name="亚杯预 阿联酋 vs 斯里兰卡" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/b/0c63831895108e1ae23fd7ef8401f139.png" group-title="篮球",亚杯预 阿联酋 vs 斯里兰卡
-http://47.100.99.38:28989/basketball/8512881
-#EXTINF:-1 tvg-name="中NBL 长沙勇胜 vs 香港金牛" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/b/89c4ae7c1e21e4219149a70f6faab848.jpg" group-title="篮球",中NBL 长沙勇胜 vs 香港金牛
-http://47.100.99.38:28989/basketball/8551894
-#EXTINF:-1 tvg-name="WCBA 四川远达美乐女篮 vs 江苏南钢女篮" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/b/e81a1f1ea712803cd465de7a3cca09f6.png" group-title="篮球",WCBA 四川远达美乐女篮 vs 江苏南钢女篮
-http://47.100.99.38:28989/basketball/8545967
-#EXTINF:-1 tvg-name="WCBA 山西竹叶青酒女篮 vs 上海浦发银行女篮" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/b/e81a1f1ea712803cd465de7a3cca09f6.png" group-title="篮球",WCBA 山西竹叶青酒女篮 vs 上海浦发银行女篮
-http://47.100.99.38:28989/basketball/8545968
-#EXTINF:-1 tvg-name="WCBA 武汉盛帆黄鹤女篮 vs 石家庄英励女篮" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/b/e81a1f1ea712803cd465de7a3cca09f6.png" group-title="篮球",WCBA 武汉盛帆黄鹤女篮 vs 石家庄英励女篮
-http://47.100.99.38:28989/basketball/8545969
-#EXTINF:-1 tvg-name="EPL东南亚 Direborn vs RE" tvg-logo="https://esports-cdn.namitiyu.com/dota/tournament/Fvaw7gQVHoKO8ZYuau0LVCpWuqSW" group-title="电竞",EPL东南亚 Direborn vs RE
-http://47.100.99.38:28989/esport/28238
-#EXTINF:-1 tvg-name="CCT 2026 欧洲 FRZ.R vs Leo" tvg-logo="https://esports-cdn.namitiyu.com/csgo/tournament/Fs-yd9Sc_qvK3sujzIoBmsQv8kTw" group-title="电竞",CCT 2026 欧洲 FRZ.R vs Leo
-http://47.100.99.38:28989/esport/28555
-#EXTINF:-1 tvg-name="洲际争霸赛 MKL vs KPL" tvg-logo="https://esports-cdn.namitiyu.com/kog/tournament/1b5cf2f6b6b945cc98db499ff7a4fcfb.png" group-title="电竞",洲际争霸赛 MKL vs KPL
-http://47.100.99.38:28989/esport/28432
-#EXTINF:-1 tvg-name="新加坡Major Liquid vs Eternal Fire" tvg-logo="https://esports-cdn.namitiyu.com/csgo/tournament/FiJ_kg7kGgEqQi-nmYH6hn14pdl9" group-title="电竞",新加坡Major Liquid vs Eternal Fire
-http://47.100.99.38:28989/esport/28590
-#EXTINF:-1 tvg-name="BLAST擂台赛 Yandex vs Liquid" tvg-logo="https://esports-cdn.namitiyu.com/dota/tournament/Fk_qy6pyeTod5RnnP_BNS_Yg-Xri" group-title="电竞",BLAST擂台赛 Yandex vs Liquid
-http://47.100.99.38:28989/esport/28131
-#EXTINF:-1 tvg-name="老乡杯 苏大强 vs 浙江还是老的辣" tvg-logo="https://esports-cdn.namitiyu.com/kog/tournament/FoqKM2buXude9WicgZePrETLXZZC" group-title="电竞",老乡杯 苏大强 vs 浙江还是老的辣
-http://47.100.99.38:28989/esport/28558
+#EXTINF:-1 tvg-name="白俄超 格罗德诺 vs 戈梅利" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/e7475cfacb0bebd6ab81ae3f09efdb28.png" group-title="足球",白俄超 格罗德诺 vs 戈梅利
+http://47.100.99.38:28989/football/8331966
+#EXTINF:-1 tvg-name="白俄超 斯拉维亚莫兹里 vs 布列斯特迪纳摩" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/e7475cfacb0bebd6ab81ae3f09efdb28.png" group-title="足球",白俄超 斯拉维亚莫兹里 vs 布列斯特迪纳摩
+http://47.100.99.38:28989/football/8331967
+#EXTINF:-1 tvg-name="意青联甲 萨索洛U20 vs 国际米兰U20" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/b0ee786578f1e9c7c648c9536197b452.png" group-title="足球",意青联甲 萨索洛U20 vs 国际米兰U20
+http://47.100.99.38:28989/football/8415097
+#EXTINF:-1 tvg-name="乌克青 基辅迪纳摩青年队 vs 敖德萨黑海人青年队" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/bac4af61758b34720dab210cc4d65c10.png" group-title="足球",乌克青 基辅迪纳摩青年队 vs 敖德萨黑海人青年队
+http://47.100.99.38:28989/football/8456784
+#EXTINF:-1 tvg-name="俄超 奥伦堡 vs 莫斯科罗迪纳" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/d4d461679eedfed50374d47d84431ef3.png" group-title="足球",俄超 奥伦堡 vs 莫斯科罗迪纳
+http://47.100.99.38:28989/football/8408198
+#EXTINF:-1 tvg-name="中台联 南市台钢 vs 新北航源" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/cdfdbf3496e387c1d4166da2ad4fbd1a.png" group-title="足球",中台联 南市台钢 vs 新北航源
+http://47.100.99.38:28989/football/8504859
+#EXTINF:-1 tvg-name="土超 乔鲁姆 vs 科贾埃利体育" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/88c3b85732ee112ba91f7868272d1aa1.png" group-title="足球",土超 乔鲁姆 vs 科贾埃利体育
+http://47.100.99.38:28989/football/8426235
+#EXTINF:-1 tvg-name="土甲 彭迪克体育 vs 厄德尔" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/d09a3b1ab92ce378a5277b79a98dac59.png" group-title="足球",土甲 彭迪克体育 vs 厄德尔
+http://47.100.99.38:28989/football/8428654
+#EXTINF:-1 tvg-name="俄甲 列宁格勒人 vs 乌里扬诺夫斯克伏尔加" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/c3ca567177713d1924f670d62e5f9da9.png" group-title="足球",俄甲 列宁格勒人 vs 乌里扬诺夫斯克伏尔加
+http://47.100.99.38:28989/football/8421056
+#EXTINF:-1 tvg-name="俄甲 韦莱斯 vs 乌法" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/c3ca567177713d1924f670d62e5f9da9.png" group-title="足球",俄甲 韦莱斯 vs 乌法
+http://47.100.99.38:28989/football/8421063
+#EXTINF:-1 tvg-name="葡甲 佩纳菲尔 vs 本菲卡B队" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/a725e20ce8fe99d067b01c91abd88e43.png" group-title="足球",葡甲 佩纳菲尔 vs 本菲卡B队
+http://47.100.99.38:28989/football/8422331
+#EXTINF:-1 tvg-name="菲律甲 曼迪奥拉 vs 菲律宾陆军" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/d6e6a60bf5b3c6792d23655c8623ed19.png" group-title="足球",菲律甲 曼迪奥拉 vs 菲律宾陆军
+http://47.100.99.38:28989/football/8502715
+#EXTINF:-1 tvg-name="乌兹超 安集延 vs 缔造者" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/1cf230cafec68bdffd2f7e87d9f6f511.png" group-title="足球",乌兹超 安集延 vs 缔造者
+http://47.100.99.38:28989/football/8313336
+#EXTINF:-1 tvg-name="乌兹超 纳萨夫 vs 阿尔马雷克" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/1cf230cafec68bdffd2f7e87d9f6f511.png" group-title="足球",乌兹超 纳萨夫 vs 阿尔马雷克
+http://47.100.99.38:28989/football/8313339
+#EXTINF:-1 tvg-name="乌克超 杜纳伊夫齐 vs LNZ切尔卡瑟" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/9422aa91b72373c4d69f6dcf477aceb2.png" group-title="足球",乌克超 杜纳伊夫齐 vs LNZ切尔卡瑟
+http://47.100.99.38:28989/football/8414121
+#EXTINF:-1 tvg-name="中台联 台中磐石 vs 高雄先锋" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/cdfdbf3496e387c1d4166da2ad4fbd1a.png" group-title="足球",中台联 台中磐石 vs 高雄先锋
+http://47.100.99.38:28989/football/8504860
+#EXTINF:-1 tvg-name="乌克乙 斯卡拉斯特里 vs 布拉茨拉夫文尼察" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/2f03c19714a5bb4559b7e633dfb62604.png" group-title="足球",乌克乙 斯卡拉斯特里 vs 布拉茨拉夫文尼察
+http://47.100.99.38:28989/football/8445257
+#EXTINF:-1 tvg-name="波兰丙 胡尼克拉科夫 vs 桑德克亚" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/a0371cae016f535937b347bcea8f3432.png" group-title="足球",波兰丙 胡尼克拉科夫 vs 桑德克亚
+http://47.100.99.38:28989/football/8435578
+#EXTINF:-1 tvg-name="葡乙 路勒坦诺 vs 奥利维伦斯" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/1eeed5cc6cb5d265da8998024bedcb13.png" group-title="足球",葡乙 路勒坦诺 vs 奥利维伦斯
+http://47.100.99.38:28989/football/8506039
+#EXTINF:-1 tvg-name="越南联 海防 vs 越电信体工" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/0402fbeb5c375de21ee74f868d2b5f0b.png" group-title="足球",越南联 海防 vs 越电信体工
+http://47.100.99.38:28989/football/8496202
+#EXTINF:-1 tvg-name="泰甲 呵叻府 vs TPF程逸府" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/d2f9575cacf67f4141fc8dc62f311696.png" group-title="足球",泰甲 呵叻府 vs TPF程逸府
+http://47.100.99.38:28989/football/8446691
+#EXTINF:-1 tvg-name="泰甲 帕府联合 vs 玛哈沙拉堪联" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/d2f9575cacf67f4141fc8dc62f311696.png" group-title="足球",泰甲 帕府联合 vs 玛哈沙拉堪联
+http://47.100.99.38:28989/football/8446692
+#EXTINF:-1 tvg-name="中冠 江苏常晋 vs 浙江俱乐部U20" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/2dab9bf127c0542fd6937a781ae85624.png" group-title="足球",中冠 江苏常晋 vs 浙江俱乐部U20
+http://47.100.99.38:28989/football/8548770
+#EXTINF:-1 tvg-name="泰超 素可泰 vs 曼谷联" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/568f4b544f3d286be88ecffebb132726.png" group-title="足球",泰超 素可泰 vs 曼谷联
+http://47.100.99.38:28989/football/8499773
+#EXTINF:-1 tvg-name="乌兹超 索格迪纳吉扎克 vs 纳曼干新春" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/1cf230cafec68bdffd2f7e87d9f6f511.png" group-title="足球",乌兹超 索格迪纳吉扎克 vs 纳曼干新春
+http://47.100.99.38:28989/football/8313341
+#EXTINF:-1 tvg-name="荷甲 海牙 vs 乌德勒支" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/280e7df640872c99064a56a3361450a9.png" group-title="足球",荷甲 海牙 vs 乌德勒支
+http://47.100.99.38:28989/football/8395703
+#EXTINF:-1 tvg-name="虔超 宁都队 vs 章贡队" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/675d24e0ea4ddc79f6a22d1e1112aed3.png" group-title="足球",虔超 宁都队 vs 章贡队
+http://47.100.99.38:28989/football/8551062
+#EXTINF:-1 tvg-name="意丙 阿尔齐尼亚诺 vs 特伦托" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/ed94e6389456957de772c629b5338ac9.png" group-title="足球",意丙 阿尔齐尼亚诺 vs 特伦托
+http://47.100.99.38:28989/football/8451527
+#EXTINF:-1 tvg-name="意丙 斯佩齐亚 vs 皮内托" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/ed94e6389456957de772c629b5338ac9.png" group-title="足球",意丙 斯佩齐亚 vs 皮内托
+http://47.100.99.38:28989/football/8451917
+#EXTINF:-1 tvg-name="意甲 乌迪内斯 vs 佛罗伦萨" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/9fb71d5c81624eed8c9a3cfa301fc19a.png" group-title="足球",意甲 乌迪内斯 vs 佛罗伦萨
+http://47.100.99.38:28989/football/8392229
+#EXTINF:-1 tvg-name="意丙 巴勒塔 vs 国际米兰U23" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/ed94e6389456957de772c629b5338ac9.png" group-title="足球",意丙 巴勒塔 vs 国际米兰U23
+http://47.100.99.38:28989/football/8452292
+#EXTINF:-1 tvg-name="印度超 FC果阿 vs 喀拉拉爆破手" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/05ea1c39d93c06d82aca0c3b95f8b49c.png" group-title="足球",印度超 FC果阿 vs 喀拉拉爆破手
+http://47.100.99.38:28989/football/8523157
+#EXTINF:-1 tvg-name="乌克乙 鲁赫利沃夫 vs 维尔克希夫策" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/2f03c19714a5bb4559b7e633dfb62604.png" group-title="足球",乌克乙 鲁赫利沃夫 vs 维尔克希夫策
+http://47.100.99.38:28989/football/8443349
+#EXTINF:-1 tvg-name="泰甲 芒黎联合 vs 沙敦府" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/d2f9575cacf67f4141fc8dc62f311696.png" group-title="足球",泰甲 芒黎联合 vs 沙敦府
+http://47.100.99.38:28989/football/8446693
+#EXTINF:-1 tvg-name="新加坡联 幼狮队 vs 狮城水手" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/f673935d115d19fd412bcedf9ac3f936.png" group-title="足球",新加坡联 幼狮队 vs 狮城水手
+http://47.100.99.38:28989/football/8447016
+#EXTINF:-1 tvg-name="新加坡联 淡滨尼流浪者 vs FC裕廊" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/f673935d115d19fd412bcedf9ac3f936.png" group-title="足球",新加坡联 淡滨尼流浪者 vs FC裕廊
+http://47.100.99.38:28989/football/8447017
+#EXTINF:-1 tvg-name="泰超 大城联 vs 罗勇" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/568f4b544f3d286be88ecffebb132726.png" group-title="足球",泰超 大城联 vs 罗勇
+http://47.100.99.38:28989/football/8499775
+#EXTINF:-1 tvg-name="琼超 昌江队 vs 三沙队" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/f7fbd1b1ec90176d9fcbe3e264061234.png" group-title="足球",琼超 昌江队 vs 三沙队
+http://47.100.99.38:28989/football/8526766
+#EXTINF:-1 tvg-name="湘超 长沙队 vs 永州队" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/834e10b45600efafd34eb9973c58534b.png" group-title="足球",湘超 长沙队 vs 永州队
+http://47.100.99.38:28989/football/8550043
+#EXTINF:-1 tvg-name="湘超 湘潭队 vs 娄底队" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/f/834e10b45600efafd34eb9973c58534b.png" group-title="足球",湘超 湘潭队 vs 娄底队
+http://47.100.99.38:28989/football/8551048
+#EXTINF:-1 tvg-name="俄女超 莫斯科迪纳摩女篮 vs 库尔斯克迪纳摩女篮" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/b/6c0675acdb7b39d798ed78943897c3be.png" group-title="篮球",俄女超 莫斯科迪纳摩女篮 vs 库尔斯克迪纳摩女篮
+http://47.100.99.38:28989/basketball/8501907
+#EXTINF:-1 tvg-name="俄女超 石油人女篮 vs 萨马拉女篮" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/b/6c0675acdb7b39d798ed78943897c3be.png" group-title="篮球",俄女超 石油人女篮 vs 萨马拉女篮
+http://47.100.99.38:28989/basketball/8501927
+#EXTINF:-1 tvg-name="亚杯预 蒙古 vs 马来西亚" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/b/0c63831895108e1ae23fd7ef8401f139.png" group-title="篮球",亚杯预 蒙古 vs 马来西亚
+http://47.100.99.38:28989/basketball/8512884
+#EXTINF:-1 tvg-name="中NBL 焦作云台山 vs 山东蜜獾" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/b/89c4ae7c1e21e4219149a70f6faab848.jpg" group-title="篮球",中NBL 焦作云台山 vs 山东蜜獾
+http://47.100.99.38:28989/basketball/8551950
+#EXTINF:-1 tvg-name="中NBL 合肥狂风 vs 上海玄鸟" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/b/89c4ae7c1e21e4219149a70f6faab848.jpg" group-title="篮球",中NBL 合肥狂风 vs 上海玄鸟
+http://47.100.99.38:28989/basketball/8551951
+#EXTINF:-1 tvg-name="中NBL 江西大谦 vs 贵州猛龙" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/b/89c4ae7c1e21e4219149a70f6faab848.jpg" group-title="篮球",中NBL 江西大谦 vs 贵州猛龙
+http://47.100.99.38:28989/basketball/8551952
+#EXTINF:-1 tvg-name="中NBL 湖北文旅 vs 重庆苏科雄狮" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/b/89c4ae7c1e21e4219149a70f6faab848.jpg" group-title="篮球",中NBL 湖北文旅 vs 重庆苏科雄狮
+http://47.100.99.38:28989/basketball/8551953
+#EXTINF:-1 tvg-name="WCBA 河南豫光金铅女篮 vs 山东赤水河酒女篮" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/b/e81a1f1ea712803cd465de7a3cca09f6.png" group-title="篮球",WCBA 河南豫光金铅女篮 vs 山东赤水河酒女篮
+http://47.100.99.38:28989/basketball/8545970
+#EXTINF:-1 tvg-name="WCBA 广东奥普特女篮 vs 大连文体旅女篮" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/b/e81a1f1ea712803cd465de7a3cca09f6.png" group-title="篮球",WCBA 广东奥普特女篮 vs 大连文体旅女篮
+http://47.100.99.38:28989/basketball/8545971
+#EXTINF:-1 tvg-name="WCBA 合肥文旅女篮 vs 新疆天山女篮" tvg-logo="https://resource.nj82wbp.top/data/resources/images/events/b/e81a1f1ea712803cd465de7a3cca09f6.png" group-title="篮球",WCBA 合肥文旅女篮 vs 新疆天山女篮
+http://47.100.99.38:28989/basketball/8545972
+#EXTINF:-1 tvg-name="CCT 2026 欧洲 Noir Verse vs SAW.Y" tvg-logo="https://esports-cdn.namitiyu.com/csgo/tournament/Fs-yd9Sc_qvK3sujzIoBmsQv8kTw" group-title="电竞",CCT 2026 欧洲 Noir Verse vs SAW.Y
+http://47.100.99.38:28989/esport/28547
+#EXTINF:-1 tvg-name="BLAST擂台赛 Yandex vs 1w Team" tvg-logo="https://esports-cdn.namitiyu.com/dota/tournament/Fk_qy6pyeTod5RnnP_BNS_Yg-Xri" group-title="电竞",BLAST擂台赛 Yandex vs 1w Team
+http://47.100.99.38:28989/esport/28133
+#EXTINF:-1 tvg-name="洲际争霸赛 KPL vs MKL" tvg-logo="https://esports-cdn.namitiyu.com/kog/tournament/1b5cf2f6b6b945cc98db499ff7a4fcfb.png" group-title="电竞",洲际争霸赛 KPL vs MKL
+http://47.100.99.38:28989/esport/28348
+#EXTINF:-1 tvg-name="新加坡Major Imperial vs PARIVISION" tvg-logo="https://esports-cdn.namitiyu.com/csgo/tournament/FiJ_kg7kGgEqQi-nmYH6hn14pdl9" group-title="电竞",新加坡Major Imperial vs PARIVISION
+http://47.100.99.38:28989/esport/28605
+#EXTINF:-1 tvg-name="新加坡Major FUT vs Astralis" tvg-logo="https://esports-cdn.namitiyu.com/csgo/tournament/FiJ_kg7kGgEqQi-nmYH6hn14pdl9" group-title="电竞",新加坡Major FUT vs Astralis
+http://47.100.99.38:28989/esport/28604
+#EXTINF:-1 tvg-name="老乡杯 上海超徽皖 vs 鄂黔滇峰" tvg-logo="https://esports-cdn.namitiyu.com/kog/tournament/FoqKM2buXude9WicgZePrETLXZZC" group-title="电竞",老乡杯 上海超徽皖 vs 鄂黔滇峰
+http://47.100.99.38:28989/esport/28560
