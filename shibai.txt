@@ -1,4 +1,4 @@
-TVBox 抓取失败接口报告  20261129_193719
+TVBox 抓取失败接口报告  20261130_210316
 ==============================================================
 失败接口数: 18 / 总数: 102
 ==============================================================
@@ -13,70 +13,69 @@ TVBox 抓取失败接口报告  20261129_193719
     尝试过的源 (1 个):
       - https://0.12yue.de5.net/5/x4pro.json
 
-[3] 集多
+[3] 肥猫
+    状态: FAILED
+    尝试过的源 (3 个):
+      - http://肥猫.net/tv
+      - http://jk.catvod.site
+      - https://jk.catvod.site
+
+[4] 集多
     状态: FAILED
     尝试过的源 (3 个):
       - http://rihou.cc:88/demo.php
       - http://jiduo.3116598.xyz
       - http://rihou.cc:88/demoabc.json
 
-[4] 讴歌
+[5] 讴歌
     状态: FAILED
     尝试过的源 (1 个):
       - https://xn--biib-rp5imh.v.nxog.top/apitv.php
 
-[5] 香雅情
+[6] 香雅情
     状态: FAILED
     尝试过的源 (1 个):
       - https://play.iptv365.org/香雅情/api.json
 
-[6] 道长
+[7] 道长
     状态: FAILED
     尝试过的源 (1 个):
       - https://gitlab.com/duomv/dzhipy/-/raw/main/index.json
 
-[7] 小苹果
+[8] 小苹果
     状态: FAILED
     尝试过的源 (1 个):
       - https://bitbucket.org/xduo/duoapi/raw/master/xpg.json
 
-[8] 短剧
+[9] 短剧
     状态: FAILED
     尝试过的源 (1 个):
       - https://cnb.cool/fish2018/duanju/-/git/raw/main/tvbox.json
 
-[9] 巧计线路
+[10] 巧计线路
     状态: FAILED
     尝试过的源 (1 个):
       - http://pandown.pro/tvbox/tvbox.json
 
-[10] 欧歌4K
+[11] 欧歌4K
     状态: FAILED
     尝试过的源 (1 个):
       - http://tv.nxog.top/m
 
-[11] 影探线路
+[12] 影探线路
     状态: FAILED
     尝试过的源 (1 个):
       - http://www.lyyytv.cn/yt/yt.json
 
-[12] 无意线路
+[13] 无意线路
     状态: FAILED
     尝试过的源 (1 个):
       - https://www.wya6.cn/tv/yc.json
 
-[13] 凯弟2线
+[14] 凯弟2线
     状态: FAILED
     尝试过的源 (1 个):
       - http://rihou.vip:55/天天开心
-
-[14] 潇洒
-    状态: FAILED
-    尝试过的源 (4 个):
-      - https://9877.kstore.space/sun.json
-      - https://9877.kstore.space/one.json
-      - https://9877.kstore.space/ONE/one.json
-      - https://9877.kstore.space/AnotherD/api.json
 
 [15] 酷喵看了么
     状态: FAILED
