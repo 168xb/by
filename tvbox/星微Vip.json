@@ -817,7 +817,7 @@
       "quickSearch": 0,
       "filterable": 0,
       "ext": {
-        "json": "https://gh.monlor.com/https://raw.githubusercontent.com/tushen6/Tomorrow/master/json/哔哩哔哩演唱会.json",
+        "json": "https://gh-proxy.com/https://raw.githubusercontent.com/tushen6/Tomorrow/master/json/哔哩哔哩演唱会.json",
         "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
       },
       "style": {
@@ -835,7 +835,7 @@
       "quickSearch": 0,
       "filterable": 0,
       "ext": {
-        "json": "https://gh.monlor.com/https://raw.githubusercontent.com/tushen6/Tomorrow/master/json/哔哩哔哩听书.json",
+        "json": "https://gh-proxy.com/https://raw.githubusercontent.com/tushen6/Tomorrow/master/json/哔哩哔哩听书.json",
         "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
       },
       "style": {
@@ -853,7 +853,7 @@
       "quickSearch": 0,
       "filterable": 0,
       "ext": {
-        "json": "https://gh.monlor.com/https://raw.githubusercontent.com/tushen6/Tomorrow/master/json/哔哩哔哩相声.json",
+        "json": "https://gh-proxy.com/https://raw.githubusercontent.com/tushen6/Tomorrow/master/json/哔哩哔哩相声.json",
         "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
       },
       "style": {
@@ -871,7 +871,7 @@
       "quickSearch": 0,
       "filterable": 0,
       "ext": {
-        "json": "https://gh.monlor.com/https://raw.githubusercontent.com/tushen6/Tomorrow/master/json/哔哩哔哩小品.json",
+        "json": "https://gh-proxy.com/https://raw.githubusercontent.com/tushen6/Tomorrow/master/json/哔哩哔哩小品.json",
         "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
       },
       "style": {
@@ -889,7 +889,7 @@
       "quickSearch": 0,
       "filterable": 0,
       "ext": {
-        "json": "https://gh.monlor.com/https://raw.githubusercontent.com/tushen6/Tomorrow/master/json/哔哩哔哩戏曲.json",
+        "json": "https://gh-proxy.com/https://raw.githubusercontent.com/tushen6/Tomorrow/master/json/哔哩哔哩戏曲.json",
         "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
       },
       "style": {
