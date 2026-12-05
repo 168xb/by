@@ -313,15 +313,21 @@
       "source": "天微"
     },
     {
-      "name": "线路3",
+      "name": "线路1",
       "url": "http://iptv.ruyitv.cc/m3u/tv.txt",
       "ua": "okhttp/3.15,AptvPlayer/1.4.1,Mozilla/5.0",
       "source": "星微Vip"
     },
     {
-      "name": "线路4",
+      "name": "线路2",
       "url": "http://193.123.86.190:14888/TV/iptv.php",
       "ua": "okhttp/3",
+      "source": "星微Vip"
+    },
+    {
+      "name": "线路3",
+      "url": "https://gh-proxy.org/raw.githubusercontent.com/vinkerq/iptv-api/refs/heads/master/iptv.txt",
+      "ua": "",
       "source": "星微Vip"
     },
     {
@@ -693,12 +699,6 @@
     {
       "name": "📺天下TV直播",
       "url": "https://ilook.epg.one/5CM5SY98BF24PL/2",
-      "ua": "",
-      "source": "七星在线"
-    },
-    {
-      "name": "📺央视TV直播",
-      "url": "https://gh-proxy.org/raw.githubusercontent.com/vinkerq/iptv-api/refs/heads/master/iptv.txt",
       "ua": "",
       "source": "七星在线"
     },
