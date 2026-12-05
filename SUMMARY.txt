@@ -1,4 +1,4 @@
-TVBox 接口抓取报告  20261204_115818
+TVBox 接口抓取报告  20261205_193525
 ==============================================================
 
 [X4更新专用接口] 
@@ -226,15 +226,15 @@ TVBox 接口抓取报告  20261204_115818
   文件: tvbox/凯弟.json
   成功URL: https://jihulab.com/jyqhkd1/jk/-/raw/main/8.json
 
-[七星在线] okhttp/3.15
-  状态: JSON
-  文件: tvbox/七星在线.json
-  成功URL: https://15487.kstore.space/%E4%B8%83%E6%98%9F%E5%9C%A8%E7%BA%BF.txt
+[七星在线] 
+  状态: FAILED
+  文件: None
+  成功URL: 
 
-[闪电音乐] okhttp/3.15
-  状态: JSON
-  文件: tvbox/闪电音乐.json
-  成功URL: https://15487.kstore.space/%E9%9F%B3%E4%B9%902.txt
+[闪电音乐] 
+  状态: FAILED
+  文件: None
+  成功URL: 
 
 [TVbox精品] okhttp/3.15
   状态: JSON
@@ -246,10 +246,10 @@ TVBox 接口抓取报告  20261204_115818
   文件: None
   成功URL: 
 
-[宜优精选] okhttp/3.15
-  状态: JSON
-  文件: tvbox/宜优精选.json
-  成功URL: https://15487.kstore.space/%E5%AE%9C%E4%BC%98%E7%B2%BE%E9%80%89.txt
+[宜优精选] 
+  状态: FAILED
+  文件: None
+  成功URL: 
 
 [豆半] okhttp/3.15
   状态: JSON
@@ -296,10 +296,10 @@ TVBox 接口抓取报告  20261204_115818
   文件: tvbox/NewBox点播.json
   成功URL: http://itv666.cc/aowu/config.webp
 
-[影视仓] okhttp/3.15
-  状态: JSON
-  文件: tvbox/影视仓.json
-  成功URL: http://影视仓.com
+[影视仓] 
+  状态: FAILED
+  文件: None
+  成功URL: 
 
 [茄子] okhttp/3.15
   状态: JSON
@@ -336,10 +336,10 @@ TVBox 接口抓取报告  20261204_115818
   文件: tvbox/枫斗.json
   成功URL: http://枫斗.top/tv
 
-[老农民] okhttp/3.15
-  状态: JSON
-  文件: tvbox/老农民.json
-  成功URL: https://15487.kstore.space/%E8%80%81%E5%86%9C%E6%B0%91.txt
+[老农民] 
+  状态: FAILED
+  文件: None
+  成功URL: 
 
 [王二小新] okhttp/3.15
   状态: JSON
@@ -366,10 +366,10 @@ TVBox 接口抓取报告  20261204_115818
   文件: tvbox/HG.json
   成功URL: https://api.hgyx.vip/hgyx.json
 
-[天微] okhttp/3.15
-  状态: JSON
-  文件: tvbox/天微.json
-  成功URL: https://15487.kstore.space/%E5%A4%A9%E5%BE%AE.txt
+[天微] 
+  状态: FAILED
+  文件: None
+  成功URL: 
 
 [超玩家] okhttp/3.15
   状态: JSON
@@ -406,25 +406,25 @@ TVBox 接口抓取报告  20261204_115818
   文件: tvbox/酷喵1_0.json
   成功URL: https://meow.668yun.top/c/3gasC9PB5Wuo/酷喵1.0.txt
 
-[酷喵1.1] okhttp/3.15
-  状态: TEXT
-  文件: tvbox/酷喵1_1.json
-  成功URL: https://15487.kstore.space/%E9%85%B7%E5%96%B5-1.1%281%29.txt
+[酷喵1.1] 
+  状态: FAILED
+  文件: None
+  成功URL: 
 
-[酷喵①] okhttp/3.15
-  状态: TEXT
-  文件: tvbox/酷喵①.json
-  成功URL: https://15487.kstore.space/%E9%85%B71.txt
+[酷喵①] 
+  状态: FAILED
+  文件: None
+  成功URL: 
 
-[酷喵②] okhttp/3.15
-  状态: JSON
-  文件: tvbox/酷喵②.json
-  成功URL: https://15487.kstore.space/%E9%85%B72.txt
+[酷喵②] 
+  状态: FAILED
+  文件: None
+  成功URL: 
 
-[酷喵③] okhttp/3.15
-  状态: TEXT
-  文件: tvbox/酷喵③.json
-  成功URL: https://15487.kstore.space/%E9%85%B73.txt
+[酷喵③] 
+  状态: FAILED
+  文件: None
+  成功URL: 
 
 [蜀山] 
   状态: FAILED

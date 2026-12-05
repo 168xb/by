@@ -1,7 +1,7 @@
 {
   "spider": "https://jihulab.com/yoursmile66/TVBox/-/raw/main/Yoursmile.jar;md5;2fe20a9210f68dec7863a0b31a2b85d4",
   "wallpaper": "https://饭的动态壁纸.xxooo.cf/",
-  "logo": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/NanFeng.gif",
+  "logo": "https://cdn.akaere.online/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/NanFeng.gif",
   "sites": [
     {
       "key": "Tg豆瓣",
@@ -14,8 +14,8 @@
         "siteUrl": "http://127.0.0.1:9999",
         "count": 4,
         "channelUsername": "Tgsearchers6,peccxinpd,yunpan139,yggpan,yunpanuc,shareAliyun,yunpan189,BaiduCloudDisk,Channel_Shares_115,gimy115,ydypzyfx,dianying4K,sbsbsnsqq,Q_dongman,ysmffx,XiangxiuNBB,yoyokuakeduanju,yeqingjie_GJG666,TG654TG,PanjClub,guoman4K,alyp_1,kuake_yppan,Baidu_Netdisk,bdwpzhpd,baidu_yppan,zyfb123,xx123pan,zyzhpd123,yp123pan,cloudtianyi,txtyzy,tianyirigeng,tyypzhpd,zaihuayun,ali_yppan",
-        "commonConfig": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json",
-        "filter": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/douban.json"
+        "commonConfig": "https://cdn.akaere.online/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json",
+        "filter": "https://cdn.akaere.online/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/douban.json"
       }
     },
     {
@@ -23,7 +23,7 @@
       "name": "Ⓜ️嗷呜弹幕设置",
       "type": 3,
       "api": "csp_AAConfigAmns",
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/18d5d81c-476f-40ad-8f2d-408375d5edd6.png"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
     },
     {
       "key": "ConfigCenter",
@@ -33,7 +33,7 @@
       "searchable": 0,
       "changeable": 0,
       "ext": {
-        "commonConfig": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json"
+        "commonConfig": "https://cdn.akaere.online/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json"
       }
     },
     {
@@ -55,7 +55,7 @@
       "quickSearch": 1,
       "changeable": 0,
       "ext": "Guazi",
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/18d5d81c-476f-40ad-8f2d-408375d5edd6.png"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
     },
     {
       "key": "天天",
@@ -216,19 +216,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/jianpian.json"
-    },
-    {
-      "key": "Ikanbot",
-      "name": "👾爱看机器人",
-      "type": 3,
-      "api": "csp_Ikanbot",
-      "searchable": 1,
-      "changeable": 1,
-      "ext": {
-        "siteUrl": "https://www2.aikanbot.com/",
-        "commonConfig": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json"
-      }
+      "ext": "https://cdn.akaere.online/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/jianpian.json"
     },
     {
       "key": "农民",
@@ -238,7 +226,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/农民影视.json"
+      "ext": "https://cdn.akaere.online/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/农民影视.json"
     },
     {
       "key": "面包",
@@ -307,8 +295,8 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": {
-        "commonConfig": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json",
-        "json": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/Bili.json",
+        "commonConfig": "https://cdn.akaere.online/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json",
+        "json": "https://cdn.akaere.online/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/Bili.json",
         "cookie": ""
       }
     },
@@ -331,7 +319,7 @@
       "quickSearch": 1,
       "changeable": 1,
       "ext": "Juzhi",
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/18d5d81c-476f-40ad-8f2d-408375d5edd6.png"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
     },
     {
       "name": "🍿雪梨",
@@ -342,7 +330,17 @@
       "quickSearch": 1,
       "changeable": 1,
       "ext": "Xpguo",
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/18d5d81c-476f-40ad-8f2d-408375d5edd6.png"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
+    },
+    {
+      "name": "🍿梦栖",
+      "key": "AppMq",
+      "type": 3,
+      "api": "csp_AppMqAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
     },
     {
       "name": "📦蒙太奇",
@@ -353,7 +351,7 @@
       "quickSearch": 1,
       "changeable": 1,
       "ext": "AppV7Mtq",
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/18d5d81c-476f-40ad-8f2d-408375d5edd6.png"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
     },
     {
       "name": "🍊柚子",
@@ -364,7 +362,7 @@
       "quickSearch": 1,
       "changeable": 1,
       "ext": "AppV7Xyz",
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/18d5d81c-476f-40ad-8f2d-408375d5edd6.png"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
     },
     {
       "name": "📦师兄",
@@ -375,7 +373,40 @@
       "quickSearch": 1,
       "changeable": 1,
       "ext": "AppV7Dsx",
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/18d5d81c-476f-40ad-8f2d-408375d5edd6.png"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
+    },
+    {
+      "name": "📦浮舟",
+      "key": "AppV7Fz",
+      "type": 3,
+      "api": "csp_AppV7Amns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "ext": "AppV7Fz",
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
+    },
+    {
+      "name": "📦柠檬",
+      "key": "AppV7Xnm",
+      "type": 3,
+      "api": "csp_AppV7Amns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "ext": "AppV7Xnm",
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
+    },
+    {
+      "name": "📦衔石",
+      "key": "AppV7Xsz",
+      "type": 3,
+      "api": "csp_AppV7Amns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "ext": "AppV7Xsz",
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
     },
     {
       "name": "🏃‍♂️‍➡️追剧",
@@ -386,7 +417,7 @@
       "quickSearch": 1,
       "changeable": 1,
       "ext": "AppV7Zjdr",
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/18d5d81c-476f-40ad-8f2d-408375d5edd6.png"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
     },
     {
       "name": "🍌小黄人",
@@ -397,7 +428,7 @@
       "quickSearch": 1,
       "changeable": 1,
       "ext": "AppV7Xhr",
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/18d5d81c-476f-40ad-8f2d-408375d5edd6.png"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
     },
     {
       "name": "📦咸鱼",
@@ -408,7 +439,7 @@
       "quickSearch": 1,
       "changeable": 1,
       "ext": "AppV7Xy",
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/18d5d81c-476f-40ad-8f2d-408375d5edd6.png"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
     },
     {
       "name": "📦零零七",
@@ -419,18 +450,7 @@
       "quickSearch": 1,
       "changeable": 1,
       "ext": "AppV7Llq",
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/18d5d81c-476f-40ad-8f2d-408375d5edd6.png"
-    },
-    {
-      "name": "🐶特狗",
-      "key": "AppV6Tg",
-      "type": 3,
-      "api": "csp_AppV6Amns",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "ext": "AppV6Tg",
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/18d5d81c-476f-40ad-8f2d-408375d5edd6.png"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
     },
     {
       "name": "🚀冬天",
@@ -441,7 +461,7 @@
       "quickSearch": 1,
       "changeable": 1,
       "ext": "NewGrV2",
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/18d5d81c-476f-40ad-8f2d-408375d5edd6.png"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
     },
     {
       "name": "⭐杜北",
@@ -452,7 +472,7 @@
       "quickSearch": 1,
       "changeable": 1,
       "ext": "Dubk",
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/18d5d81c-476f-40ad-8f2d-408375d5edd6.png"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
     },
     {
       "name": "⭐荐片",
@@ -463,17 +483,17 @@
       "quickSearch": 1,
       "changeable": 1,
       "ext": "JPian",
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/18d5d81c-476f-40ad-8f2d-408375d5edd6.png"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
     },
     {
-      "name": "⭐爱看",
+      "name": "⭐爱看机器人",
       "key": "AiBot",
       "type": 3,
       "api": "csp_AiBotAmns",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/18d5d81c-476f-40ad-8f2d-408375d5edd6.png"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
     },
     {
       "name": "🏭厂长",
@@ -484,7 +504,7 @@
       "filterable": 1,
       "quickSearch": 1,
       "ext": "Czzy",
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/18d5d81c-476f-40ad-8f2d-408375d5edd6.png"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
     },
     {
       "name": "🐱嗷嗚动漫",
@@ -494,7 +514,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/18d5d81c-476f-40ad-8f2d-408375d5edd6.png"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
     },
     {
       "name": "🐱新帆动漫",
@@ -504,7 +524,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/18d5d81c-476f-40ad-8f2d-408375d5edd6.png"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
     },
     {
       "name": "🐱牛来动漫",
@@ -514,7 +534,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/18d5d81c-476f-40ad-8f2d-408375d5edd6.png"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
     },
     {
       "name": "🐱贝斯动漫",
@@ -524,7 +544,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/18d5d81c-476f-40ad-8f2d-408375d5edd6.png"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
     },
     {
       "name": "🐱冬瓜动漫",
@@ -534,7 +554,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/18d5d81c-476f-40ad-8f2d-408375d5edd6.png"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
     },
     {
       "name": "🐱魔都动漫",
@@ -544,7 +564,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/18d5d81c-476f-40ad-8f2d-408375d5edd6.png"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
     },
     {
       "name": "⭐韩剧",
@@ -554,7 +574,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/18d5d81c-476f-40ad-8f2d-408375d5edd6.png"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
     },
     {
       "name": "🔥经典推荐",
@@ -565,7 +585,7 @@
       "quickSearch": 0,
       "changeable": 0,
       "ext": "Xxxg",
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/18d5d81c-476f-40ad-8f2d-408375d5edd6.png"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
     },
     {
       "name": "🔥下饭推荐",
@@ -575,7 +595,7 @@
       "searchable": 0,
       "quickSearch": 0,
       "changeable": 0,
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/18d5d81c-476f-40ad-8f2d-408375d5edd6.png"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
     },
     {
       "name": "🔥短剧推荐",
@@ -587,7 +607,7 @@
       "changeable": 0,
       "genre": "shortdrama",
       "ext": "Hgdh",
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/18d5d81c-476f-40ad-8f2d-408375d5edd6.png"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
     },
     {
       "name": "🎬短剧",
@@ -599,7 +619,7 @@
       "changeable": 1,
       "ext": "DjHggg",
       "genre": "shortdrama",
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/18d5d81c-476f-40ad-8f2d-408375d5edd6.png"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
     },
     {
       "name": "🎬豪堪短剧",
@@ -610,7 +630,7 @@
       "quickSearch": 1,
       "changeable": 1,
       "genre": "shortdrama",
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/18d5d81c-476f-40ad-8f2d-408375d5edd6.png"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
     },
     {
       "name": "🎬盒马短剧",
@@ -621,7 +641,7 @@
       "quickSearch": 1,
       "changeable": 1,
       "genre": "shortdrama",
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/18d5d81c-476f-40ad-8f2d-408375d5edd6.png"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
     },
     {
       "name": "🎬拜拜短剧",
@@ -632,7 +652,7 @@
       "quickSearch": 1,
       "changeable": 1,
       "genre": "shortdrama",
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/18d5d81c-476f-40ad-8f2d-408375d5edd6.png"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
     },
     {
       "name": "🎬围观短剧",
@@ -643,7 +663,7 @@
       "quickSearch": 1,
       "changeable": 1,
       "genre": "shortdrama",
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/18d5d81c-476f-40ad-8f2d-408375d5edd6.png"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
     },
     {
       "name": "🎬喵喵短剧",
@@ -654,7 +674,7 @@
       "quickSearch": 1,
       "changeable": 1,
       "genre": "shortdrama",
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/18d5d81c-476f-40ad-8f2d-408375d5edd6.png"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
     },
     {
       "name": "🎬星星短剧",
@@ -665,7 +685,7 @@
       "quickSearch": 1,
       "changeable": 1,
       "genre": "shortdrama",
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/18d5d81c-476f-40ad-8f2d-408375d5edd6.png"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
     },
     {
       "name": "🏆瓜子体育",
@@ -676,7 +696,7 @@
       "quickSearch": 0,
       "changeable": 1,
       "ext": "GuaziLive",
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/18d5d81c-476f-40ad-8f2d-408375d5edd6.png"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
     },
     {
       "name": "🏆飞球体育",
@@ -686,7 +706,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/18d5d81c-476f-40ad-8f2d-408375d5edd6.png"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
     },
     {
       "name": "🏆88体育",
@@ -697,7 +717,7 @@
       "quickSearch": 1,
       "changeable": 1,
       "ext": "BbkqLive",
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/18d5d81c-476f-40ad-8f2d-408375d5edd6.png"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
     },
     {
       "name": "🏆咖啡体育",
@@ -707,7 +727,7 @@
       "searchable": 0,
       "quickSearch": 0,
       "changeable": 1,
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/18d5d81c-476f-40ad-8f2d-408375d5edd6.png"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
     },
     {
       "name": "📖富强听书",
@@ -717,7 +737,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/18d5d81c-476f-40ad-8f2d-408375d5edd6.png"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
     },
     {
       "name": "📖文明听书",
@@ -727,7 +747,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/18d5d81c-476f-40ad-8f2d-408375d5edd6.png"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
     },
     {
       "name": "📖嗷嗚听书",
@@ -737,7 +757,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/18d5d81c-476f-40ad-8f2d-408375d5edd6.png"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
     },
     {
       "name": "🎸酷我音乐",
@@ -748,7 +768,7 @@
       "quickSearch": 1,
       "changeable": 0,
       "genre": "music",
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/18d5d81c-476f-40ad-8f2d-408375d5edd6.png"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
     },
     {
       "name": "🎸橙子音乐",
@@ -758,7 +778,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/18d5d81c-476f-40ad-8f2d-408375d5edd6.png"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
     },
     {
       "name": "🎸蜻蜓电台",
@@ -769,7 +789,7 @@
       "quickSearch": 1,
       "changeable": 0,
       "genre": "music",
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/18d5d81c-476f-40ad-8f2d-408375d5edd6.png"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
     },
     {
       "name": "🏪壁纸商店",
@@ -779,7 +799,7 @@
       "searchable": 0,
       "quickSearch": 0,
       "changeable": 0,
-      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/18d5d81c-476f-40ad-8f2d-408375d5edd6.png"
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
     },
     {
       "key": "SeedHub",
@@ -790,7 +810,7 @@
       "filterable": 0,
       "switchable": 0,
       "ext": {
-        "commonConfig": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json"
+        "commonConfig": "https://cdn.akaere.online/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json"
       }
     },
     {
@@ -803,7 +823,7 @@
       "switchable": 0,
       "ext": {
         "siteUrl": "https://www.qwmkv.com",
-        "commonConfig": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json"
+        "commonConfig": "https://cdn.akaere.online/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json"
       }
     },
     {
@@ -821,7 +841,7 @@
             "花絮"
           ]
         },
-        "commonConfig": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json"
+        "commonConfig": "https://cdn.akaere.online/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json"
       }
     },
     {
@@ -832,14 +852,14 @@
       "searchable": 1,
       "changeable": 0,
       "ext": {
-        "commonConfig": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json",
+        "commonConfig": "https://cdn.akaere.online/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json",
         "siteUrl": [
           "https://woggpan.888484.xyz",
           "https://www.wogg.net",
           "https://wogg.xxooo.cf",
           "http://woggpan.xxooo.cf"
         ],
-        "filter": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/wogg.json"
+        "filter": "https://cdn.akaere.online/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/wogg.json"
       }
     },
     {
@@ -850,14 +870,14 @@
       "searchable": 1,
       "changeable": 0,
       "ext": {
-        "commonConfig": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json",
+        "commonConfig": "https://cdn.akaere.online/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json",
         "siteUrl": [
           "https://333.333291.xyz/",
           "https://www.muou.asia",
           "https://666.666291.xyz",
           "https://123.666291.xyz"
         ],
-        "filter": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/wogg.json"
+        "filter": "https://cdn.akaere.online/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/wogg.json"
       }
     },
     {
@@ -868,7 +888,7 @@
       "searchable": 1,
       "changeable": 0,
       "ext": {
-        "commonConfig": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json",
+        "commonConfig": "https://cdn.akaere.online/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json",
         "siteUrl": [
           "https://www.hjzhencai.top/"
         ]
@@ -882,11 +902,11 @@
       "searchable": 1,
       "changeable": 0,
       "ext": {
-        "commonConfig": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json",
+        "commonConfig": "https://cdn.akaere.online/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json",
         "siteUrl": [
           "http://38.76.197.172:16969/"
         ],
-        "filter": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/wogg.json"
+        "filter": "https://cdn.akaere.online/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/wogg.json"
       }
     },
     {
@@ -897,11 +917,11 @@
       "searchable": 1,
       "changeable": 0,
       "ext": {
-        "commonConfig": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json",
+        "commonConfig": "https://cdn.akaere.online/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json",
         "siteUrl": [
           "http://38.76.197.172:12521/"
         ],
-        "filter": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/wogg.json"
+        "filter": "https://cdn.akaere.online/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/wogg.json"
       }
     },
     {
@@ -929,13 +949,13 @@
       "searchable": 1,
       "changeable": 0,
       "ext": {
-        "commonConfig": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json",
+        "commonConfig": "https://cdn.akaere.online/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json",
         "siteUrl": [
           "https://woog.nxog.eu.org",
           "https://ogkk.nxog.eu.org",
           "https://woog.430520.xyz"
         ],
-        "filter": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/wogg.json"
+        "filter": "https://cdn.akaere.online/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/wogg.json"
       }
     },
     {
@@ -946,13 +966,13 @@
       "searchable": 1,
       "changeable": 0,
       "ext": {
-        "commonConfig": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json",
+        "commonConfig": "https://cdn.akaere.online/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json",
         "siteUrl": [
           "https://yydsys.de5.net",
           "https://tv.yydsys.cc",
           "https://tv.214521.xyz"
         ],
-        "filter": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/wogg.json"
+        "filter": "https://cdn.akaere.online/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/wogg.json"
       }
     },
     {
@@ -963,12 +983,12 @@
       "searchable": 1,
       "changeable": 0,
       "ext": {
-        "commonConfig": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json",
+        "commonConfig": "https://cdn.akaere.online/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json",
         "siteUrl": [
           "http://oo.sduc.site/",
           "https://sduc.cloud/"
         ],
-        "filter": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/wogg.json"
+        "filter": "https://cdn.akaere.online/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/wogg.json"
       }
     },
     {
@@ -981,7 +1001,7 @@
       "switchable": 0,
       "ext": {
         "siteUrl": "https://1.star2.cn",
-        "commonConfig": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json"
+        "commonConfig": "https://cdn.akaere.online/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json"
       }
     },
     {
@@ -993,7 +1013,7 @@
       "changeable": 0,
       "ext": {
         "siteUrl": "https://4kzn.cc",
-        "commonConfig": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json"
+        "commonConfig": "https://cdn.akaere.online/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json"
       }
     },
     {
@@ -1005,7 +1025,7 @@
       "changeable": 0,
       "ext": {
         "siteUrl": "https://gy.lubao2.de5.net",
-        "commonConfig": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json"
+        "commonConfig": "https://cdn.akaere.online/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json"
       }
     },
     {
@@ -1017,8 +1037,8 @@
       "filterable": 0,
       "switchable": 0,
       "ext": {
-        "commonConfig": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json",
-        "share": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/网盘集合.json"
+        "commonConfig": "https://cdn.akaere.online/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json",
+        "share": "https://cdn.akaere.online/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/网盘集合.json"
       }
     },
     {
@@ -1033,8 +1053,8 @@
         "ratio": 1.433
       },
       "ext": {
-        "commonConfig": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json",
-        "json": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/youtube.json"
+        "commonConfig": "https://cdn.akaere.online/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json",
+        "json": "https://cdn.akaere.online/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/youtube.json"
       }
     },
     {
@@ -1048,7 +1068,7 @@
       "ext": {
         "count": 4,
         "channelUsername": "Tgsearchers6,peccxinpd,yunpan139,yggpan,yunpanuc,shareAliyun,yunpan189,BaiduCloudDisk,Channel_Shares_115,gimy115,ydypzyfx,dianying4K,sbsbsnsqq,Q_dongman,ysmffx,XiangxiuNBB,yoyokuakeduanju,yeqingjie_GJG666,TG654TG,PanjClub,guoman4K,alyp_1,kuake_yppan,Baidu_Netdisk,bdwpzhpd,baidu_yppan,zyfb123,xx123pan,zyzhpd123,yp123pan,cloudtianyi,txtyzy,tianyirigeng,tyypzhpd,zaihuayun,ali_yppan",
-        "commonConfig": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json"
+        "commonConfig": "https://cdn.akaere.online/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json"
       }
     },
     {
@@ -1059,7 +1079,7 @@
       "searchable": 0,
       "quickSearch": 0,
       "ext": {
-        "commonConfig": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json"
+        "commonConfig": "https://cdn.akaere.online/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json"
       }
     },
     {
@@ -1071,7 +1091,7 @@
       "quickSearch": 1,
       "switchable": 0,
       "ext": {
-        "commonConfig": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json"
+        "commonConfig": "https://cdn.akaere.online/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json"
       },
       "style": {
         "type": "rect",
@@ -1110,8 +1130,8 @@
       "key": "酷我听书",
       "name": "📚酷我听书",
       "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/js/lib/drpy2.min.js",
-      "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/js/酷我听书.js"
+      "api": "https://cdn.akaere.online/https://raw.githubusercontent.com/yoursmile66/TVBox/main/js/lib/drpy2.min.js",
+      "ext": "https://cdn.akaere.online/https://raw.githubusercontent.com/yoursmile66/TVBox/main/js/酷我听书.js"
     },
     {
       "key": "哔哩",
@@ -1126,8 +1146,8 @@
         "ratio": 1.433
       },
       "ext": {
-        "json": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/Bili.json",
-        "commonConfig": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json",
+        "json": "https://cdn.akaere.online/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/Bili.json",
+        "commonConfig": "https://cdn.akaere.online/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json",
         "cookie": ""
       }
     },
@@ -1144,8 +1164,8 @@
         "ratio": 1.433
       },
       "ext": {
-        "json": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/Bliych.json",
-        "commonConfig": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json",
+        "json": "https://cdn.akaere.online/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/Bliych.json",
+        "commonConfig": "https://cdn.akaere.online/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json",
         "cookie": ""
       }
     },
@@ -1162,8 +1182,8 @@
         "ratio": 1.433
       },
       "ext": {
-        "json": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/Blixs.json",
-        "commonConfig": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json",
+        "json": "https://cdn.akaere.online/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/Blixs.json",
+        "commonConfig": "https://cdn.akaere.online/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json",
         "cookie": ""
       }
     },
@@ -1180,8 +1200,8 @@
         "ratio": 1.433
       },
       "ext": {
-        "json": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/Blixq.json",
-        "commonConfig": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json",
+        "json": "https://cdn.akaere.online/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/Blixq.json",
+        "commonConfig": "https://cdn.akaere.online/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json",
         "cookie": ""
       }
     },
@@ -1198,8 +1218,8 @@
         "ratio": 1.433
       },
       "ext": {
-        "json": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/少儿教育.json",
-        "commonConfig": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json",
+        "json": "https://cdn.akaere.online/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/少儿教育.json",
+        "commonConfig": "https://cdn.akaere.online/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json",
         "cookie": ""
       }
     },
@@ -1216,8 +1236,8 @@
         "ratio": 1.433
       },
       "ext": {
-        "json": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/小学课堂.json",
-        "commonConfig": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json",
+        "json": "https://cdn.akaere.online/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/小学课堂.json",
+        "commonConfig": "https://cdn.akaere.online/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json",
         "cookie": ""
       }
     },
@@ -1234,8 +1254,8 @@
         "ratio": 1.433
       },
       "ext": {
-        "json": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/初中课堂.json",
-        "commonConfig": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json",
+        "json": "https://cdn.akaere.online/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/初中课堂.json",
+        "commonConfig": "https://cdn.akaere.online/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json",
         "cookie": ""
       }
     },
@@ -1252,8 +1272,8 @@
         "ratio": 1.433
       },
       "ext": {
-        "json": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/高中课堂.json",
-        "commonConfig": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json",
+        "json": "https://cdn.akaere.online/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/高中课堂.json",
+        "commonConfig": "https://cdn.akaere.online/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json",
         "cookie": ""
       }
     }
@@ -1413,7 +1433,7 @@
     {
       "name": "Yoursmile",
       "type": 0,
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/live.txt",
+      "url": "https://cdn.akaere.online/https://raw.githubusercontent.com/yoursmile66/TVBox/main/live.txt",
       "ua": "okhttp/3.15",
       "epg": "http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}",
       "logo": "https://epg.112114.xyz/logo/{name}.png"
