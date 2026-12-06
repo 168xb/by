@@ -151,7 +151,7 @@
     },
     {
       "key": "文采",
-      "name": "文采┃秒播",
+      "name": "☀文采┃秒播",
       "type": 3,
       "api": "csp_JpysGuard",
       "jar": "https://raw.giteeusercontent.com/twvip/jarR/raw/master/cns.jar",
@@ -159,6 +159,17 @@
       "searchable": 1,
       "changeable": 1,
       "quickSearch": 1
+    },
+    {
+      "key": "爪子",
+      "name": "☀爪子🔹秒播",
+      "type": 3,
+      "api": "https://7337.kstore.vip/xw/py/爪子.py",
+      "searchable": 1,
+      "changeable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playerType": 2
     },
     {
       "key": "天堂",
@@ -237,7 +248,7 @@
     },
     {
       "key": "糯米",
-      "name": "糯米┃多线",
+      "name": "☀糯米┃多线",
       "type": 3,
       "api": "csp_NmyswvGuard",
       "jar": "https://raw.giteeusercontent.com/twvip/jarR/raw/master/cns.jar",
@@ -692,6 +703,19 @@
       "ext": "https://7337.kstore.vip/xw/js/酷酷.js"
     },
     {
+      "key": "UC",
+      "name": "💿优汐🔹搜4k",
+      "type": 3,
+      "api": "csp_UuSsGuard",
+      "jar": "https://raw.giteeusercontent.com/twvip/jarR/raw/master/cns.jar",
+      "searchable": 1,
+      "changeable": 0,
+      "quickSearch": 1,
+      "ext": {
+        "Cloud-drive": "tvfan/Cloud-drive.txt"
+      }
+    },
+    {
       "key": "玩偶",
       "name": "💿玩偶🔹盘4k",
       "type": 3,
@@ -839,7 +863,7 @@
       "quickSearch": 0,
       "filterable": 0,
       "ext": {
-        "json": "https://cdn.akaere.online/https://raw.githubusercontent.com/tushen6/Tomorrow/master/json/哔哩哔哩演唱会.json",
+        "json": "https://gh-proxy.com/https://raw.githubusercontent.com/tushen6/Tomorrow/master/json/哔哩哔哩演唱会.json",
         "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
       },
       "style": {
@@ -857,7 +881,7 @@
       "quickSearch": 0,
       "filterable": 0,
       "ext": {
-        "json": "https://cdn.akaere.online/https://raw.githubusercontent.com/tushen6/Tomorrow/master/json/哔哩哔哩听书.json",
+        "json": "https://gh-proxy.com/https://raw.githubusercontent.com/tushen6/Tomorrow/master/json/哔哩哔哩听书.json",
         "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
       },
       "style": {
@@ -875,7 +899,7 @@
       "quickSearch": 0,
       "filterable": 0,
       "ext": {
-        "json": "https://cdn.akaere.online/https://raw.githubusercontent.com/tushen6/Tomorrow/master/json/哔哩哔哩相声.json",
+        "json": "https://gh-proxy.com/https://raw.githubusercontent.com/tushen6/Tomorrow/master/json/哔哩哔哩相声.json",
         "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
       },
       "style": {
@@ -893,7 +917,7 @@
       "quickSearch": 0,
       "filterable": 0,
       "ext": {
-        "json": "https://cdn.akaere.online/https://raw.githubusercontent.com/tushen6/Tomorrow/master/json/哔哩哔哩小品.json",
+        "json": "https://gh-proxy.com/https://raw.githubusercontent.com/tushen6/Tomorrow/master/json/哔哩哔哩小品.json",
         "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
       },
       "style": {
@@ -911,7 +935,7 @@
       "quickSearch": 0,
       "filterable": 0,
       "ext": {
-        "json": "https://cdn.akaere.online/https://raw.githubusercontent.com/tushen6/Tomorrow/master/json/哔哩哔哩戏曲.json",
+        "json": "https://gh-proxy.com/https://raw.githubusercontent.com/tushen6/Tomorrow/master/json/哔哩哔哩戏曲.json",
         "cookie": "http://127.0.0.1:9978/file/TVBox/bili_cookie.txt"
       },
       "style": {

@@ -1,6 +1,6 @@
-TVBox 抓取失败接口报告  20261205_193525
+TVBox 抓取失败接口报告  20261206_192954
 ==============================================================
-失败接口数: 28 / 总数: 102
+失败接口数: 27 / 总数: 102
 ==============================================================
 
 [1] X4更新专用接口
@@ -70,77 +70,72 @@ TVBox 抓取失败接口报告  20261205_193525
     尝试过的源 (1 个):
       - http://rihou.vip:55/天天开心
 
-[14] 小虎斑
-    状态: FAILED
-    尝试过的源 (1 个):
-      - http://hb.小虎斑.site:25252/仅供测试
-
-[15] 七星在线
+[14] 七星在线
     状态: FAILED
     尝试过的源 (1 个):
       - https://15487.kstore.space/%E4%B8%83%E6%98%9F%E5%9C%A8%E7%BA%BF.txt
 
-[16] 闪电音乐
+[15] 闪电音乐
     状态: FAILED
     尝试过的源 (1 个):
       - https://15487.kstore.space/%E9%9F%B3%E4%B9%902.txt
 
-[17] 酷喵看了么
+[16] 酷喵看了么
     状态: FAILED
     尝试过的源 (1 个):
       - https://wp.kayyw.com/f/9lvgIR/kanlema.txt
 
-[18] 宜优精选
+[17] 宜优精选
     状态: FAILED
     尝试过的源 (1 个):
       - https://15487.kstore.space/%E5%AE%9C%E4%BC%98%E7%B2%BE%E9%80%89.txt
 
-[19] 影视仓
+[18] 影视仓
     状态: FAILED
     尝试过的源 (1 个):
       - http://影视仓.com
 
-[20] 老农民
+[19] 老农民
     状态: FAILED
     尝试过的源 (1 个):
       - https://15487.kstore.space/%E8%80%81%E5%86%9C%E6%B0%91.txt
 
-[21] 澜露
+[20] 澜露
     状态: FAILED
     尝试过的源 (1 个):
       - https://gitee.com/hulanlu/04/raw/master/lanlu.json
 
-[22] 天微
+[21] 天微
     状态: FAILED
     尝试过的源 (1 个):
       - https://15487.kstore.space/%E5%A4%A9%E5%BE%AE.txt
 
-[23] 酷喵1.1
+[22] 酷喵1.1
     状态: FAILED
     尝试过的源 (1 个):
       - https://15487.kstore.space/%E9%85%B7%E5%96%B5-1.1%281%29.txt
 
-[24] 酷喵①
+[23] 酷喵①
     状态: FAILED
     尝试过的源 (1 个):
       - https://15487.kstore.space/%E9%85%B71.txt
 
-[25] 酷喵②
+[24] 酷喵②
     状态: FAILED
     尝试过的源 (1 个):
       - https://15487.kstore.space/%E9%85%B72.txt
 
-[26] 酷喵③
+[25] 酷喵③
     状态: FAILED
     尝试过的源 (1 个):
       - https://15487.kstore.space/%E9%85%B73.txt
 
-[27] 蜀山
+[26] 蜀山
     状态: FAILED
     尝试过的源 (1 个):
       - https://raw.githubusercontent.com/tianjitop/xiaosa/main/sun.json
 
-[28] 兔小贝
+[27] 兔小贝
     状态: FAILED
     尝试过的源 (1 个):
       - https://raw.githubusercontent.com/lubin776/0/refs/heads/main/tvbox/b1.json
