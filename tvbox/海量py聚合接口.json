@@ -158,9 +158,9 @@
     },
     {
       "key": "布布",
-      "name": "酷喵🐱布布4K（备）",
+      "name": "🐷布布",
       "type": 3,
-      "api": "https://pan.szfx.top/down.php/ca1d0aee761c0cf8d47d1fddcddb9a30.py",
+      "api": "https://meow.668yun.top/api/s/v0Xfu7h1qtUVcXDSvxUvp3gh5BW8E5co/这是布布.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -259,7 +259,7 @@
       "key": "甜圈短剧",
       "name": "甜圈短剧",
       "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/hanhan8127/TVBox/main/lib/甜圈短剧.py",
+      "api": "https://pan.vron.cn/down.php/e9c44ed748739aeb4abfdb3408631302.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -347,9 +347,9 @@
     },
     {
       "key": "星芽短剧",
-      "name": "星芽｜短剧",
+      "name": "🌟丨星芽丨短剧",
       "type": 3,
-      "api": "https://cnb.cool/luotao-dev/tvbo/-/git/raw/main/py/星芽短剧.py",
+      "api": "https://chigua.eu.org/py/星芽短剧.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -437,18 +437,18 @@
     },
     {
       "key": "爱听音乐",
-      "name": "🎤闪电┃爱听",
+      "name": "爱听｜音乐",
       "type": 3,
-      "api": "https://mpimg.cn/down.php/b3284feb00815ddd5d7e71e1468d9cf1.py",
+      "api": "https://cnb.cool/luotao-dev/tvbo/-/git/raw/main/py/爱听音乐.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
     },
     {
       "key": "网络直播",
-      "name": "网络｜直播",
+      "name": "🌇｜网络｜直播",
       "type": 3,
-      "api": "https://cnb.cool/luotao-dev/tvbo/-/git/raw/main/py/网络直播.py",
+      "api": "https://chigua.eu.org/py/网络直播.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -815,9 +815,9 @@
     },
     {
       "key": "SZ",
-      "name": "📺[4K]山楂影视",
+      "name": "山楂影视",
       "type": 3,
-      "api": "http://xn--oev29b.top/files/py/山楂影视.py",
+      "api": "https://mpimg.cn/down.php/e02034214f0705bfe1e5f4d936f0925f.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -860,9 +860,9 @@
     },
     {
       "key": "py_文才",
-      "name": "文才影视[py]",
+      "name": "聚合🥇三方🥇文才🥇影视",
       "type": 3,
-      "api": "https://clun.top/py/文才影视.py",
+      "api": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/py/文才影视.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -878,9 +878,9 @@
     },
     {
       "key": "瓜子影视",
-      "name": "酷喵🐱瓜子",
+      "name": "💥｜瓜子 | 影视",
       "type": 3,
-      "api": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/py/瓜子.py",
+      "api": "https://chigua.eu.org/py/瓜子影视.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -2906,6 +2906,60 @@
       "name": "库克",
       "type": 3,
       "api": "https://pan.szfx.top/down.php/0c3d47e0fc18c4f792605869b341f64a.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "爪子",
+      "name": "☀爪子🔹秒播",
+      "type": 3,
+      "api": "https://7337.kstore.vip/xw/py/爪子.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "看客",
+      "name": "看客",
+      "type": 3,
+      "api": "https://pan.szfx.top/down.php/5791f643190c0b70cea7eb7845256738.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "爱影视",
+      "name": "爱影视",
+      "type": 3,
+      "api": "https://mpimg.cn/down.php/efe726ad69c79898714773fc6ab499af.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "咖咖",
+      "name": "咖咖",
+      "type": 3,
+      "api": "https://pan.szfx.top/down.php/481d3eb6170b5e29e6c76306a744874a.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "小影",
+      "name": "小影",
+      "type": 3,
+      "api": "https://meow.668yun.top/api/s/2lGDZxxFqkZsYd8Go7pIZO0FMnZgtU4L/小影.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "小小苹果",
+      "name": "🍎小苹果丨秒播",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/tushen6/James/refs/heads/main/py/小苹果APP.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1

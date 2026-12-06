@@ -95,7 +95,7 @@
     },
     {
       "key": "虎牙",
-      "name": "🌼虎牙┃采集🌼",
+      "name": "酷喵🐱琥珀",
       "type": 1,
       "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8",
       "searchable": 1,
@@ -194,7 +194,7 @@
     },
     {
       "key": "feifan",
-      "name": "🍀┃非凡┃资源",
+      "name": "非凡资源",
       "type": 1,
       "api": "http://ffzy5.tv/api.php/provide/vod",
       "searchable": 1,
@@ -536,9 +536,9 @@
     },
     {
       "key": "说明",
-      "name": "⚠️使用说明",
+      "name": "⚠️说明",
       "type": 1,
-      "api": "https://gh-proxy.com/raw.githubusercontent.com/lubin776/0/refs/heads/main/tvbox/x/lib/使用说明.json",
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/lubin776/0/refs/heads/main/tvbox/x/lib/多地址说明.json",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -572,18 +572,18 @@
     },
     {
       "key": "非凡",
-      "name": "影视 | 非凡[直连]",
+      "name": "非凡",
       "type": 1,
-      "api": "http://ffzy.tv/api.php/provide/vod/",
+      "api": "http://127.0.0.1:10079/p/0/proxy/http://cj.ffzyapi.com/api.php/provide/vod/?",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
     },
     {
       "key": "索尼",
-      "name": "影视 | 索尼[直连]",
-      "type": 0,
-      "api": "https://suoniapi.com/api.php/provide/vod/at/xml/",
+      "name": "索尼",
+      "type": 1,
+      "api": "http://127.0.0.1:10079/p/0/proxy/https://suoniapi.com/api.php/provide/vod?",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -680,9 +680,9 @@
     },
     {
       "key": "aidan",
-      "name": "爱蛋资源",
+      "name": "酷喵🐱艾旦",
       "type": 1,
-      "api": "https://lovedan.net/api.php/provide/vod",
+      "api": "https://lovedan.net/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -743,7 +743,7 @@
     },
     {
       "key": "360资源",
-      "name": "🍀｜360｜采集",
+      "name": "360资源-采集",
       "type": 1,
       "api": "https://360zy.com/api.php/seaxml/vod/",
       "searchable": 1,
@@ -914,7 +914,7 @@
     },
     {
       "key": "索尼资源",
-      "name": "索尼┃资源",
+      "name": "✅索尼┃影视",
       "type": 1,
       "api": "https://suoniapi.com/api.php/provide/vod/from/snm3u8/",
       "searchable": 1,
