@@ -653,9 +653,9 @@
     },
     {
       "key": "13",
-      "name": "👖4k",
+      "name": "👖MV",
       "type": 3,
-      "api": "https://jsnz.pages.dev/f/af676592.py",
+      "api": "https://jsnz.pages.dev/f/192d420e.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -698,9 +698,9 @@
     },
     {
       "key": "15",
-      "name": "👖PY",
+      "name": "👖APP",
       "type": 3,
-      "api": "https://jsnz.pages.dev/f/e1aeef83.py",
+      "api": "https://jsnz.pages.dev/f/77cec76a.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -2624,9 +2624,9 @@
     },
     {
       "key": "14",
-      "name": "👖APP",
+      "name": "👖4k",
       "type": 3,
-      "api": "https://jsnz.pages.dev/f/77cec76a.py",
+      "api": "https://jsnz.pages.dev/f/af676592.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -2642,18 +2642,18 @@
     },
     {
       "key": "21",
-      "name": "👖API",
+      "name": "👖FM",
       "type": 3,
-      "api": "https://jsnz.pages.dev/f/cf616b2f.py",
+      "api": "https://jsnz.pages.dev/f/cec31b11.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
     },
     {
       "key": "22",
-      "name": "👖广播",
+      "name": "👖API",
       "type": 3,
-      "api": "https://jsnz.pages.dev/f/cec31b11.py",
+      "api": "https://jsnz.pages.dev/f/cf616b2f.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -2687,9 +2687,9 @@
     },
     {
       "key": "24",
-      "name": "👖有声",
+      "name": "👖听书",
       "type": 3,
-      "api": "https://jsnz.pages.dev/f/e126d1e4.py",
+      "api": "https://jsnz.pages.dev/f/d44dd2cf.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -2960,6 +2960,24 @@
       "name": "🍎小苹果丨秒播",
       "type": 3,
       "api": "https://cdn.akaere.online/https://raw.githubusercontent.com/tushen6/James/refs/heads/main/py/小苹果APP.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "16",
+      "name": "👖PY",
+      "type": 3,
+      "api": "https://jsnz.pages.dev/f/e1aeef83.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "25",
+      "name": "👖有声",
+      "type": 3,
+      "api": "https://jsnz.pages.dev/f/e126d1e4.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
