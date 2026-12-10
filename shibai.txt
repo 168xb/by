@@ -1,6 +1,6 @@
-TVBox 抓取失败接口报告  20261210_000205
+TVBox 抓取失败接口报告  20261211_014843
 ==============================================================
-失败接口数: 27 / 总数: 102
+失败接口数: 26 / 总数: 102
 ==============================================================
 
 [1] X4更新专用接口
@@ -90,52 +90,47 @@ TVBox 抓取失败接口报告  20261210_000205
     尝试过的源 (1 个):
       - https://15487.kstore.space/%E5%AE%9C%E4%BC%98%E7%B2%BE%E9%80%89.txt
 
-[18] 影视仓
-    状态: FAILED
-    尝试过的源 (1 个):
-      - http://影视仓.com
-
-[19] 老农民
+[18] 老农民
     状态: FAILED
     尝试过的源 (1 个):
       - https://15487.kstore.space/%E8%80%81%E5%86%9C%E6%B0%91.txt
 
-[20] 澜露
+[19] 澜露
     状态: FAILED
     尝试过的源 (1 个):
       - https://gitee.com/hulanlu/04/raw/master/lanlu.json
 
-[21] 天微
+[20] 天微
     状态: FAILED
     尝试过的源 (1 个):
       - https://15487.kstore.space/%E5%A4%A9%E5%BE%AE.txt
 
-[22] 酷喵1.1
+[21] 酷喵1.1
     状态: FAILED
     尝试过的源 (1 个):
       - https://15487.kstore.space/%E9%85%B7%E5%96%B5-1.1%281%29.txt
 
-[23] 酷喵①
+[22] 酷喵①
     状态: FAILED
     尝试过的源 (1 个):
       - https://15487.kstore.space/%E9%85%B71.txt
 
-[24] 酷喵②
+[23] 酷喵②
     状态: FAILED
     尝试过的源 (1 个):
       - https://15487.kstore.space/%E9%85%B72.txt
 
-[25] 酷喵③
+[24] 酷喵③
     状态: FAILED
     尝试过的源 (1 个):
       - https://15487.kstore.space/%E9%85%B73.txt
 
-[26] 蜀山
+[25] 蜀山
     状态: FAILED
     尝试过的源 (1 个):
       - https://raw.githubusercontent.com/tianjitop/xiaosa/main/sun.json
 
-[27] 兔小贝
+[26] 兔小贝
     状态: FAILED
     尝试过的源 (1 个):
       - https://raw.githubusercontent.com/lubin776/0/refs/heads/main/tvbox/b1.json
