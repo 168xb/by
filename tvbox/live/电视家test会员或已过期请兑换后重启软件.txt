@@ -15354,7 +15354,7 @@ http://39.134.67.108/PLTV/88888888/224/3221225599/1.m3u8
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-2财经
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225588/index.m3u8
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-3综艺
-http://pull-hls-f26.douyincdn.com/media/stream-408796092719170220.m3u8?expire=6b2297eb&sign=d04363dfb11dc2b4f6f521fd2cb8e44e&arch_hrchy=w1&exp_hrchy=w1&major_anchor_level=common&t_id=037-20261209215346B8819C91C9E8E0795BBC-jUg3X3
+http://pull-hls-f11.douyincdn.com/media/stream-697049200600285868.m3u8?expire=1797517188&sign=fe153ce10c681cf01fc56ff2a27cce73&exp_hrchy=w1&major_anchor_level=common&arch_hrchy=w1&t_id=037-202612102219471D0FB71D75DF765ADF6A-Z9h0y6
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-3综艺
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226614/index.m3u8
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-3综艺
@@ -17351,12 +17351,18 @@ https://hls.avap.jilintv.cn/zqvk7vpj/channel/44dcb20ec810463cb517f1814c1b3ce9/1.
 http://living.muzhifm.com/jilinshi/jl_v_zonghe.m3u8?auth_key=1683944014-0-0-727c3c424b12e5c4484b0e7cecfef774
 #EXTINF:-1 group-title="吉林地区-丰彩",吉林影视
 rtsp://139.215.98.88/PLTV/88888888/224/3221225852/10000100000000060000000015242246_0.smil$L
+#EXTINF:-1 group-title="吉林地区-丰彩",吉林影视
+https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/906341e6f19b4c4bacdc89941eb85d12/index.m3u8
 #EXTINF:-1 group-title="吉林地区-丰彩",吉林生活
 rtsp://139.215.98.88/PLTV/88888888/224/3221226013/10000100000000060000000015242249_0.smil$L
+#EXTINF:-1 group-title="吉林地区-丰彩",吉林生活
+https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/0a76740c72b74fabae611845aa21e06a/index.m3u8
 #EXTINF:-1 group-title="吉林地区-丰彩",吉林综艺文化
 rtsp://139.215.98.88/PLTV/88888888/224/3221226029/10000100000000060000000015242271_0.smil$L
 #EXTINF:-1 group-title="吉林地区-丰彩",吉林都市
 rtsp://139.215.98.88/PLTV/88888888/224/3221225795/10000100000000060000000014254371_0.smil$L
+#EXTINF:-1 group-title="吉林地区-丰彩",吉林都市
+https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/7e8474e6daea44ccaa5aa2300191439e/index.m3u8
 #EXTINF:-1 group-title="吉林地区-丰彩",白山新闻综合
 http://stream2.jlntv.cn/baishan1/playlist.m3u8
 #EXTINF:-1 group-title="吉林地区-丰彩",辽源新闻综合
@@ -20284,7 +20290,7 @@ http://39.134.67.108/PLTV/88888888/224/3221225599/1.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-2超清
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225588/index.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-3超清
-http://pull-hls-f26.douyincdn.com/media/stream-408796092719170220.m3u8?expire=6b2297eb&sign=d04363dfb11dc2b4f6f521fd2cb8e44e&arch_hrchy=w1&exp_hrchy=w1&major_anchor_level=common&t_id=037-20261209215346B8819C91C9E8E0795BBC-jUg3X3
+http://pull-hls-f11.douyincdn.com/media/stream-697049200600285868.m3u8?expire=1797517188&sign=fe153ce10c681cf01fc56ff2a27cce73&exp_hrchy=w1&major_anchor_level=common&arch_hrchy=w1&t_id=037-202612102219471D0FB71D75DF765ADF6A-Z9h0y6
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-3超清
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226614/index.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-3超清
@@ -20593,6 +20599,8 @@ http://182.150.112.112:2025/hls/66/index.m3u8
 http://[2409:8087:1e01:20::3]/PLTV/11/224/3221225722/1.m3u8$i6
 #EXTINF:-1 group-title="超清频道-丰彩",黑龙江卫视超清
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226327/index.m3u8
+#EXTINF:-1 group-title="西藏地区-丰彩",西藏藏语卫视
+https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8
 #EXTINF:-1 group-title="西藏地区-丰彩",西藏藏语卫视
 http://111.40.196.32:443/PLTV/88888888/224/3221225676/1.m3u8
 #EXTINF:-1 group-title="西藏地区-丰彩",西藏藏语卫视

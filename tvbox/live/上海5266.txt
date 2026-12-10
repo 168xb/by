@@ -7,7 +7,7 @@
 
 浙江卫视4k,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
 CCTV4K,https://5266.kstore.space/k-web/ku9/js/cctvnews5.js?id=cctv4k
-北京重温经典,http://49.234.202.57:15000/minshi/live/bjjd/index.m3u8
+北京重温经典,http://49.234.202.57:9200/minshi/live/bjjd/index.m3u8
 CCTV-8K,https://5266.kstore.space/k-web/ku9/js/ku9wye5.js?id=https://yangshipin.cn/tv/home?pid=600156816
 
 🇨🇳央视爬虫,#genre#
@@ -1478,22 +1478,12 @@ ayqtv,http://103.236.69.25:2380/nm.chinamobile.com/PLTV/88888890/224/3221225841/
 
 
 🇹🇼中华电信,#genre#
-民视,http://49.234.202.57:15000/minshi/live/tv051/index.m3u8
-中视,http://49.234.202.57:15000/minshi/live/tv091/index.m3u8
-华视,http://49.234.202.57:15000/minshi/live/tv111/index.m3u8
-台视,http://49.234.202.57:15000/minshi/live/tv071/index.m3u8
-非凡新闻,http://49.234.202.57:15000/minshi/live/tv581/index.m3u8
-东森超视,http://49.234.202.57:15000/minshi/live/tv331/index.m3u8
-纬来育乐,http://49.234.202.57:15000/minshi/live/tv701/index.m3u8
-纬来日本,http://49.234.202.57:15000/minshi/live/tv771/index.m3u8
-纬来体育,http://49.234.202.57:15000/minshi/live/tv721/index.m3u8
+中天新闻,http://49.234.202.57:9200/minshi/live/ztxw/index.m3u8
 
+东森电影,http://49.234.202.57:9200/minshi/live/dsdy/index.m3u8
 
-
-
-DAZN-体育,rtmp://[2402:4e00:1420:1200:3a60:b62:48a2:0]:9000/sat/tv731
-DAZN-体育,rtmp://[2402:4e00:1420:1200:3a60:b62:48a2:0]:9000/sat/tv741
-momo'tv,rtmp://[2402:4e00:1420:1200:3a60:b62:48a2:0]:9000/sat/tv761
+龙祥电影,http://49.234.202.57:9200/minshi/live/lxdy/index.m3u8
+华视,http://49.234.202.57:9200/minshi/live/huashi/index.m3u8
 
 
 
