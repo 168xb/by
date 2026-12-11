@@ -15348,13 +15348,11 @@ http://play.kankanlive.com/live/1698234869325962.m3u8
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-1综合
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227262/index.m3u8
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-2财经
-http://pull-hls-f11.douyincdn.com/media/stream-120582480369812140.m3u8?expire=1797429628&sign=bab9a705deac56d5d222f8455a0e8a0b&exp_hrchy=w1&major_anchor_level=common&arch_hrchy=w1&t_id=037-20261209220027C1FC2CE5962C2FAE53C2-1G3u1n
+http://pull-hls-f11.douyincdn.com/media/stream-120582480369812140.m3u8?expire=1797583181&sign=21e31e7bff36f1183d49ed0048b6643d&exp_hrchy=w1&arch_hrchy=w1&major_anchor_level=common&t_id=037-2026121116394167776AAB5AEE3B592621-U1AuOM
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-2财经
 http://39.134.67.108/PLTV/88888888/224/3221225599/1.m3u8
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-2财经
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225588/index.m3u8
-#EXTINF:-1 group-title="央视频道-丰彩",CCTV-3综艺
-http://pull-hls-f11.douyincdn.com/media/stream-697049200600285868.m3u8?expire=1797517188&sign=fe153ce10c681cf01fc56ff2a27cce73&exp_hrchy=w1&major_anchor_level=common&arch_hrchy=w1&t_id=037-202612102219471D0FB71D75DF765ADF6A-Z9h0y6
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-3综艺
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226614/index.m3u8
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-3综艺
@@ -15412,9 +15410,9 @@ http://39.134.67.108/PLTV/88888888/224/3221225669/1.m3u8
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-12社会与法
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225731/index.m3u8
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-13新闻
-http://pull-f3.douyinliving.com/media/stream-697028530790728530.m3u8?auth_key=1797208403-0-0-48d99d1223532c6b3069f2a607a50266&arch_hrchy=s2&s_anchor=1&major_anchor_level=vip&t_id=037-2026120709032326B3E770A79BCE689351-g0ojQC
+http://pull-f3.douyinliving.com/media/stream-697028530790728530.m3u8?auth_key=1797583119-0-0-1e0450b5f8cfd226fb87b0725bbbb435&arch_hrchy=s2&s_anchor=1&major_anchor_level=vip&t_id=037-20261211170839DADDDBEB308DA05140B8-9ALZxT
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-13新闻
-http://pull-hls-f1.douyinliving.com/media/stream-408757312587301714/playlist.m3u8?keeptime=00093a80&wsSecret=8f11a67ca944121df30603bbc7f02044&wsTime=6b160617&s_anchor=1&major_anchor_level=vip&arch_hrchy=s2&t_id=037-20261207090423D2D740915F822D75B278-OPAy0W
+http://pull-hls-f1.douyinliving.com/media/stream-408757312587301714/playlist.m3u8?keeptime=00093a80&wsSecret=938c65df604fbf3e2122d55d6ca133ae&wsTime=6b1bbddb&arch_hrchy=s2&s_anchor=1&major_anchor_level=vip&t_id=037-202612111709476F049238D80744115411-FNOu7I
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-13新闻
 http://39.134.67.108/PLTV/88888888/224/3221225812/1.m3u8
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-13新闻
@@ -20284,13 +20282,11 @@ http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226016/index.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-1超清
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227262/index.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-2超清
-http://pull-hls-f11.douyincdn.com/media/stream-120582480369812140.m3u8?expire=1797429628&sign=bab9a705deac56d5d222f8455a0e8a0b&exp_hrchy=w1&major_anchor_level=common&arch_hrchy=w1&t_id=037-20261209220027C1FC2CE5962C2FAE53C2-1G3u1n
+http://pull-hls-f11.douyincdn.com/media/stream-120582480369812140.m3u8?expire=1797583181&sign=21e31e7bff36f1183d49ed0048b6643d&exp_hrchy=w1&arch_hrchy=w1&major_anchor_level=common&t_id=037-2026121116394167776AAB5AEE3B592621-U1AuOM
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-2超清
 http://39.134.67.108/PLTV/88888888/224/3221225599/1.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-2超清
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225588/index.m3u8
-#EXTINF:-1 group-title="超清频道-丰彩",CCTV-3超清
-http://pull-hls-f11.douyincdn.com/media/stream-697049200600285868.m3u8?expire=1797517188&sign=fe153ce10c681cf01fc56ff2a27cce73&exp_hrchy=w1&major_anchor_level=common&arch_hrchy=w1&t_id=037-202612102219471D0FB71D75DF765ADF6A-Z9h0y6
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-3超清
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226614/index.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-3超清
@@ -20346,9 +20342,9 @@ http://39.134.67.108/PLTV/88888888/224/3221225669/1.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-12超清
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225731/index.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-13超清
-http://pull-f3.douyinliving.com/media/stream-697028530790728530.m3u8?auth_key=1797208403-0-0-48d99d1223532c6b3069f2a607a50266&arch_hrchy=s2&s_anchor=1&major_anchor_level=vip&t_id=037-2026120709032326B3E770A79BCE689351-g0ojQC
+http://pull-f3.douyinliving.com/media/stream-697028530790728530.m3u8?auth_key=1797583119-0-0-1e0450b5f8cfd226fb87b0725bbbb435&arch_hrchy=s2&s_anchor=1&major_anchor_level=vip&t_id=037-20261211170839DADDDBEB308DA05140B8-9ALZxT
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-13超清
-http://pull-hls-f1.douyinliving.com/media/stream-408757312587301714/playlist.m3u8?keeptime=00093a80&wsSecret=8f11a67ca944121df30603bbc7f02044&wsTime=6b160617&s_anchor=1&major_anchor_level=vip&arch_hrchy=s2&t_id=037-20261207090423D2D740915F822D75B278-OPAy0W
+http://pull-hls-f1.douyinliving.com/media/stream-408757312587301714/playlist.m3u8?keeptime=00093a80&wsSecret=938c65df604fbf3e2122d55d6ca133ae&wsTime=6b1bbddb&arch_hrchy=s2&s_anchor=1&major_anchor_level=vip&t_id=037-202612111709476F049238D80744115411-FNOu7I
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-13超清
 http://39.134.67.108/PLTV/88888888/224/3221225812/1.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-13超清
