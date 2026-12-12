@@ -1,5 +1,5 @@
 {
-    "spider": "https://gitee.com/xhuban/getjar/raw/master/jar/custom_spider_cat.jar;md5;84c994f037b50c8ac206df5a780147be",
+    "spider": "https://gitee.com/xhuban/getjar/raw/master/jar/custom_spider_cat.jar;md5;fb76848a665f05a9d2cf0d5c427e112d",
     "wallpaper": "https://xn--11x805d.xn--4kq62z5rby2qupq9ub.xyz/",
     "warningText": "仅作学习交流测试使用，配置或下载后请于24小时之内删除",
     "lives": [
@@ -589,6 +589,13 @@
             }
         },
         {
+            "key": "appfox",
+            "name": "快映|软件",
+            "type": 3,
+            "api": "csp_HBAppFoxCAT",
+            "ext": "https://www.pjb777.top/ky4kbgq7b273.json"
+        },
+        {
             "key": "appv7dsx",
             "name": "大师|软件",
             "type": 3,
@@ -665,6 +672,18 @@
             "type": 3,
             "api": "csp_HBXinShiXunCAT",
             "ext": "{\u0022name\u0022:\u0022金牌\u0022,\u0022host\u0022:\u0022https://y2s52n7.com,https://www.sunnafh.com,https://m.sunnafh.com\u0022}"
+        },
+        {
+            "key": "gulu",
+            "name": "咕噜|软件",
+            "type": 3,
+            "api": "csp_HBGuLuCAT"
+        },
+        {
+            "key": "huangya",
+            "name": "黄鸭|软件",
+            "type": 3,
+            "api": "csp_HBHuangYaCAT"
         },
         {
             "key": "xiqudd",
@@ -975,6 +994,13 @@
             "ext": "https://cj.rycjapi.com/api.php/provide/vod/"
         },
         {
+            "key": "zhinan",
+            "name": "指南|网站",
+            "type": 3,
+            "api": "csp_HBZhiNanCAT",
+            "ext": "https://4kzn.cc"
+        },
+        {
             "key": "xifan",
             "name": "稀饭|动漫",
             "type": 3,
@@ -1270,12 +1296,6 @@
             "name": "兔小贝|儿歌",
             "type": 3,
             "api": "csp_HBTuXiaoBeiCAT"
-        },
-        {
-            "key": "tongqu",
-            "name": "童趣|儿歌",
-            "type": 3,
-            "api": "csp_HBTongQuCAT"
         },
         {
             "key": "HB36DJ",
