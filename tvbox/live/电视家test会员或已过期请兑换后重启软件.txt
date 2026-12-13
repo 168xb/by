@@ -15354,8 +15354,6 @@ http://39.134.67.108/PLTV/88888888/224/3221225599/1.m3u8
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-2财经
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225588/index.m3u8
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-3综艺
-http://pull-hs-f5.flive.douyincdn.com/media/stream-120600029078225580/index.m3u8?expire=1797687960&sign=cda9ebed28f768b3f90017666205bfba&volcSecret=cda9ebed28f768b3f90017666205bfba&volcTime=1797687960&major_anchor_level=common&arch_hrchy=w1&exp_hrchy=w1&t_id=037-20261212214559FA1815FA22AC694DC70C-D2D7Cw
-#EXTINF:-1 group-title="央视频道-丰彩",CCTV-3综艺
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226614/index.m3u8
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-3综艺
 http://39.134.67.108/PLTV/88888888/224/3221225799/1.m3u8
@@ -20289,8 +20287,6 @@ http://pull-hls-f11.douyincdn.com/media/stream-120582480369812140.m3u8?expire=17
 http://39.134.67.108/PLTV/88888888/224/3221225599/1.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-2超清
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225588/index.m3u8
-#EXTINF:-1 group-title="超清频道-丰彩",CCTV-3超清
-http://pull-hs-f5.flive.douyincdn.com/media/stream-120600029078225580/index.m3u8?expire=1797687960&sign=cda9ebed28f768b3f90017666205bfba&volcSecret=cda9ebed28f768b3f90017666205bfba&volcTime=1797687960&major_anchor_level=common&arch_hrchy=w1&exp_hrchy=w1&t_id=037-20261212214559FA1815FA22AC694DC70C-D2D7Cw
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-3超清
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226614/index.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-3超清
