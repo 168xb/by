@@ -1,69 +1,15 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="👖裤佬来疯直播",👖裤佬来疯直播
 #EXTM3U
-#EXTINF:-1 tvg-id="9418879" tvg-name="锦溪阁" tvg-logo="https://yimage.laifeng.com/image/BE7E868072BC43E397D2F9887633D295?x-oss-process=image/resize,m_fill,h_600,w_600/format,png" group-title="新人",锦溪阁
-https://laifeng.445569.xyz/live/9418879
-#EXTINF:-1 tvg-id="8161009" tvg-name="朵朵～" tvg-logo="https://image.laifeng.com/image/209C5962C09840B2817823DE8CDC916B?x-oss-process=image/resize,m_fill,h_600,w_600/format,png" group-title="舞蹈",朵朵～ - 真好看
-https://laifeng.445569.xyz/live/8161009
-#EXTINF:-1 tvg-id="3704" tvg-name="尼贺韩哥77级" tvg-logo="https://yimage.laifeng.com/image/B4995A7558E042BA89F0C1C14F57C557?x-oss-process=image/resize,m_fill,h_600,w_600/format,png" group-title="音乐",尼贺韩哥77级 - 时长不够
-https://laifeng.445569.xyz/live/3704
-#EXTINF:-1 tvg-id="9416810" tvg-name="刀刃儿" tvg-logo="https://yimage.laifeng.com/image/AAC05963679A4FDD9A9D103E8B32C61B?x-oss-process=image/resize,m_fill,h_600,w_600/format,png" group-title="音乐",刀刃儿 - ~做你亲手养大的玫瑰~
-https://laifeng.445569.xyz/live/9416810
 #EXTINF:-1 tvg-id="9418800" tvg-name="暴走凌晨两点" tvg-logo="https://yimage.laifeng.com/image/DB967F62B88D4DDDA695C230C79B9FE8?x-oss-process=image/resize,m_fill,h_600,w_600/format,png" group-title="音乐",暴走凌晨两点
 https://laifeng.445569.xyz/live/9418800
-#EXTINF:-1 tvg-id="726158" tvg-name="箖贺大哥荣升77" tvg-logo="https://yimage.laifeng.com/image/04DDD89FE4334CA598F57E3D98CA2417?x-oss-process=image/resize,m_fill,h_600,w_600/format,png" group-title="音乐",箖贺大哥荣升77
-https://laifeng.445569.xyz/live/726158
-#EXTINF:-1 tvg-id="8144826" tvg-name="草莓贺韩哥77级" tvg-logo="https://yimage.laifeng.com/image/1393E5AA26C5437989BABA78754F050E?x-oss-process=image/resize,m_fill,h_600,w_600/format,png" group-title="音乐",草莓贺韩哥77级 - 吃饭聊聊天哇
-https://laifeng.445569.xyz/live/8144826
-#EXTINF:-1 tvg-id="62829" tvg-name="贤恭喜大哥77级" tvg-logo="https://yimage.laifeng.com/image/1F49FAC703284BD4BFCC54A7CC601730?x-oss-process=image/resize,m_fill,h_600,w_600/format,png" group-title="音乐",贤恭喜大哥77级 - 如果有时间你会来看看我吧
-https://laifeng.445569.xyz/live/62829
-#EXTINF:-1 tvg-id="47788" tvg-name="进进贺大哥77级" tvg-logo="https://yimage.laifeng.com/image/7F942601F36D49B3850B4D51568EAFBF?x-oss-process=image/resize,m_fill,h_600,w_600/format,png" group-title="音乐",进进贺大哥77级
-https://laifeng.445569.xyz/live/47788
-#EXTINF:-1 tvg-id="92919" tvg-name="尤米贺予心哥升" tvg-logo="https://yimage.laifeng.com/image/AAF4E2ED777243DC928BF69D71CCEF17?x-oss-process=image/resize,m_fill,h_600,w_600/format,png" group-title="音乐",尤米贺予心哥升
-https://laifeng.445569.xyz/live/92919
-#EXTINF:-1 tvg-id="8166650" tvg-name="小酒✨微胖" tvg-logo="https://yimage.laifeng.com/image/3F2687E0FA8244679233B5EBE48DDAF8?x-oss-process=image/resize,m_fill,h_600,w_600/format,png" group-title="音乐",小酒✨微胖 - 你知道我在等你么！！！！
-https://laifeng.445569.xyz/live/8166650
-#EXTINF:-1 tvg-id="9417822" tvg-name="池鱼呀" tvg-logo="https://yimage.laifeng.com/image/77E1D83D7F3D4BB6A3616077649BD8FA?x-oss-process=image/resize,m_fill,h_600,w_600/format,png" group-title="颜值",池鱼呀
+#EXTINF:-1 tvg-id="9417822" tvg-name="池鱼贺韩哥77级" tvg-logo="https://yimage.laifeng.com/image/77E1D83D7F3D4BB6A3616077649BD8FA?x-oss-process=image/resize,m_fill,h_600,w_600/format,png" group-title="颜值",池鱼贺韩哥77级
 https://laifeng.445569.xyz/live/9417822
-#EXTINF:-1 tvg-id="8133269" tvg-name="安An贺韩哥77级" tvg-logo="https://yimage.laifeng.com/image/7491F1193E6A4D879F0EA82A76616F14?x-oss-process=image/resize,m_fill,h_600,w_600/format,png" group-title="颜值",安An贺韩哥77级
-https://laifeng.445569.xyz/live/8133269
-#EXTINF:-1 tvg-id="8164713" tvg-name="暖☆暖" tvg-logo="https://yimage.laifeng.com/image/E62F4CA6DE284B0AAC0656DBE5629C20?x-oss-process=image/resize,m_fill,h_600,w_600/format,png" group-title="颜值",暖☆暖
-https://laifeng.445569.xyz/live/8164713
-#EXTINF:-1 tvg-id="8188260" tvg-name="晴晴贺云清双升" tvg-logo="https://image.laifeng.com/image/315A58B645774C42BF4BD1547543A1A0?x-oss-process=image/resize,m_fill,h_600,w_600/format,png" group-title="颜值",晴晴贺云清双升 - 来个心软的神吧！
-https://laifeng.445569.xyz/live/8188260
-#EXTINF:-1 tvg-id="8165895" tvg-name="楚楚谢大叔升灯" tvg-logo="https://yimage.laifeng.com/image/42F2E81585E8481CB2C40BE4ACEF5115?x-oss-process=image/resize,m_fill,h_600,w_600/format,png" group-title="颜值",楚楚谢大叔升灯
-https://laifeng.445569.xyz/live/8165895
-#EXTINF:-1 tvg-id="9413815" tvg-name="梦琦琦" tvg-logo="https://yimage.laifeng.com/image/16C33D00F8774A7C881F197D6AFF8EBC?x-oss-process=image/resize,m_fill,h_600,w_600/format,png" group-title="颜值",梦琦琦
-https://laifeng.445569.xyz/live/9413815
-#EXTINF:-1 tvg-id="8184985" tvg-name="晚睡小魚" tvg-logo="https://yimage.laifeng.com/image/1F0DF39A642D434BBBF2421C9DF8BAD2?x-oss-process=image/resize,m_fill,h_600,w_600/format,png" group-title="颜值",晚睡小魚 - 新主播，求带走，新主播，求守护
-https://laifeng.445569.xyz/live/8184985
 #EXTINF:-1 tvg-id="8161394" tvg-name="熙儿从心开始" tvg-logo="https://image.laifeng.com/0A0200006579CCDBFE567EFB1BE4FC16?x-oss-process=null/format,png" group-title="颜值",熙儿从心开始
 https://laifeng.445569.xyz/live/8161394
-#EXTINF:-1 tvg-id="707858" tvg-name="xi谢韩哥56灯" tvg-logo="https://yimage.laifeng.com/image/CD0A3AFD14E94681ABBFCC846B87FBC0?x-oss-process=image/resize,m_fill,h_600,w_600/format,png" group-title="颜值",xi谢韩哥56灯 - 美貌与智慧并存的主播
-https://laifeng.445569.xyz/live/707858
-#EXTINF:-1 tvg-id="8181389" tvg-name="椰汁贺韩哥77级" tvg-logo="https://yimage.laifeng.com/image/B5A19AB8E7DA43F89A58353581C689C3?x-oss-process=image/resize,m_fill,h_600,w_600/format,png" group-title="颜值",椰汁贺韩哥77级
-https://laifeng.445569.xyz/live/8181389
-#EXTINF:-1 tvg-id="633478" tvg-name="恬恬贺韩哥77" tvg-logo="https://image.laifeng.com/image/64575394AAAE4BEC973E7DD39E635A25?x-oss-process=image/resize,m_fill,h_600,w_600/format,png" group-title="颜值",恬恬贺韩哥77
-https://laifeng.445569.xyz/live/633478
 #EXTINF:-1 tvg-id="9414436" tvg-name="ᵀᴼᴾ知恩" tvg-logo="https://yimage.laifeng.com/image/10BDF7F5D9424AB4A19B54ACECF34FC7?x-oss-process=image/resize,m_fill,h_600,w_600/format,png" group-title="颜值",ᵀᴼᴾ知恩
 https://laifeng.445569.xyz/live/9414436
 #EXTINF:-1 tvg-id="9415407" tvg-name="甜心的36Cc" tvg-logo="https://yimage.laifeng.com/image/D549316BC39243CE9C424E5144D645EE?x-oss-process=image/resize,m_fill,h_600,w_600/format,png" group-title="颜值",甜心的36Cc
 https://laifeng.445569.xyz/live/9415407
 #EXTINF:-1 tvg-id="8148077" tvg-name="黑砸贺韩哥77级" tvg-logo="https://yimage.laifeng.com/image/45608D1116714CBCB70E59823E651B8B?x-oss-process=image/resize,m_fill,h_600,w_600/format,png" group-title="脱口秀",黑砸贺韩哥77级 - 设备出问题
 https://laifeng.445569.xyz/live/8148077
-#EXTINF:-1 tvg-id="8149461" tvg-name="一米贺韩哥77" tvg-logo="https://yimage.laifeng.com/image/6853C52C066A40D2BF145E7AEA975ACE?x-oss-process=image/resize,m_fill,h_600,w_600/format,png" group-title="脱口秀",一米贺韩哥77 - 一米
-https://laifeng.445569.xyz/live/8149461
-#EXTINF:-1 tvg-id="42028" tvg-name="瑶妹贺韩哥77" tvg-logo="https://yimage.laifeng.com/image/153826636AFF4F0997B9E22AD26E1737?x-oss-process=image/resize,m_fill,h_600,w_600/format,png" group-title="脱口秀",瑶妹贺韩哥77
-https://laifeng.445569.xyz/live/42028
-#EXTINF:-1 tvg-id="8145868" tvg-name="97贺韩哥77" tvg-logo="https://image.laifeng.com/image/CA029B0A737145A58CC9223E1EBE4BC6?x-oss-process=image/resize,m_fill,h_600,w_600/format,png" group-title="脱口秀",97贺韩哥77
-https://laifeng.445569.xyz/live/8145868
-#EXTINF:-1 tvg-id="621896" tvg-name="逼格贺韩哥77级" tvg-logo="https://yimage.laifeng.com/image/F3EF556F2D88472398DF851355969C0A?x-oss-process=image/resize,m_fill,h_600,w_600/format,png" group-title="脱口秀",逼格贺韩哥77级 - 大哥们都好
-https://laifeng.445569.xyz/live/621896
-#EXTINF:-1 tvg-id="618502" tvg-name="脸贺大哥荣升77" tvg-logo="https://yimage.laifeng.com/image/B97E3DA5AF464FAFB2051276B57498C4?x-oss-process=image/resize,m_fill,h_600,w_600/format,png" group-title="脱口秀",脸贺大哥荣升77 - 一6
-https://laifeng.445569.xyz/live/618502
-#EXTINF:-1 tvg-id="8122883" tvg-name="潼潼~" tvg-logo="https://yimage.laifeng.com/image/03F888A4A928469093FA4AA7406397C1?x-oss-process=image/resize,m_fill,h_600,w_600/format,png" group-title="脱口秀",潼潼~ - 别在外面看了，还不进
-https://laifeng.445569.xyz/live/8122883
-#EXTINF:-1 tvg-id="76988" tvg-name="夭啊" tvg-logo="https://image.laifeng.com/0A02000066EDBE73DEF2772FA8B9CE6A?x-oss-process=null/format,png" group-title="脱口秀",夭啊
-https://laifeng.445569.xyz/live/76988
-#EXTINF:-1 tvg-id="9414697" tvg-name="鹿小七" tvg-logo="https://yimage.laifeng.com/image/7C5B6F833FA8467B82C476AB63A1871C?x-oss-process=image/resize,m_fill,h_600,w_600/format,png" group-title="脱口秀",鹿小七
-https://laifeng.445569.xyz/live/9414697
