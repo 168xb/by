@@ -80,7 +80,6 @@ py_金牌|☀金牌🔹备用|type: 3|api: https://7337.kstore.vip/xw/py/金牌�
 py_瓜子|☀瓜子🔹影院|type: 3|api: https://7337.kstore.vip/xw/py/瓜娃子.py
 py_瓜瓜子|☀呱子🔹备用|type: 3|api: https://7337.kstore.vip/xw/py/瓜子.py
 bl|♨️小哩｜4K测试|type: 3|api: https://cdn.akaere.online/https://raw.githubusercontent.com/IY-CPU/IY/main/lib/bl.py
-妙看|🌀妙看｜1920|type: 3|api: https://cdn.akaere.online/https://raw.githubusercontent.com/IY-CPU/IY/main/lib/4kvms.py
 红果短剧|红果 • 短剧|type: 3|api: https://cdn.akaere.online/https://raw.githubusercontent.com/tianjitop/xiaosa/main/lib/红果短剧.py
 爱听音乐|爱听｜音乐|type: 3|api: https://cnb.cool/luotao-dev/tvbo/-/git/raw/main/py/爱听音乐.py
 哔哩直播|哔哩｜直播|type: 3|api: https://cnb.cool/luotao-dev/tvbo/-/git/raw/main/py/哔哩直播.py
@@ -113,6 +112,7 @@ py_咖啡直播|星星⚽｜咖啡体育|type: 3|api: https://15487.kstore.space
 世界听书|世界 • 听书|type: 3|api: https://oss-v1.wangmeipo.cn/236/世界听书.py
 洛雪TV|👌洛雪TV |[1080P]|type: 3|api: https://cdn.akaere.online/https://raw.githubusercontent.com/energy65/yl-zy/main/洛雪TV.py
 瓜子优质 PY|👌瓜子优质丨[1080P]|type: 3|api: https://cdn.akaere.online/https://raw.githubusercontent.com/energy65/yl-zy/main/瓜子优质.py
+八哥网.py|👌八哥网丨[1080P]|type: 3|api: https://cdn.akaere.online/https://raw.githubusercontent.com/energy65/yl-zy/main/八哥网.py
 瓜子app|瓜子app | [1080P]|type: 3|api: https://cdn.akaere.online/https://raw.githubusercontent.com/energy65/yl-zy/main/瓜子APP.py
 葵花影视网 PY|葵花影视网丨[1080P]|type: 3|api: https://cdn.akaere.online/https://raw.githubusercontent.com/energy65/yl-zy/main/葵花影视网.py
 水月影视 PY|水月影视丨[1080P]|type: 3|api: https://cdn.akaere.online/https://raw.githubusercontent.com/energy65/yl-zy/main/水月影视.py
@@ -231,10 +231,11 @@ yuetingba|🍊悦听吧|type: 3|api: https://cdn.akaere.online/https://raw.githu
 14|👖4k|type: 3|api: https://jsnz.pages.dev/f/af676592.py
 15|👖APP|type: 3|api: https://jsnz.pages.dev/f/77cec76a.py
 16|👖PY|type: 3|api: https://jsnz.pages.dev/f/e1aeef83.py
-21|👖FM|type: 3|api: https://jsnz.pages.dev/f/cec31b11.py
-22|👖API|type: 3|api: https://jsnz.pages.dev/f/cf616b2f.py
-24|👖听书|type: 3|api: https://jsnz.pages.dev/f/d44dd2cf.py
-25|👖有声|type: 3|api: https://jsnz.pages.dev/f/e126d1e4.py
+20|👖FM|type: 3|api: https://jsnz.pages.dev/f/cec31b11.py
+21|👖API|type: 3|api: https://jsnz.pages.dev/f/cf616b2f.py
+23|👖听书|type: 3|api: https://jsnz.pages.dev/f/d44dd2cf.py
+24|👖有声|type: 3|api: https://jsnz.pages.dev/f/e126d1e4.py
+26|👖广东|type: 3|api: https://jsnz.pages.dev/f/06370ddf.py
 测试专用|📌测试|type: 3|api: https://jsnz.pages.dev/f/e7124867.py
 追番达人|🐂达人｜平安™|type: 3|api: https://pan.vma.cc/pan/down.php/5ee3676775064c1a83199653817a8104.py
 聚搜|🚗聚搜｜平安™|type: 3|api: https://13826.kstore.vip/AppToV5.py
@@ -242,6 +243,9 @@ yuetingba|🍊悦听吧|type: 3|api: https://cdn.akaere.online/https://raw.githu
 山楂影视|💥｜山楂 | 影视|type: 3|api: https://chigua.eu.org/py/山楂影视.py
 哔哩直播py|🌇｜哔哩｜直播|type: 3|api: https://chigua.eu.org/py/哔哩直播.py
 爱听音乐py|♦｜爱听｜音乐|type: 3|api: https://chigua.eu.org/py/爱听音乐.py
+妙看|🌀妙看｜1920|type: 3|api: https://cdn.akaere.online/https://raw.githubusercontent.com/IY-CPU/IY/main/lib/4kvms.py
+22|👖API|type: 3|api: https://jsnz.pages.dev/f/cf616b2f.py
+25|👖有声|type: 3|api: https://jsnz.pages.dev/f/e126d1e4.py
 py_xlys|雪落影视[py]|type: 3|api: https://clun.top/py/xlys.py
 py_dantatv|蛋挞影视[py]|type: 3|api: https://clun.top/py/dantatv.py
 py_ysttv|影视天堂[py]|type: 3|api: https://clun.top/py/ysttv.py
@@ -252,8 +256,6 @@ py_apples|苹果[py]|type: 3|api: https://clun.top/py/apples.py
 星辰影院|🪐星辰|type: 3|api: https://mpimg.cn/down.php/a89881364b7134fb2db0ab0ddeffa018.py
 人人影视|♨️人人｜影视|type: 3|api: https://17264.kstore.space/人人影视.py
 漫闪|漫闪|type: 3|api: https://mpimg.cn/down.php/37a8852cebefc099a91b65fcccb5a375.py
-20|👖FM|type: 3|api: https://jsnz.pages.dev/f/cec31b11.py
-23|👖听书|type: 3|api: https://jsnz.pages.dev/f/d44dd2cf.py
 多多|🌀多多｜1920|type: 3|api: https://gh-proxy.com/https://raw.githubusercontent.com/IY-CPU/IY/main/lib/dd.py
 聚搜影|聚搜影视|type: 3|api: https://pan.szfx.top/down.php/56ac2028f2dd8336dccad017927cbef1.py
 未来赶不上|赶不上未来|type: 3|api: https://mpimg.cn/down.php/efe726ad69c79898714773fc6ab499af.py

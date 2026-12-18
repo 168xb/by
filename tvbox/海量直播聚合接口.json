@@ -1099,6 +1099,12 @@
       "source": "豆半"
     },
     {
+      "name": "Supprise0901",
+      "url": "http://gh-proxy.org/raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt",
+      "ua": "",
+      "source": "饭太硬"
+    },
+    {
       "name": "👖裤佬体育直播",
       "url": "https://jsnzkpg.de5.net/all.m3u",
       "ua": "",
@@ -1118,7 +1124,7 @@
     },
     {
       "name": "👖裤佬虎牙直播",
-      "url": "https://hyhy.445569.xyz/live.m3u",
+      "url": "https://hhhy.445569.xyz/live.m3u",
       "ua": "",
       "source": "裤佬"
     },
@@ -1155,6 +1161,12 @@
     {
       "name": "👖裤佬TikTok直播",
       "url": "https://tiktok.445569.xyz/live.m3u",
+      "ua": "",
+      "source": "裤佬"
+    },
+    {
+      "name": "🍿华视界APP抓包",
+      "url": "http://39.103.61.252:1230//hsj_live.php?token=28ac208ab34373b02f76de624851fabf",
       "ua": "",
       "source": "裤佬"
     },
@@ -1263,12 +1275,6 @@
     {
       "name": "EPG直播",
       "url": "https://cdn.akaere.online/https://raw.githubusercontent.com/Wirili/IPTV/main/live.txt",
-      "ua": "",
-      "source": "东篱"
-    },
-    {
-      "name": "电视直播1线",
-      "url": "http://gh-proxy.org/raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt",
       "ua": "",
       "source": "东篱"
     },
