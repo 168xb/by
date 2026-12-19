@@ -1,4 +1,4 @@
-TVBox 接口抓取报告  20261218_171447
+TVBox 接口抓取报告  20261219_165655
 ==============================================================
 
 [X4更新专用接口] 
@@ -126,15 +126,15 @@ TVBox 接口抓取报告  20261218_171447
   文件: tvbox/潇洒.json
   成功URL: https://9877.kstore.space/sun.json
 
-[嗨哥魔改] 
-  状态: FAILED
-  文件: None
-  成功URL: 
+[嗨哥魔改] okhttp/3.15
+  状态: TEXT
+  文件: tvbox/嗨哥魔改.json
+  成功URL: https://api.hgyx.vip/hgyx.json
 
-[老张] 
-  状态: FAILED
-  文件: None
-  成功URL: 
+[老张] okhttp/3.15
+  状态: JSON
+  文件: tvbox/老张.json
+  成功URL: https://zhangqun1818.serv00.net/zq/api.json
 
 [挺好] okhttp/3.15
   状态: JSON
@@ -156,10 +156,10 @@ TVBox 接口抓取报告  20261218_171447
   文件: tvbox/分享者.json
   成功URL: http://hucongrong.web3v.work/风水/fxz/fxz.json
 
-[传说] 
-  状态: FAILED
-  文件: None
-  成功URL: 
+[传说] okhttp/3.15
+  状态: TEXT
+  文件: tvbox/传说.json
+  成功URL: http://tjf1100.serv00.net
 
 [俊宇] okhttp/3.15
   状态: JSON
@@ -296,10 +296,10 @@ TVBox 接口抓取报告  20261218_171447
   文件: tvbox/NewBox点播.json
   成功URL: http://itv666.cc/aowu/config.webp
 
-[影视仓] okhttp/3.15
-  状态: JSON
-  文件: tvbox/影视仓.json
-  成功URL: http://影视仓.com
+[影视仓] 
+  状态: FAILED
+  文件: None
+  成功URL: 
 
 [茄子] okhttp/3.15
   状态: JSON
@@ -311,10 +311,10 @@ TVBox 接口抓取报告  20261218_171447
   文件: tvbox/宝盒.json
   成功URL: http://xn--6orr3pi6g9uu.top
 
-[余生的客栈] 
-  状态: FAILED
-  文件: None
-  成功URL: 
+[余生的客栈] okhttp/3.15
+  状态: JSON
+  文件: tvbox/余生的客栈.json
+  成功URL: http://ysys.lic10.cn/ys
 
 [盒子迷] okhttp/3.15
   状态: JSON
@@ -361,10 +361,10 @@ TVBox 接口抓取报告  20261218_171447
   文件: None
   成功URL: 
 
-[HG] 
-  状态: FAILED
-  文件: None
-  成功URL: 
+[HG] okhttp/3.15
+  状态: TEXT
+  文件: tvbox/HG.json
+  成功URL: https://api.hgyx.vip/hgyx.json
 
 [天微] 
   状态: FAILED
