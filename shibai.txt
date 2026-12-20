@@ -1,6 +1,6 @@
-TVBox 抓取失败接口报告  20261219_165655
+TVBox 抓取失败接口报告  20261220_170425
 ==============================================================
-失败接口数: 27 / 总数: 102
+失败接口数: 28 / 总数: 102
 ==============================================================
 
 [1] X4更新专用接口
@@ -110,32 +110,37 @@ TVBox 抓取失败接口报告  20261219_165655
     尝试过的源 (1 个):
       - https://15487.kstore.space/%E5%A4%A9%E5%BE%AE.txt
 
-[22] 酷喵1.1
+[22] 超玩家
+    状态: FAILED
+    尝试过的源 (1 个):
+      - https://8492.kstore.space/超玩家影视仓库/影视线路/fty/ncwj
+
+[23] 酷喵1.1
     状态: FAILED
     尝试过的源 (1 个):
       - https://15487.kstore.space/%E9%85%B7%E5%96%B5-1.1%281%29.txt
 
-[23] 酷喵①
+[24] 酷喵①
     状态: FAILED
     尝试过的源 (1 个):
       - https://15487.kstore.space/%E9%85%B71.txt
 
-[24] 酷喵②
+[25] 酷喵②
     状态: FAILED
     尝试过的源 (1 个):
       - https://15487.kstore.space/%E9%85%B72.txt
 
-[25] 酷喵③
+[26] 酷喵③
     状态: FAILED
     尝试过的源 (1 个):
       - https://15487.kstore.space/%E9%85%B73.txt
 
-[26] 蜀山
+[27] 蜀山
     状态: FAILED
     尝试过的源 (1 个):
       - https://raw.githubusercontent.com/tianjitop/xiaosa/main/sun.json
 
-[27] 兔小贝
+[28] 兔小贝
     状态: FAILED
     尝试过的源 (1 个):
       - https://raw.githubusercontent.com/lubin776/0/refs/heads/main/tvbox/b1.json
