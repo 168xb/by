@@ -3020,9 +3020,9 @@
     },
     {
       "key": "26",
-      "name": "👖广东",
+      "name": "👖课堂",
       "type": 3,
-      "api": "https://jsnz.pages.dev/f/06370ddf.py",
+      "api": "https://jsnz.pages.dev/f/f7921d29.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -3032,6 +3032,15 @@
       "name": "UC盘",
       "type": 3,
       "api": "https://meow.668yun.top/api/s/qL9DBFJVAetJWLVTRCl5oLYzuInsydmL/网盘搜索.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "27",
+      "name": "👖广东",
+      "type": 3,
+      "api": "https://jsnz.pages.dev/f/06370ddf.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
