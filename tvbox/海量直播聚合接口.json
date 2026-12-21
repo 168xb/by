@@ -68,7 +68,7 @@
     },
     {
       "name": "港澳台",
-      "url": "http://rihou.cc:567/gggg.nzk",
+      "url": "http://62.210.89.250:24696/?list=txt",
       "ua": "",
       "source": "影视仓"
     },
@@ -443,6 +443,12 @@
       "url": "https://php.946985.filegear-sg.me/jackTV.m3u",
       "ua": "",
       "source": "七星在线"
+    },
+    {
+      "name": "港澳台1线",
+      "url": "http://rihou.cc:567/gggg.nzk",
+      "ua": "",
+      "source": "二月红"
     },
     {
       "name": "zb260915",
