@@ -43,6 +43,15 @@
       "api": "http://xn--oev29b.top/files/py/山楂影视.py"
     },
     {
+      "key": "AI看剧APP",
+      "name": "AI看剧APP",
+      "type": 3,
+      "api": "http://xn--oev29b.top/files/py/AI看剧APP.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "nmvm",
       "name": "📺央视直播",
       "type": 3,
