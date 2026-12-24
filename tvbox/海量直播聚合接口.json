@@ -451,6 +451,12 @@
       "source": "二月红"
     },
     {
+      "name": "nhzb",
+      "url": "https://gh.llkk.cc/https://raw.githubusercontent.com/niubihu1/tvbox/main/live.txt",
+      "ua": "okhttp/3",
+      "source": "源力forever"
+    },
+    {
       "name": "zb260915",
       "url": "http://114.66.29.121:8888/down/EjMztmvzlVmy.txt",
       "ua": "okhttp/3",
