@@ -1,6 +1,6 @@
-TVBox 抓取失败接口报告  20261225_175753
+TVBox 抓取失败接口报告  20261226_173013
 ==============================================================
-失败接口数: 31 / 总数: 102
+失败接口数: 32 / 总数: 102
 ==============================================================
 
 [1] X4更新专用接口
@@ -70,15 +70,15 @@ TVBox 抓取失败接口报告  20261225_175753
     尝试过的源 (1 个):
       - http://rihou.vip:55/天天开心
 
-[14] 分享者
+[14] 老张
     状态: FAILED
     尝试过的源 (1 个):
-      - http://hucongrong.web3v.work/风水/fxz/fxz.json
+      - https://zhangqun1818.serv00.net/zq/api.json
 
-[15] 俊宇
+[15] 传说
     状态: FAILED
     尝试过的源 (1 个):
-      - http://home.jundie.top:81/top98.json
+      - http://tjf1100.serv00.net
 
 [16] 七星在线
     状态: FAILED
@@ -105,57 +105,62 @@ TVBox 抓取失败接口报告  20261225_175753
     尝试过的源 (1 个):
       - https://15487.kstore.space/%E5%AE%9C%E4%BC%98%E7%B2%BE%E9%80%89.txt
 
-[21] 盒子迷
+[21] 余生的客栈
+    状态: FAILED
+    尝试过的源 (1 个):
+      - http://ysys.lic10.cn/ys
+
+[22] 盒子迷
     状态: FAILED
     尝试过的源 (1 个):
       - https://盒子迷.top/禁止贩卖
 
-[22] 老农民
+[23] 老农民
     状态: FAILED
     尝试过的源 (1 个):
       - https://15487.kstore.space/%E8%80%81%E5%86%9C%E6%B0%91.txt
 
-[23] 澜露
+[24] 澜露
     状态: FAILED
     尝试过的源 (1 个):
       - https://gitee.com/hulanlu/04/raw/master/lanlu.json
 
-[24] 天微
+[25] 天微
     状态: FAILED
     尝试过的源 (1 个):
       - https://15487.kstore.space/%E5%A4%A9%E5%BE%AE.txt
 
-[25] 盒子短剧
+[26] 盒子短剧
     状态: FAILED
     尝试过的源 (1 个):
       - https://盒子迷.top/短剧
 
-[26] 酷喵1.1
+[27] 酷喵1.1
     状态: FAILED
     尝试过的源 (1 个):
       - https://15487.kstore.space/%E9%85%B7%E5%96%B5-1.1%281%29.txt
 
-[27] 酷喵①
+[28] 酷喵①
     状态: FAILED
     尝试过的源 (1 个):
       - https://15487.kstore.space/%E9%85%B71.txt
 
-[28] 酷喵②
+[29] 酷喵②
     状态: FAILED
     尝试过的源 (1 个):
       - https://15487.kstore.space/%E9%85%B72.txt
 
-[29] 酷喵③
+[30] 酷喵③
     状态: FAILED
     尝试过的源 (1 个):
       - https://15487.kstore.space/%E9%85%B73.txt
 
-[30] 蜀山
+[31] 蜀山
     状态: FAILED
     尝试过的源 (1 个):
       - https://raw.githubusercontent.com/tianjitop/xiaosa/main/sun.json
 
-[31] 兔小贝
+[32] 兔小贝
     状态: FAILED
     尝试过的源 (1 个):
       - https://raw.githubusercontent.com/lubin776/0/refs/heads/main/tvbox/b1.json
