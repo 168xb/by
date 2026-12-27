@@ -1,10 +1,10 @@
 {
-  "spider": "https://xiuxiu-pro-new.meitudata.com/posters/59a04682429de6802fdea4cebf0d0e76.jpg;md5;95f26899d1e3329c032aff66d595eed2",
+  "spider": "https://xiuxiu-pro-new.meitudata.com/posters/f416b8c754c5fd75b8848d0081b4d821.jpg;md5;9d27dfc2e257edd2f1a0f34a115be155",
   "wallpaper": "https://t.alcy.cc/fj",
   "sites": [
     {
       "key": "点我切源",
-      "name": "超玩家影视⛅12月08🌨️修复百度❄️添加红果短剧等部分线路🍎",
+      "name": "超玩家影视⛅12月27🌨️修复百度❄️添加红果短剧等部分线路🍎",
       "type": 3,
       "api": "csp_DouDouGuard",
       "indexs": 1,
@@ -28,6 +28,17 @@
       }
     },
     {
+      "key": "config",
+      "name": "🍎红果┃授权扫码",
+      "type": 3,
+      "jar": "https://ncstatic.clewm.net/rsrc/2026/1218/19/ae5a060fe8c8467da2c77f85d89ce1f2.png",
+      "api": "csp_PanConfig",
+      "searchable": 0,
+      "ext": {
+        "danmu": true
+      }
+    },
+    {
       "key": "玩偶",
       "name": "👽玩偶哥哥┃4K弹幕",
       "type": 3,
@@ -41,10 +52,21 @@
       }
     },
     {
+      "key": "cy_hetunmanju",
+      "name": "🐡河豚┃漫剧",
+      "type": 3,
+      "jar": "https://ncstatic.clewm.net/rsrc/2026/1218/19/ae5a060fe8c8467da2c77f85d89ce1f2.png",
+      "api": "csp_HetunManju",
+      "group": "短剧",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "红果·短剧",
       "name": "🍎红果┃短剧",
       "type": 3,
-      "jar": "https://ncstatic.clewm.net/rsrc/2026/1206/00/7fc50fbc486d13937f8d8ca6c1ba19d7.PNG",
+      "jar": "https://ncstatic.clewm.net/rsrc/2026/1218/19/ae5a060fe8c8467da2c77f85d89ce1f2.png",
       "api": "csp_HongGuo",
       "searchable": 1,
       "quickSearch": 0,
@@ -58,7 +80,7 @@
       "key": "直播",
       "name": "📺电视┃直播",
       "type": 3,
-      "jar": "https://ncstatic.clewm.net/rsrc/2026/1206/00/7fc50fbc486d13937f8d8ca6c1ba19d7.PNG",
+      "jar": "https://ncstatic.clewm.net/rsrc/2026/1218/19/ae5a060fe8c8467da2c77f85d89ce1f2.png",
       "api": "csp_MiGu",
       "searchable": 0,
       "quickSearch": 0,
@@ -78,7 +100,7 @@
       "key": "华数",
       "name": "☕咖啡┃老剧",
       "type": 3,
-      "jar": "https://ncstatic.clewm.net/rsrc/2026/1206/00/7fc50fbc486d13937f8d8ca6c1ba19d7.PNG",
+      "jar": "https://ncstatic.clewm.net/rsrc/2026/1218/19/ae5a060fe8c8467da2c77f85d89ce1f2.png",
       "api": "csp_JingCai",
       "searchable": 1,
       "quickSearch": 0,
@@ -91,7 +113,7 @@
       "key": "mino",
       "name": "📱MiNO┃影视",
       "type": 3,
-      "jar": "https://ncstatic.clewm.net/rsrc/2026/1206/00/7fc50fbc486d13937f8d8ca6c1ba19d7.PNG",
+      "jar": "https://ncstatic.clewm.net/rsrc/2026/1218/19/ae5a060fe8c8467da2c77f85d89ce1f2.png",
       "api": "csp_MiNO",
       "searchable": 1,
       "quickSearch": 0,
@@ -105,7 +127,7 @@
       "key": "AppRJ",
       "name": "⚡秒播┃影视",
       "type": 3,
-      "jar": "https://ncstatic.clewm.net/rsrc/2026/1206/00/7fc50fbc486d13937f8d8ca6c1ba19d7.PNG",
+      "jar": "https://ncstatic.clewm.net/rsrc/2026/1218/19/ae5a060fe8c8467da2c77f85d89ce1f2.png",
       "api": "csp_AppRJ",
       "searchable": 1,
       "quickSearch": 1,
@@ -120,7 +142,7 @@
       "key": "symx",
       "name": "🌿木兮┃影视",
       "type": 3,
-      "jar": "https://ncstatic.clewm.net/rsrc/2026/1206/00/7fc50fbc486d13937f8d8ca6c1ba19d7.PNG",
+      "jar": "https://ncstatic.clewm.net/rsrc/2026/1218/19/ae5a060fe8c8467da2c77f85d89ce1f2.png",
       "api": "csp_Symx",
       "searchable": 1,
       "quickSearch": 1,
@@ -135,7 +157,7 @@
       "key": "KanJuMe",
       "name": "🌍世界┃影视",
       "type": 3,
-      "jar": "https://ncstatic.clewm.net/rsrc/2026/1206/00/7fc50fbc486d13937f8d8ca6c1ba19d7.PNG",
+      "jar": "https://ncstatic.clewm.net/rsrc/2026/1218/19/ae5a060fe8c8467da2c77f85d89ce1f2.png",
       "api": "csp_KanJuMe",
       "searchable": 1,
       "quickSearch": 1,
@@ -149,7 +171,7 @@
       "key": "Mhdy",
       "name": "🎬猎手┃影视",
       "type": 3,
-      "jar": "https://ncstatic.clewm.net/rsrc/2026/1206/00/7fc50fbc486d13937f8d8ca6c1ba19d7.PNG",
+      "jar": "https://ncstatic.clewm.net/rsrc/2026/1218/19/ae5a060fe8c8467da2c77f85d89ce1f2.png",
       "api": "csp_Mhdy",
       "searchable": 1,
       "quickSearch": 1,
@@ -161,7 +183,7 @@
       "key": "Mahua",
       "name": "🍡麻花┃1080P",
       "type": 3,
-      "jar": "https://ncstatic.clewm.net/rsrc/2026/1206/00/7fc50fbc486d13937f8d8ca6c1ba19d7.PNG",
+      "jar": "https://ncstatic.clewm.net/rsrc/2026/1218/19/ae5a060fe8c8467da2c77f85d89ce1f2.png",
       "api": "csp_Mahua",
       "searchable": 1,
       "quickSearch": 1,
@@ -171,7 +193,7 @@
       "key": "YunYun",
       "name": "💠云韵┃1080P",
       "type": 3,
-      "jar": "https://ncstatic.clewm.net/rsrc/2026/1206/00/7fc50fbc486d13937f8d8ca6c1ba19d7.PNG",
+      "jar": "https://ncstatic.clewm.net/rsrc/2026/1218/19/ae5a060fe8c8467da2c77f85d89ce1f2.png",
       "api": "csp_YunYun",
       "searchable": 1,
       "quickSearch": 1,
@@ -181,7 +203,7 @@
       "key": "dongpian",
       "name": "📼懂片┃影视",
       "type": 3,
-      "jar": "https://ncstatic.clewm.net/rsrc/2026/1206/00/7fc50fbc486d13937f8d8ca6c1ba19d7.PNG",
+      "jar": "https://ncstatic.clewm.net/rsrc/2026/1218/19/ae5a060fe8c8467da2c77f85d89ce1f2.png",
       "api": "csp_DongPianDi",
       "searchable": 1,
       "quickSearch": 1,
@@ -191,7 +213,7 @@
       "key": "Gulu",
       "name": "🌀咕噜┃影视",
       "type": 3,
-      "jar": "https://ncstatic.clewm.net/rsrc/2026/1206/00/7fc50fbc486d13937f8d8ca6c1ba19d7.PNG",
+      "jar": "https://ncstatic.clewm.net/rsrc/2026/1218/19/ae5a060fe8c8467da2c77f85d89ce1f2.png",
       "api": "csp_Gulu",
       "searchable": 1,
       "quickSearch": 1,
@@ -205,7 +227,7 @@
       "key": "ShanJu",
       "name": "⚡闪剧┃影视",
       "type": 3,
-      "jar": "https://ncstatic.clewm.net/rsrc/2026/1206/00/7fc50fbc486d13937f8d8ca6c1ba19d7.PNG",
+      "jar": "https://ncstatic.clewm.net/rsrc/2026/1218/19/ae5a060fe8c8467da2c77f85d89ce1f2.png",
       "api": "csp_ShanJu",
       "searchable": 1,
       "quickSearch": 1,
@@ -217,8 +239,8 @@
       "key": "Gz360",
       "name": "🌻瓜子┃影视",
       "type": 3,
-      "jar": "https://ncstatic.clewm.net/rsrc/2026/1206/00/7fc50fbc486d13937f8d8ca6c1ba19d7.PNG",
-      "api": "csp_Gz360",
+      "jar": "https://ncstatic.clewm.net/rsrc/2026/1218/19/ae5a060fe8c8467da2c77f85d89ce1f2.png",
+      "api": "csp_GuaZi",
       "searchable": 1,
       "quickSearch": 0,
       "timeout": 12,
@@ -231,7 +253,7 @@
       "key": "hanju",
       "name": "🇰🇷韩剧┃影视",
       "type": 3,
-      "jar": "https://ncstatic.clewm.net/rsrc/2026/1206/00/7fc50fbc486d13937f8d8ca6c1ba19d7.PNG",
+      "jar": "https://ncstatic.clewm.net/rsrc/2026/1218/19/ae5a060fe8c8467da2c77f85d89ce1f2.png",
       "api": "csp_HanJuTV",
       "searchable": 1,
       "quickSearch": 1,
@@ -241,25 +263,10 @@
       }
     },
     {
-      "key": "JpysWorld",
-      "name": "🥇金牌┃1080P",
-      "type": 3,
-      "jar": "https://ncstatic.clewm.net/rsrc/2026/1206/00/7fc50fbc486d13937f8d8ca6c1ba19d7.PNG",
-      "api": "csp_Jpys",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": {
-        "site": "https://yvyeigh.com",
-        "danmu": true,
-        "danmu_api": "https://dm.211.li/nonay"
-      }
-    },
-    {
       "key": "xifan",
       "name": "🥣稀饭┃动漫",
       "type": 3,
-      "jar": "https://ncstatic.clewm.net/rsrc/2026/1206/00/7fc50fbc486d13937f8d8ca6c1ba19d7.PNG",
+      "jar": "https://ncstatic.clewm.net/rsrc/2026/1218/19/ae5a060fe8c8467da2c77f85d89ce1f2.png",
       "api": "csp_XiFanAcg",
       "searchable": 1,
       "quickSearch": 1,
@@ -273,7 +280,7 @@
       "key": "瓜子体育",
       "name": "⚽瓜子┃体育",
       "type": 3,
-      "jar": "https://ncstatic.clewm.net/rsrc/2026/1206/00/7fc50fbc486d13937f8d8ca6c1ba19d7.PNG",
+      "jar": "https://ncstatic.clewm.net/rsrc/2026/1218/19/ae5a060fe8c8467da2c77f85d89ce1f2.png",
       "api": "csp_GuaziTY",
       "searchable": 0,
       "quickSearch": 0,
@@ -294,7 +301,7 @@
       "key": "Kanqiu",
       "name": "⚽叭叭┃体育",
       "type": 3,
-      "jar": "https://ncstatic.clewm.net/rsrc/2026/1206/00/7fc50fbc486d13937f8d8ca6c1ba19d7.PNG",
+      "jar": "https://ncstatic.clewm.net/rsrc/2026/1218/19/ae5a060fe8c8467da2c77f85d89ce1f2.png",
       "api": "csp_KanQiu",
       "searchable": 0,
       "quickSearch": 0,
@@ -315,7 +322,7 @@
       "key": "半日99",
       "name": "🌞半日┃影视",
       "type": 3,
-      "jar": "https://ncstatic.clewm.net/rsrc/2026/1206/00/7fc50fbc486d13937f8d8ca6c1ba19d7.PNG",
+      "jar": "https://ncstatic.clewm.net/rsrc/2026/1218/19/ae5a060fe8c8467da2c77f85d89ce1f2.png",
       "api": "csp_App99",
       "ext": {
         "host": "http://103.217.190.91:19987/app/bn",
@@ -333,7 +340,7 @@
       "key": "AppDramaPingguo",
       "name": "🍏苹果┃影视",
       "type": 3,
-      "jar": "https://ncstatic.clewm.net/rsrc/2026/1206/00/7fc50fbc486d13937f8d8ca6c1ba19d7.PNG",
+      "jar": "https://ncstatic.clewm.net/rsrc/2026/1218/19/ae5a060fe8c8467da2c77f85d89ce1f2.png",
       "api": "csp_AppDramaV5",
       "searchable": 1,
       "quickSearch": 1,
@@ -357,7 +364,7 @@
       "key": "橘子",
       "name": "🍊橘子┃影视",
       "type": 3,
-      "jar": "https://ncstatic.clewm.net/rsrc/2026/1206/00/7fc50fbc486d13937f8d8ca6c1ba19d7.PNG",
+      "jar": "https://ncstatic.clewm.net/rsrc/2026/1218/19/ae5a060fe8c8467da2c77f85d89ce1f2.png",
       "api": "csp_AppDrama",
       "searchable": 1,
       "quickSearch": 1,
@@ -379,7 +386,7 @@
       "key": "南瓜视频APP",
       "name": "🎃南瓜┃影视",
       "type": 3,
-      "jar": "https://ncstatic.clewm.net/rsrc/2026/1206/00/7fc50fbc486d13937f8d8ca6c1ba19d7.PNG",
+      "jar": "https://ncstatic.clewm.net/rsrc/2026/1218/19/ae5a060fe8c8467da2c77f85d89ce1f2.png",
       "api": "csp_Lanlan",
       "ext": {
         "appId": "10003",
@@ -405,7 +412,7 @@
       "key": "AppTd",
       "name": "💃糖豆┃舞蹈",
       "type": 3,
-      "jar": "https://ncstatic.clewm.net/rsrc/2026/1206/00/7fc50fbc486d13937f8d8ca6c1ba19d7.PNG",
+      "jar": "https://ncstatic.clewm.net/rsrc/2026/1218/19/ae5a060fe8c8467da2c77f85d89ce1f2.png",
       "api": "csp_AppTd",
       "searchable": 1,
       "quickSearch": 1,
@@ -847,15 +854,6 @@
       ]
     },
     {
-      "key": "YGP",
-      "name": "🚀荐影┃预告片",
-      "type": 3,
-      "api": "csp_YGPGuard",
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 0
-    },
-    {
       "key": "alllive",
       "name": "🎮一直播┃直播",
       "type": 3,
@@ -898,6 +896,15 @@
         "ratio": 1.597
       },
       "ext": {}
+    },
+    {
+      "key": "AiDj",
+      "name": "❤️AI剧┃弹幕",
+      "type": 3,
+      "api": "csp_AiDjGuard",
+      "quickSearch": 0,
+      "searchable": 1,
+      "changeable": 0
     },
     {
       "key": "seed",
@@ -1084,21 +1091,6 @@
       "changeable": 1
     },
     {
-      "key": "AiDj",
-      "name": "❤️AI剧┃弹幕",
-      "type": 3,
-      "api": "csp_AiDjGuard",
-      "ext": {
-        "type": "video",
-        "name": "短剧",
-        "danMu": false
-      },
-      "indexs": 0,
-      "quickSearch": 1,
-      "searchable": 1,
-      "changeable": 0
-    },
-    {
       "key": "新6V",
       "name": "🧲新6V┃磁力",
       "type": 3,
@@ -1120,10 +1112,10 @@
       "changeable": 1
     },
     {
-      "key": "看球",
-      "name": "⚽八八┃看球",
+      "key": "九五",
+      "name": "⚽九五┃看球",
       "type": 3,
-      "api": "csp_KanqiuGuard",
+      "api": "csp_K9580Guard",
       "timeout": 10,
       "searchable": 0,
       "changeable": 0,
@@ -1452,17 +1444,17 @@
   "logo": "https://s1.imagehub.cc/images/2025/01/15/e8b21391c58ed454c13ade26c003e857.gif",
   "lives": [
     {
-      "name": "☁咪咕TV直播☁",
-      "type": 0,
-      "url": "http://8.137.121.66:20241",
-      "playerType": 1
-    },
-    {
       "name": "☁裤佬IPTV直播☁",
       "type": 0,
       "playerType": 2,
       "url": "https://iptv.445569.xyz/live.m3u",
       "ua": "bingcha/1.1 (mianfeifenxiang) "
+    },
+    {
+      "name": "☁华视界TV直播☁",
+      "type": 0,
+      "url": "http://39.103.61.252:1230//hsj_live.php?token=28ac208ab34373b02f76de624851fabf",
+      "playerType": 1
     },
     {
       "name": "☁易发TV☁",

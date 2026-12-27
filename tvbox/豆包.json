@@ -88,6 +88,18 @@
       }
     },
     {
+      "key": "短剧搜",
+      "name": "短剧搜",
+      "type": 3,
+      "api": "https://meow.668yun.top/c/ngxlqOPlzeGo/短剧搜.py"
+    },
+    {
+      "key": "Emby",
+      "name": "Emby",
+      "type": 3,
+      "api": "https://meow.668yun.top/api/s/l43GNls2iZsvr6em51X5xr66DTRrhdZJ/Emby4K.py"
+    },
+    {
       "key": "椰子",
       "name": "椰子",
       "type": 3,
@@ -468,15 +480,6 @@
       "name": "🥇金牌｜影视",
       "type": 3,
       "api": "https://meow.668yun.top/api/s/CoCWMqhRrncdz5AYheeuatvSTsTXfFnl/金牌影院.js"
-    },
-    {
-      "key": "Emby",
-      "name": "Emby",
-      "type": 3,
-      "api": "https://17264.kstore.space/Emby.js",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
     },
     {
       "key": "哔幕",
