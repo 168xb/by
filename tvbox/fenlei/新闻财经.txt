@@ -7,11 +7,11 @@ ABCNews,http://198.16.100.90:8278/abcnews_glo/playlist.m3u8?tid=MAEA675992936759
 abc news,https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8
 abc news,https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index_6.m3u8
 ABCNews[1280x720],http://50.7.238.114:8278/abcnews_glo/playlist.m3u8?tid=MAEA6759929367599293&ct=19225&tsum=edd59704e2182262583ea5b0e1093b9d
-ABC News AU,https://tv123.cc.cd/live.php?ch=2280&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=15bdcab6b7574ba9c253d5b5437556bc02017d57f89cd306cee57c9210ee9d1c
+ABC News AU,https://tv123.cc.cd/live.php?ch=2313&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=cb269eb70553b03245d6f465d2a46b7bba9fe81bfccef3a7e64e9a3cb76f0767
 ABC News Australia,https://stream1.freetv.fun/abc-news-australia-1.m3u8
 ABC News Australia,https://stream1.freetv.fun/abc-news-australia-2.ctv
 ABC News Australia (720p),https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index_5.m3u8
-ABC News Live,https://tv123.cc.cd/live.php?ch=2268&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=4b6d4ca022eaedcff38db763fa370507ac250e250e7ed48a17e5177efba0e68e
+ABC News Live,https://tv123.cc.cd/live.php?ch=2301&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=776833bdb1700d4bf766ddde531d9d6526b989ea270fd0d6969fe2678ade45a3
 ABC News Live 1,https://abcnews-streams.akamaized.net/hls/live/2023560/abcnews1/master.m3u8
 ABC News Live 10,https://abcnews-streams.akamaized.net/hls/live/2023569/abcnews10/master.m3u8
 ABC News Live 2,https://abcnews-streams.akamaized.net/hls/live/2023561/abcnews2/master.m3u8
@@ -38,18 +38,18 @@ BBC NEWS,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709032
 BBC NEWS,https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8
 BBC NEWS,https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv8/b=827008/a=pa4/b=128000/main.m3u8
 BBC News,http://125.227.210.55:8165/VideoInput/play.ts
-BBC News,https://tv123.cc.cd/live.php?ch=1587&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=974017fe471fe45340e51dcd2d98a5963390bf19a4e54c936329669f8b1725c6
-BBC News,https://tv123.cc.cd/live.php?ch=1666&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=b71e19af4530fb191c7f57fd8507532c862befa102cdb14d885c3bbef4f4d174
+BBC News,https://tv123.cc.cd/live.php?ch=1620&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=6bcfc64f0ff1caa2a1332c96b7a358550b6f9f9f0fcb019793476442a9176c5a
+BBC News,https://tv123.cc.cd/live.php?ch=1699&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=793d94b477369da9b46d60b5eef2a417fce254dbcdc80f3f04a77382cfcac7a9
 BBC News Asia Pacific,https://cdn4.skygo.mn/live/disk1/BBC_News/HLSv3-FTA/BBC_News.m3u8
-BBC News International,https://tv123.cc.cd/live.php?ch=2259&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=0936dffeef736b07e715c56cbe40c7dd0d43c4dbda3af8b982a6f4a4c19cdf80
+BBC News International,https://tv123.cc.cd/live.php?ch=2292&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=d52c3fe7d965c643e5b0fb879b2871476780963c5d2818d8a426cab4bcfd2873
 BBCNewsInternational,https://d3pxo1qcgzxtxs.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-linear-amc-hlsv3/5ab832c0-311a-4705-9535-5e54ad64b21e/5.m3u8
-BBC News UK,https://tv123.cc.cd/live.php?ch=2260&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=14809188ce9649902c5bef98f2b4fbdcb1fc6c7456cb3c6b68fccb331dda7631
+BBC News UK,https://tv123.cc.cd/live.php?ch=2293&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=c43bbff15c3ac5b4f7aeb2fee818e4b18b1f41d070cc02dcae7565201d8e2ca4
 BBC WORLD NEWS,http://103.199.161.254/Content/bbcworld/Live/Channel(BBCworld)/Stream(02)/index.m3u8
 BBC WORLD NEWS,http://23.237.104.106:8080/USA_BBC_NEWS/mpegts
 BBC World News,https://smart.dxjc.pp.ua/smart.php?id=Bbcnews&token=tmxk
 BBC World News,https://smart.dxjc.pp.ua/smart.php?id=bbcnews_twn&token=tmxk
 BBC World News,https://smart.dxjc.pp.ua/smart.php?id=bbcworldnews_antik&token=tmxk
-BBC World News,https://tv123.cc.cd/live.php?ch=1766&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=60d7ea79881739cbe49f24db066727093cf7cb6ac1b9fd82bbd0dc1e8951680c
+BBC World News,https://tv123.cc.cd/live.php?ch=1799&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=e247ce976e6c1c5f5de5d42a6777e86040d3bafe6e61d1b4e8a67e113493d41b
 BBCWorldNews[1280x720],http://198.16.100.90:8278/bbcnews_twn/playlist.m3u8?tid=MF3F9344101593441015&ct=19254&tsum=ee2dfdc43081584c1c81ddf78256bf30
 BERNAMA NEWS,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708973.m3u8
 Bloomberg News,https://smart.dxjc.pp.ua/smart.php?id=bloomberg_twn&token=tmxk
@@ -68,42 +68,41 @@ canada 600新闻台,https://live.xinflix.com/Lshape/tracks-v1a1/mono.m3u8
 CBC NEWS,https://cbcrclinear-tor.akamaized.net/hls/live/2042765/CBCRCLINEAR_TOR_11/master5.m3u8
 CBC NEWS,https://jmp2.uk/stvp-CABC2300009KD
 CBC News,https://dai2.xumo.com/amagi_hls_data_xumo1212A-redboxcbcnews/CDN/playlist.m3u8
-CBC News Network CA,https://tv123.cc.cd/live.php?ch=2256&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=a17c6d3f2612352d835423ba61c56c99f3ef40f51e3e93f4b2fd3f6a9d3c414a
+CBC News Network CA,https://tv123.cc.cd/live.php?ch=2289&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=ee6dea7e201aa258d2fc64442a9df5418f53a0136372a339beafc530a8d6e202
 CBN News,https://bcovlive-a.akamaihd.net/re8d9f611ee4a490a9bb59e52db91414d/us-east-1/734546207001/playlist.m3u8
-CBS News,https://tv123.cc.cd/live.php?ch=2477&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=ebae5e933a071fc7205d36e998926a1d0f79f2c73f53af0176b2e32661af5c29
-CBS News 24/7,https://tv123.cc.cd/live.php?ch=2269&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=2f43c886047a5a786a6c6418f738cddf793299eb44993fc0843c3a31cc461a96
+CBS News,https://tv123.cc.cd/live.php?ch=2510&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=ba4dedbaae69a72992fd0dc68c72fd88d3dcc125ac5d3095e54065ef1290ad04
+CBS News 24/7,https://tv123.cc.cd/live.php?ch=2302&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=1fbd8d458499274e32f3180324d524d92537b57a2204f9fbf3e0c867c2aeefbc
 CBSNews[1280x720],http://198.16.100.90:8278/cbsn_glo/playlist.m3u8?tid=ME2E7003518970035189&ct=19225&tsum=c1cc67ff59df6d6f608a400760be0bda
 CBS News National,https://cbsn-us.cbsnstream.cbsnews.com/out/v1/55a8648e8f134e82a470f83d562deeca/master.m3u8
 CBS新闻,https://www.cbsnews.com/common/video/cbsn-ny-prod.m3u8
 CityNews Calgary,https://citynewsregional.akamaized.net/hls/live/1024053/Regional_Live_8/Video-1Mbps.m3u8
 City News Toronto,https://citynewsregional.akamaized.net/hls/live/1024052/Regional_Live_7/Video-1Mbps.m3u8
-CityNews Toronto CA,https://tv123.cc.cd/live.php?ch=1907&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=8a934d13183af1930fc3c90c36881a42c4e026c6f444731cb6ce931734d614ac
+CityNews Toronto CA,https://tv123.cc.cd/live.php?ch=1940&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=d7d0785733df0bafb6a4ac41408a1aa3ae86df3821c18058433f4ae42714393f
 CityNews Vancouver,https://citynewsregional.akamaized.net/hls/live/1024054/Regional_Live_9/Video-1Mbps.m3u8
-CityNews Vancouver CA,https://tv123.cc.cd/live.php?ch=1906&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=e977a714a0c417b74f3a3bccd145f7d02bcbf91e61315047f6417b3bc45e4725
+CityNews Vancouver CA,https://tv123.cc.cd/live.php?ch=1939&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=4b614090866a4e5cfaea52ec6cde56396bad27e6751662adbd254c63fa21d2d6
 Citytv News,https://citynewsregional.akamaized.net/hls/live/1024053/Regional_Live_8/master.m3u8
 CNA News,http://154.3.38.29/lyzx/live.php?id=25
 CNA News,http://2022.stream-link.org/playlist/cna_news.ts
 CNA亚洲新闻,http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_4.m3u8
 CNA亚洲新闻,https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8
-CNA新闻,http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8
-CNN News,https://tv123.cc.cd/live.php?ch=1777&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=344e4d7eecdd10da4c305273cbc630f24a464472db76b68c642166d98c97bb78
+CNN News,https://tv123.cc.cd/live.php?ch=1810&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=9c9f6fc129215753e057d31251dda745d25044eb624f904cd71c692fc1cfefa2
 CNN News18,https://jmp2.uk/stvp-INBD1300009QZ
 CRI 环球资讯广播,https://sk.cri.cn/905.m3u8
 CTV News,https://jmp2.uk/stvp-CA1400004AE
-CTV News Channel CA,https://tv123.cc.cd/live.php?ch=2255&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=83434ea8f61cf4a3464a56962ff6931e125a2a75f60e96e1b6cd593da3264d69
+CTV News Channel CA,https://tv123.cc.cd/live.php?ch=2288&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=411526dc2c3104c1149a5a55efc981b3a8d57022cdc6d959d8163c237c68811c
 DW News,http://2022.stream-link.org/playlist/dw_news.ts
 DW News,https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream05/streamPlaylist.m3u8
-ESPNEWS,https://tv123.cc.cd/live.php?ch=1875&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=5e7d68511fa0b55fd26098b51b87d528ca57d4ed8662e2b1bc8b669f46746dd1
+ESPNEWS,https://tv123.cc.cd/live.php?ch=1908&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=cedb21e48f0fdb7421575555ef87f356f242c533e319c6a2e871af005958c618
 Estrella News,https://estrellanews-plex.amagi.tv/playlist.m3u8
 EURO News,http://2022.stream-link.org/playlist/euro_news.ts
 Euronews,https://cdn-apne1.tsv2.amagi.tv/linear/amg00882-euronewssa-euronewsengjp-rakutenjp/playlist.m3u8
 Euronews,https://d1mpprlbe8tn2j.cloudfront.net/v1/master/7b67fbda7ab859400a821e9aa0deda20ab7ca3d2/euronewsLive/87O7AhxRUdeeIVqf/ewnsabren_eng.m3u8
 Euronews,https://euronews.alteox.app/hls/en_stream.m3u8
 Euronews,https://smart.dxjc.pp.ua/smart.php?id=euronews_antik&token=tmxk
-Euronews,https://tv123.cc.cd/live.php?ch=1623&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=b79c1f6bd2d1a1f09f95a755eb7fb3cb074c3100f5be2e762058783456087305
-Euronews,https://tv123.cc.cd/live.php?ch=430&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=4bac46a78db9207b1f7b2c617f262c48fee745a79f162a8c763710bc3d64edcf
+Euronews,https://tv123.cc.cd/live.php?ch=1656&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=86ad71ae5f22073539d3db33ba384583018c8f9f35aa18121a13c64daaed41c0
+Euronews,https://tv123.cc.cd/live.php?ch=463&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=30f73e98ba69bccca03c64af09593bda5b555c53f75b2750b2ec4656ddb78704
 Euronews EN DIRECT,https://jmp2.uk/stvp-FR2600004SS
-Euronews FR,https://tv123.cc.cd/live.php?ch=2258&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=e46060b1094a857cf1bbd491cfb56d82fcc819f84bcbcafde998e2f0921ba393
+Euronews FR,https://tv123.cc.cd/live.php?ch=2291&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=6d09402e8ccc5399b8d950d3b23e202375cd504f7ff89dee4ae3372fba279b51
 EURONEWS H,https://a-cdn.klowdtv.com/live3/euronews_720p/chunks.m3u8
 Euronews LIVE,https://jmp2.uk/stvp-DE2600003TR
 FOX NEWS,http://d029dcec.kazmazpaz.ru/iptv/3K5Z3VE8M7N89U/19147/index.m3u8
@@ -112,7 +111,7 @@ FOX NEWS,https://247preview.foxnews.com/hls/live/2020027/fncv3preview/primary_40
 Fox News,https://smart.dxjc.pp.ua/smart.php?id=foxnews_twn&token=tmxk
 FOX NEWS CHANNEL,http://247preview.foxnews.com/hls/live/2020027/fncv3preview/primary.m3u8
 Fox News Channel,http://iptv.852851.xyz/l/mJA9ozxZYJCDtysvnpVzygQ1sskmtsnnkEb0kA7Z02RISNXYld9bA4Hdt8b3-njj/play
-Fox News Channel,https://tv123.cc.cd/live.php?ch=2274&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=a4a8880383e1242343d68bd4c2fa6744fb636a6597923df82bdabee43ae2d5f3
+Fox News Channel,https://tv123.cc.cd/live.php?ch=2307&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=29d77eb63c1df5a4cc7a18329d58456dc329a703afa8397388a6ad00900afabb
 FOX NEWS NOW,http://138.121.15.230:9002/FOX-NEWS/index.m3u8
 FOX新闻台,http://fox-foxnewsnow-samsungus.amagi.tv/playlist.m3u8
 France 24 News,http://154.3.38.29/lyzx/live.php?id=15
@@ -121,7 +120,7 @@ FRANCE NEWS(EN),https://jmp2.uk/stvp-DEBD1100002II
 GB NEWS,http://live-gbnews.simplestreamcdn.com/live5/gbnews/bitrate1.isml/bitrate1-audio_0=192000-video=1000000.m3u8
 GB News,http://2022.stream-link.org/playlist/gb_news.ts
 GB News,https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-gbnewsnz-samsungnz/playlist.m3u8
-GB News UK,https://tv123.cc.cd/live.php?ch=2275&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=1dc63ed67ed96f4da8cd5f0b4bebba1b81ba929507a61d4e9e63977f5f48f2cf
+GB News UK,https://tv123.cc.cd/live.php?ch=2308&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=764f6750cb436b17315cebc28baf2f2752487b2f8608f202e146a53311189dff
 GBN新闻,https://live-gbnews.simplestreamcdn.com/live5/gbnews/bitrate1.isml/manifest.m3u8
 Global News,https://live.corusdigitaldev.com/groupd/live/49a91e7f-1023-430f-8d66-561055f3d0f7/live.isml/live-audio_1=96000-video=2499968.m3u8
 Global News,https://live.corusdigitaldev.com/groupd/live/49a91e7f-1023-430f-8d66-561055f3d0f7/live.isml/master.m3u8?checkedby:iptvcat.com
@@ -131,13 +130,13 @@ Global News Lethbridge,https://live.corusdigitaldev.com/groupc/live/cea96246-9af
 Global News Okanagan,https://live.corusdigitaldev.com/groupc/live/9fd97fb0-baa8-4191-bd2c-59aa5c9a1d48/live.isml/.m3u8?checkedby:iptvcat.com
 HoyTV资讯,http://2022.stream-link.org/playlist/hoy_info.ts
 HOY国际财经台,https://cdn11.163189.xyz/163189/hoy76
-HOY国际财经台,https://tv123.cc.cd/live.php?ch=488&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=25dcd481d4b94a8f56679628230cbf116a714bb08d108ac3e078bb004bd01dc2
-HOY国际财经台,https://tv123.cc.cd/live.php?ch=810&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=bb7b8a090390c66eb37a4faf6df3d7355ac6a9af296a8699d71ff20cf839ea96
+HOY国际财经台,https://tv123.cc.cd/live.php?ch=521&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=ed0b85d0e340c8c5e478b6a0a5242836f65d5b3acf4f1cc2a70808c4dcb6d884
+HOY国际财经台,https://tv123.cc.cd/live.php?ch=843&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=3cd20fccff7e6229aed22be6e90cf369ee9e925ba7da3c3768ddae7c7fc01083
 HOY资讯台,http://cdn.123.rr.kg/163189/hoy78
 HOY资讯台,https://cdn.qd.je/163189/hoy78
 HOY资讯台,https://fast.hidns.vip/163189/hoy78
-HOY资讯台,https://tv123.cc.cd/live.php?ch=487&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=17f9123f9ca14fc530d8eeb5669e808f5c495e392306542f924640f88bff7721
-HOY资讯台,https://tv123.cc.cd/live.php?ch=804&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=b3db08a56ed8f5f95a2ab184788e7ef6ca4e851bdcb919500b512b33fe4f8d32
+HOY资讯台,https://tv123.cc.cd/live.php?ch=520&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=bd0a68e9d82adbd7c397f548952c3cac46a72e7e4dda5814edc59ec978290f57
+HOY资讯台,https://tv123.cc.cd/live.php?ch=837&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=0f6dbc676ce3ac862ce3717e58b8dab8c66abd0b0cb82cfeecaa0ef61fa54471
 HOY资讯台_SMT,http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=J6e9N4&tk=IaRTZBNZkJti
 HUEY LEWIS+THE NEWS-but its alright,http://em.21dtv.com/songs/60000737.mkv
 I24 News English 美国,https://bcovlive-a.akamaihd.net/ecf224f43f3b43e69471a7b626481af0/eu-central-1/5377161796001/playlist.m3u8
@@ -153,7 +152,7 @@ NBC NEWS,https://dai2.xumo.com/xumocdn/p=redbox&deviceid=&is_lat=&subp=Redboxdes
 NBC NEWS,https://nbcnews2.akamaized.net/hls/live/723426/NBCNewsPlaymaker24x7Linear99a3a827-ua/VIDEO_0_6596000.m3u8
 NBC News,http://2022.stream-link.org/playlist/nbc_news.ts
 NBC NEWS NOW,http://nbcnews2.akamaized.net/hls/live/723426-b/NBCNewsPlaymaker24x7Linear99a3a827-ua/master.m3u8
-NBC News NOW,https://tv123.cc.cd/live.php?ch=2270&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=f466f29f068c8ca52f0698fc101c7fb988336f63935084a02d7fa8473ba5ffec
+NBC News NOW,https://tv123.cc.cd/live.php?ch=2303&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=cb08e70e8bf2b3f6e387affebb216a908abd8d6f912f32dea940f9c8b4bdcaff
 NBCNewsNOW,https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/3e088b25-3e79-4f34-bbdf-afbcd40497f3/4.m3u8
 NBC News NOW (1080p),https://plex-xumoent-nbcnn-x17gi.fast.nbcuni.com/live/master_5.m3u8
 NEWS-D.T.F,http://em.21dtv.com/songs/60156822.mkv
@@ -166,17 +165,17 @@ News 18 Tamil,https://smart.dxjc.pp.ua/smart.php?id=news18tamil_raj&token=tmxk
 News24(392p)[Not24/7],https://tv.balkanweb.com/news24/livestream/playlist.m3u8
 News98 新闻电台,http://n12.rcs.revma.com/55tyxsy4qtzuv
 NEWSMAX,https://nmx1ota.akamaized.net/hls/live/2107010/Live_1/3.m3u8
-NEWSMAX,https://tv123.cc.cd/live.php?ch=2266&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=7f9c718ec8f348cc1bc1d5c18e7e95ad9a4d5aaea7c90aef41442548f2541bbd
+NEWSMAX,https://tv123.cc.cd/live.php?ch=2299&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=aea5a252f3a3f07c00b9c48efb6c88fcd1969ddeea662aac64df19c1009280ae
 News max,http://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8
 News max,http://nmxlive.akamaized.net/hls/live/529965/Live_1/index_720.m3u8
 Newsmax 2,https://nmxlive.akamaized.net/hls/live/529965/Live_1/1.m3u8
 News max TV,https://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8
-NewsNation,https://tv123.cc.cd/live.php?ch=2264&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=7d6859ef053cc7c1572442eb16b6cc67b91a4f89b63eceff99f8d6fb69509820
+NewsNation,https://tv123.cc.cd/live.php?ch=2297&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=5bf30fb34a18ebd9becc8ddc308b11cd4befd39252c234e32a29b57fde6ae748
 NewsWorld,https://amg01076-lightning-amg01076c5-rakuten-us-1788.playouts.now.amagi.tv/playlist/amg01076-lightning-newsworld-rakutenus/playlist.m3u8
-NewsWorld,https://tv123.cc.cd/live.php?ch=1619&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=bd8ef4938071e9ef5acf6c2ade7e5a16b30541dd1172097bd3e27ad3f036b332
-NewsWorld,https://tv123.cc.cd/live.php?ch=426&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=754941a6529cb0a634da8bac677b3ad302f0b92c14a0361de79109ddff043884
-NewsWorld,https://tv123.cc.cd/live.php?ch=739&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=96281fa8cb20ffbd9b659900266806c5bbf9a71ec23c23831e7e663b2060d42a
-NewsWorld,https://tv123.cc.cd/live.php?ch=895&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=1086169451287917f321e8bea2e2896d1ad97ed6db6b52fe3f36be3bc3fd75a8
+NewsWorld,https://tv123.cc.cd/live.php?ch=1652&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=895123ff0d3c98e414adcebab3fd074a8ae948a81ffcc309956411e72dcc7254
+NewsWorld,https://tv123.cc.cd/live.php?ch=459&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=8b328d37cebacfb1e6adb9cd1f9b5ac4b7df502c16f8a1468dabda7cf602c930
+NewsWorld,https://tv123.cc.cd/live.php?ch=772&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=e1c9326672eb2bbc697858b4d69fdbba9fad224fc82c6e8f28cfd2f511fd2554
+NewsWorld,https://tv123.cc.cd/live.php?ch=928&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=fd3d87221c33be71b355cd9fa7da00f18299eb4d14bdad81d1f6c73478298bda
 NewsWorld (ニュース／報道),https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-newsworld-rakutenjp/playlist.m3u8
 Newsy,https://547f72e6652371c3.mediapackage.us-east-1.amazonaws.com/out/v1/e3e6e29095844c4ba7d887f01e44a5ef/index_8.m3u8
 NOW新闻,http://173.208.234.146/live/nowxw.m3u8
@@ -189,11 +188,11 @@ NOW新闻台,http://psyl11.dyndns.tv:35451/live/axdynowtream/fSlawNmh15/23.ts
 NOW新闻台,https://cdn.163189.xyz/163189/now
 NOW新闻台,https://cdn.qd.je/163189/now
 NOW新闻台,https://fast.hidns.vip/163189/now
-NOW新闻台,https://tv123.cc.cd/live.php?ch=491&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=a8d874c8a3ef9a15ab9d833c2a0bdc1aad7070ced62498a5209f3c7b34c339ab
+NOW新闻台,https://tv123.cc.cd/live.php?ch=524&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=78171c506fee899d6580f61bb94194320c29b22c8d14e4495365a2322ec501ea
 Now新闻台,http://hls.168.us.kg/u/332/master.m3u8
 Now新闻台,http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=QLWSn7&tk=rf2ptUUwLxlr
 Now新闻台,http://rihou.cc:555/tv/[Mt]Now新闻
-Now新闻台,https://tv123.cc.cd/live.php?ch=802&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=3fb25a937c2efd329be5e1f86e03c1163af9bb9a5295f514a7843dddd78907bc
+Now新闻台,https://tv123.cc.cd/live.php?ch=835&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=35495ca7dd4c2b4f7c051b0eac987bb8cfefb46e26e32fd17ae4ead609983c00
 NOW财经,https://hrtv.118138.xyz/hr/Tk9X6LSi57uP.m3u8
 Now财经,http://rihou.cc:555/tv/[Mt]Now财经
 NOW 财经台,http://hls.168.us.kg/u/333/master.m3u8
@@ -201,23 +200,23 @@ OAN NEWS,https://a-cdn.klowdtv.com/live1/oan_720p/chunks.m3u8
 Rai News 24,https://jmp2.uk/stvp-IT3200004WU
 RTLNEWS,https://streamcdnb2-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S38122967/2lyQRIAAGgRR/playlist_video.m3u8
 RT NEWS,http://d029dcec.kazmazpaz.ru/iptv/3K5Z3VE8M7N89U/840/index.m3u8
-RT News,https://rt-glb.rttv.com/dvr/rtnews/playlist_4500Kb.m3u8
+RT NEWS,https://rt-glb.rttv.com/dvr/rtnews/playlist_4500Kb.m3u8
 RT News,https://rt-glb.rttv.com/live/rtnews/playlist.m3u8
 SKY NEWS,http://d029dcec.kazmazpaz.ru/iptv/3K5Z3VE8M7N89U/2475/index.m3u8
 SKY NEWS,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709106.m3u8
 Sky News,http://2022.stream-link.org/playlist/sky_news.ts
 Skynews,https://smart.dxjc.pp.ua/smart.php?id=skynews_twn&token=tmxk
-Skynews,https://tv123.cc.cd/live.php?ch=1772&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=db69ead000fdb8b2869fc31d78c9e1d18e5ea33daaab2fd480377702405c3a6e
+Skynews,https://tv123.cc.cd/live.php?ch=1805&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=24095fafae41d0942a7495906bf9d09b70c9b0fa563f292a44d9e66aab736881
 Sky News (1080p),https://d25w9q07b2mtmw.cloudfront.net/live/master_5.m3u8
 Sky News International,https://jmp2.uk/stvp-CH34000014Q
-Sky News International,https://tv123.cc.cd/live.php?ch=2257&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=6173e995e87b0abb39da13d40469431fd64774f963773dcb13c8a683fef1353f
+Sky News International,https://tv123.cc.cd/live.php?ch=2290&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=b61c8cd791c6e9c1f066f303b6e35b9b132bf35c19b6ff3c19bc76b76571e14a
 Sun News,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709059.m3u8
-TBS News,https://tv123.cc.cd/live.php?ch=1588&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=3b34765e0c625c15cdfcf0768f436196e88e48999ba985fd311c1d36d326c6ac
-Weather News,https://tv123.cc.cd/live.php?ch=1685&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=5a52fc508be70d0eb0bea8f08c5902b895264b1ac443b095aea58fa0d5140739
-Weather News,https://tv123.cc.cd/live.php?ch=477&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=40c3f43e9b41754d6beb2508662c4eed885c0dbdb91ecf3f6dfdb3bf47686422
-Weathernews (720p),https://tv123.cc.cd/live.php?ch=1613&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=7cb54ad7d7e0ba4b28ef9a8c73540eefe338ca157701710014f3ee4d9160b989
+TBS News,https://tv123.cc.cd/live.php?ch=1621&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=0566f5b5a00cc54b6b42a61ebfa7d1f90d48b8517c67ec48eef5a0cefcfe7d03
+Weather News,https://tv123.cc.cd/live.php?ch=1718&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=3d4e8b038cb451205c826b055881e484996b9e0b3efca4f8cd12eada19f88ac8
+Weather News,https://tv123.cc.cd/live.php?ch=510&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=41edcebc0f74152fa9234b29bf1a171b18253a2673693ec22dc85f55add622fd
+Weathernews (720p),https://tv123.cc.cd/live.php?ch=1646&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=05232036b78a101280c943118aa40697e457203e22b7f043ff7822195aaa2c6f
 WionNews,https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
-Yahoo Finance,https://tv123.cc.cd/live.php?ch=2261&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=65aa88bfe4da4ff590c68161116e9c74c54bbc441450ee4ecfe528ffcf092010
+Yahoo Finance,https://tv123.cc.cd/live.php?ch=2294&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=3559e82fae168714e8936e9941776c8e44245bc26a6d31762110754e4e57ad48
 YMG新闻,http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8
 YMG新闻|枫斗直播,http://125.113.88.160:8888//rtp/233.50.201.159:5140
 Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
@@ -225,7 +224,7 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 三立iNEWS,http://154.3.38.29/lyzx/live.php?id=9
 三立iNEWS,https://hrtv.118138.xyz/hr/5LiJ56uLaU5FV1M.m3u8
 三立iNEWS+,http://154.3.38.29/lyzx/live.php?id=10
-三立新聞iNEWS,https://tv123.cc.cd/live.php?ch=963&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=81c8a827a257b8d2f41ee04eab9a8c86f21cd704ee7ac998e62eba6eac5e914f
+三立新聞iNEWS,https://tv123.cc.cd/live.php?ch=996&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=7d053ec21c165a451f14026531f51bfb5be3d7c31616957ffef6bd2ea30ccf81
 三立新闻,http://123.51.230.64:18543/http/192.168.1.9:8081/hls/65/807/ch18.m3u8
 三立新闻,http://2023.stream-link.org/playlist/set_news.flv
 三立新闻,http://31.43.191.125:8080/restream/restream/34805
@@ -247,10 +246,10 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 上海|第一财经,http://www.happyspace.party:4022/udp/239.45.3.211:5140
 上海新闻,http://[2409:8087:4c0a:22:1::18]:6610/170000001115/UmaiCHAN1312BESTVSMGSMG9/index.m3u8?AuthInfo=Stevp%2BWRKxtuMo8naIuwjKjhXSjQi%2BeaQRf9Ziq7KgRxPDH63cId6gXyoJkX5oXhqiHPA8BBLiWRr0QWb9LVbA%3D%3D
 上海新闻,http://[2409:8087:7001:20:1000::88]:6610/000000001000/5000000011000031110/index.m3u8?channel-id=bestzb&Contentid=5000000011000031110&livemode=1&stbId=3
-上海新闻HD,http://121.199.48.54/live1/bstv.m3u8?id=shxwhd&usign=0dO8wDxBxS1OugRdGOkMsA
-上海新闻HD,http://121.199.48.54/live1/jsbv1.m3u8?id=shxwhd&usign=0dO8wDxBxS1OugRdGOkMsA
-上海新闻HD,http://121.199.48.54/live1/jsbv2b.m3u8?id=shxwhd&usign=0dO8wDxBxS1OugRdGOkMsA
-上海新闻HD,http://38.75.136.137:82/live2/shkk.m3u8?id=shxwhd&usign=0dO8wDxBxS1OugRdGOkMsA
+上海新闻HD,http://121.199.48.54/live1/bstv.m3u8?id=shxwhd&usign=lPKK1RVCaFqUlOih8D2T5w
+上海新闻HD,http://121.199.48.54/live1/jsbv1.m3u8?id=shxwhd&usign=lPKK1RVCaFqUlOih8D2T5w
+上海新闻HD,http://121.199.48.54/live1/jsbv2b.m3u8?id=shxwhd&usign=lPKK1RVCaFqUlOih8D2T5w
+上海新闻HD,http://38.75.136.137:82/live2/shkk.m3u8?id=shxwhd&usign=lPKK1RVCaFqUlOih8D2T5w
 上海新闻HD,http://38.75.136.137:98/gslb/dsdqpub/shxwhd.m3u8?auth=testpub
 上海新闻HD|枫斗直播,http://yp.qqqtv.top/1/api.php?id=%E4%B8%8A%E6%B5%B7%E6%96%B0%E9%97%BBHD&auth=666858
 上海新闻|枫斗直播,https://3.69mini.com/mg.php?token=b56074e895de7d59ff4dde54989519
@@ -261,6 +260,7 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 上海第一财经,http://113.98.11.46:3000/608780988
 上海第一财经,http://175.24.134.198:1234/608780988
 上海第一财经,http://bobohome.ignorelist.com:20247/migu?id=608780988
+上海第一财经,http://hlsztemgsplive.miguvideo.com:8080/wd_r1/2018/bestv/dycj/1000/index.m3u8?msisdn=20261227160244f90784d03331417aa744f68f53d0655c&mdspid=&spid=699212&netType=0&sid=2201008312&pid=2028597139&timestamp=20261227160244&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=608780988&ParentNodeID=-99&assertID=2201008312&client_ip=218.28.233.106&SecurityKey=20261227160244&promotionId=&mvid=2201008312&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=4877930bebf988b6c82ab097c927eafc
 上海第一财经,http://k.061899.xyz/k.php?id=dycj
 上海第一财经,http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=gxVeNZ&tk=IaRTZBNZkJti
 上海第一财经,http://mg.cttv.vip/608780988
@@ -269,7 +269,7 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 上海第一财经,https://iptv.raind.fun/608780988
 上海第一财经,https://my9.ltd/tv/migu/?pid=608780988
 上海第一财经,https://satellitepull.cnr.cn/live/wx32dycjgb/playlist.m3u8
-上海第一财经,https://tv123.cc.cd/live.php?ch=2748&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=00115abf415043025c6a1e8ccb47fc93ee261039b8b7da73abed0e546a4275d4
+上海第一财经,https://tv123.cc.cd/live.php?ch=2781&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=14d152be9cd75fb60f790c7c3ef5c5e001c24c3b9b2512829299e039947933b2
 上虞新闻,http://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8?zzhed
 上虞新闻|枫斗直播,http://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8
 上虞新闻|枫斗直播,https://stream1.freetv.fun/10f878df91ad1768ede91f010c6cc072507a54783e88ddaec8f54356a8945884.m3u8
@@ -278,10 +278,10 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 东方财经,http://110.42.52.180:6688/live/live.php?token=D4Ny3ZeP&id=dfcj&zy.m3u8@0@1@@token@user_agent@东方财经
 东方财经,http://110.42.52.180:6688/live/live.php?token=yyabU8vdlG67&id=dfcj&zy.m3u8@0@1@@token@user_agent@东方财经
 东方财经,http://111.22.153.159:35455/itv/5000000007000010003.m3u8?cdn=bestzb
-东方财经,http://121.199.48.54/live1/jsbv1.m3u8?id=dfcj&usign=0dO8wDxBxS1OugRdGOkMsA
-东方财经,http://121.199.48.54/live1/jsbv2b.m3u8?id=dfcj&usign=0dO8wDxBxS1OugRdGOkMsA
-东方财经,http://121.199.48.54/live1/yicai.m3u8?id=dfcj&usign=0dO8wDxBxS1OugRdGOkMsA
-东方财经,http://121.199.48.54/live1/yicai.m3u8?id=dfcja&usign=0dO8wDxBxS1OugRdGOkMsA
+东方财经,http://121.199.48.54/live1/jsbv1.m3u8?id=dfcj&usign=lPKK1RVCaFqUlOih8D2T5w
+东方财经,http://121.199.48.54/live1/jsbv2b.m3u8?id=dfcj&usign=lPKK1RVCaFqUlOih8D2T5w
+东方财经,http://121.199.48.54/live1/yicai.m3u8?id=dfcj&usign=lPKK1RVCaFqUlOih8D2T5w
+东方财经,http://121.199.48.54/live1/yicai.m3u8?id=dfcja&usign=lPKK1RVCaFqUlOih8D2T5w
 东方财经,http://124.248.69.76:26781/douyu/9548279
 东方财经,http://183.207.255.188/live/program/live/dfcj/1300000/mnf.m3u8
 东方财经,http://49.234.202.57:40800/hendx/hd0462c19/PLTV1/90013/index.m3u8?icpid=dxrm1&servicetype=1
@@ -321,7 +321,7 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 东森新闻台,https://smart.dxjc.pp.ua/smart.php?id=ettvnews&token=tmxk
 东森新闻台[1280x720],http://awei.beimua.com/iptv.php?id=44
 东森新闻美洲台[1920x1080],http://38.64.72.148:80/hls/modn/list/2015/chunklist0.m3u8
-东森美洲新闻,https://tv123.cc.cd/live.php?ch=2472&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=5e9fb6b3e7eab7b902986488907bf13ac7d0825ca42a61da2fe5129de5bd34d4
+东森美洲新闻,https://tv123.cc.cd/live.php?ch=2505&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=484e024c8635025550c7c62a1aa072cfcf50403bd455fec2cb2a40a5e3fb4b67
 东森财经,http://123.51.230.108:18515/.m3u8
 东森财经,http://154.3.38.29/lyzx/live.php?id=7
 东森财经,http://2023.stream-link.org/playlist/ebc_finance.flv
@@ -334,9 +334,9 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 东森财经新闻HD,http://211.23.125.95:50007/4gtv-4gtv153/index.m3u8?proxy=true
 东森财经新闻台,https://smart.dxjc.pp.ua/smart.php?id=ettvcaijing_twn&token=tmxk
 东海新闻,http://iptv.666230.xyz/iptv/jsyd.php/jsdonghaixinwen
-东海新闻频道,http://121.199.48.54/live1/jstv1.m3u8?id=jslygdh1&usign=0dO8wDxBxS1OugRdGOkMsA@@Referer=https://live.jstv.com/@@
-东海新闻频道,http://38.75.136.137:82/live2/jsqx.m3u8?id=jslygdh1&usign=0dO8wDxBxS1OugRdGOkMsA
-东海新闻频道,http://38.75.136.137:82/live2/jsqx1.m3u8?id=jslygdh1&usign=0dO8wDxBxS1OugRdGOkMsA
+东海新闻频道,http://121.199.48.54/live1/jstv1.m3u8?id=jslygdh1&usign=lPKK1RVCaFqUlOih8D2T5w@@Referer=https://live.jstv.com/@@
+东海新闻频道,http://38.75.136.137:82/live2/jsqx.m3u8?id=jslygdh1&usign=lPKK1RVCaFqUlOih8D2T5w
+东海新闻频道,http://38.75.136.137:82/live2/jsqx1.m3u8?id=jslygdh1&usign=lPKK1RVCaFqUlOih8D2T5w
 东海新闻频道,http://donghai-tv-hls.cm.jstv.com/donghai-tv/donghaixinwensp.m3u8?zjiangsd
 东海新闻频道,http://donghai-tv-hls.cm.jstv.com/donghai-tv/donghaixinwensp.m3u8@@Referer=http://donghai.cm.jstv.com/@@
 东海新闻频道,http://donghai-tv-replay.cm.jstv.com/donghai-tv/donghaixinwensp.m3u8
@@ -344,7 +344,7 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 东莞生活资讯,http://113.65.163.139:4333/rtp/239.253.43.105:5146
 东莞生活资讯,http://113.83.242.69:6677/rtp/239.253.43.105:5146
 东莞生活资讯,http://113.95.135.148:8188/rtp/239.253.43.105:5146
-东莞生活资讯,http://121.199.48.54/live1/gddgtv.m3u8?id=gddgtv2&usign=0dO8wDxBxS1OugRdGOkMsA
+东莞生活资讯,http://121.199.48.54/live1/gddgtv.m3u8?id=gddgtv2&usign=lPKK1RVCaFqUlOih8D2T5w
 东莞生活资讯,http://14.145.143.166:14022/rtp/239.253.43.105:5146
 东莞生活资讯,http://14.157.24.38:2345/rtp/239.253.43.105:5146
 东莞生活资讯,http://183.30.201.84:10002/rtp/239.253.43.105:5146
@@ -361,7 +361,7 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 中国蓝新闻,https://ali-m-l.cztv.com/channels/lantian/channel009/1080p.m3u8?
 中国蓝新闻台,http://ali-m-l.cztv.com/channels/lantian/channel009/1080p.m3u8
 中国蓝新闻台,http://ali-m-l.cztv.com/channels/lantian/channel009/1080p.m3u8$浙江广电
-中天新聞 CTI News,https://tv123.cc.cd/live.php?ch=2546&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=45c2a44be806198628a2f37b29a0e32979fec15a2817e13a28eb427a846e20ef
+中天新聞 CTI News,https://tv123.cc.cd/live.php?ch=2579&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=f2b00e0e4c64b5db3831741b63ff142714f146c3b82929f4a647dfe40bfd6f3e
 中天新闻,http://111.0.115.129:8081/live/000ztxw.m3u8
 中天新闻,http://111.0.115.129:8081/live/222ztxw.m3u8
 中天新闻,http://123.51.230.124:8535/.m3u8
@@ -407,14 +407,14 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 中视新闻,https://d2jc41c1shgcol.cloudfront.net/live/ctvnewsqt/playlist.m3u8
 中视新闻,https://hrtv.118138.xyz/hr/5Lit6KeG5paw6Ze7.m3u8
 中视新闻,https://smart.dxjc.pp.ua/smart.php?id=zhongshinews_twn&token=tmxk
-中视新闻,https://tv123.cc.cd/live.php?ch=2465&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=a3d6bb17ef817b2c2b263e9bc1fde4c99c15a1cdebcd53ce7b50c049e4d773ae
+中视新闻,https://tv123.cc.cd/live.php?ch=2498&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=162b9160ee28d72b5af8bb26f02865c820c2bcffcea305ac404d5432a8ce7ec3
 中视新闻[1920x1080],http://198.16.100.90:8278/ca73a13c37/playlist.m3u8?tid=mee3f06f682eb&ct=18335&tsum=7491cceca17c1e2af05824583855f8bd
 中视新闻[1920x1080],http://50.7.238.114:8278/zhongshinews_twn/playlist.m3u8?tid=MAAA4459856044598560&ct=19193&tsum=1b7bdea69c00cd48e31f13442c75c376
 中视新闻台,http://198.16.100.90:8278/zhongshinews_twn/playlist.m3u8?tid=MD0D3377711133777111&ct=19249&tsum=ffaee3fe7040c96643b3c7f12bf2de8d
 中视新闻台,http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=7iUri0&tk=IaRTZBNZkJti
 中视新闻台[1280x720],http://awei.beimua.com/iptv.php?id=46
 中视新闻台[1920x1080],http://50.7.238.114:8278/zhongshinews_twn/playlist.m3u8?tid=MD0D3377711133777111&ct=19249&tsum=ffaee3fe7040c96643b3c7f12bf2de8d
-临平新闻频道,http://121.199.48.54/live1/ady.m3u8?id=zjhzlp1&usign=0dO8wDxBxS1OugRdGOkMsA
+临平新闻频道,http://121.199.48.54/live1/ady.m3u8?id=zjhzlp1&usign=lPKK1RVCaFqUlOih8D2T5w
 临平新闻频道|枫斗直播,http://yp.qqqtv.top/1/api.php?id=%E4%B8%B4%E5%B9%B3%E6%96%B0%E9%97%BB%E9%A2%91%E9%81%93&auth=666858
 临沂新闻,https://m3u8-channel.lytv.tv/nmip-media/channellive/channel111841/playlist.m3u8
 临泉新闻频道,http://120.210.216.73:8080/ysten-business/live/SD20-576P-linquan/1.m3u8
@@ -422,7 +422,6 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 丹江口新闻,https://danjiangkou-live21.cjyun.org/10081/s10081-djktv1.m3u8?auth_key=1767196799-ced13be0a8ae11efa7dfa7dfd677b8f3-0-038788ebf1f8ece1e9149ded8f153d4b@@Referer=http://m-danjiangkou.cjyun.org/@@
 丽水新闻,http://103.236.69.25:2380/zj.chinamobile.com/PLTV/88888888/224/3221235523/1/index.m3u8?fmt=ts2hls
 丽水新闻,http://120.55.49.231:3095/rtp/233.50.201.162:5140
-丽水新闻,https://ali-xwl.cztv.com/live/lishuids.m3u8
 丽水新闻|枫斗直播,http://nas.dous.cc:4023/udp/233.50.201.162:5140
 丽水新闻|枫斗直播,http://www.liangcl.top:8686/rtp/233.50.201.162:5140
 丽水新闻|枫斗直播,http://xjdd.top:8500/udp/233.50.201.162:5140
@@ -432,21 +431,22 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 乌克兰100% News,http://85.238.112.40:8810/hls_sec/239.33.16.32-.m3u8
 乌克兰7tvod新闻台,http://cdn10.live-tv.od.ua:8081/7tvod/7tvod/playlist.m3u8
 乌兰察布新闻,https://livestream-bt.nmtv.cn/nmtv/2354general.m3u8?txSecret=cf5f71d0000862b18f5813607b3dfd5b&txTime=771E8800
-乐清新闻频道,http://121.199.48.54/live1/ady.m3u8?id=zjwzyq1&usign=0dO8wDxBxS1OugRdGOkMsA
+乐清新闻频道,http://121.199.48.54/live1/ady.m3u8?id=zjwzyq1&usign=lPKK1RVCaFqUlOih8D2T5w
 乐清新闻频道|枫斗直播,http://yp.qqqtv.top/1/api.php?id=%E4%B9%90%E6%B8%85%E6%96%B0%E9%97%BB%E9%A2%91%E9%81%93&auth=666858
-乐陵新闻频道,http://121.199.48.54/live1/iqilu.m3u8?id=sddzll1&usign=0dO8wDxBxS1OugRdGOkMsA
+乐陵新闻频道,http://121.199.48.54/live1/iqilu.m3u8?id=sddzll1&usign=lPKK1RVCaFqUlOih8D2T5w
 乐陵新闻频道|枫斗直播,http://yp.qqqtv.top/1/api.php?id=%E4%B9%90%E9%99%B5%E6%96%B0%E9%97%BB%E9%A2%91%E9%81%93&auth=666858
 云南新闻广播 FM105.8[0*0],http://ls.qingting.fm/live/1926.m3u8
 云南生活资讯|枫斗直播,http://yp.qqqtv.top/1/api.php?id=%E4%BA%91%E5%8D%97%E7%94%9F%E6%B4%BB%E8%B5%84%E8%AE%AF&auth=666858
 云和新闻,http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8?
 亚洲新闻(5G专线),https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_3.m3u8
 亚洲新闻台,http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_4.m3u8?zshijd
+亚洲新闻台,http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8
 亚洲新闻台,http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8?zshijd
 亚洲新闻台,https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_4.m3u8
 亳州新闻,http://zbbf2.ahbztv.com/live/416.m3u8?zanhd
-亳州新闻频道,http://121.199.48.54/live1/ahbztv.m3u8?fmt=flv&id=ahbztv1&usign=0dO8wDxBxS1OugRdGOkMsA
-亳州新闻频道,http://121.199.48.54/live1/ahbztv.m3u8?id=ahbztv1&usign=0dO8wDxBxS1OugRdGOkMsA
-亳州新闻频道,http://121.199.48.54/live1/ahqx.m3u8?id=ahbztv1&usign=0dO8wDxBxS1OugRdGOkMsA
+亳州新闻频道,http://121.199.48.54/live1/ahbztv.m3u8?fmt=flv&id=ahbztv1&usign=lPKK1RVCaFqUlOih8D2T5w
+亳州新闻频道,http://121.199.48.54/live1/ahbztv.m3u8?id=ahbztv1&usign=lPKK1RVCaFqUlOih8D2T5w
+亳州新闻频道,http://121.199.48.54/live1/ahqx.m3u8?id=ahbztv1&usign=lPKK1RVCaFqUlOih8D2T5w
 亳州新闻频道,http://zbbf2.ahbztv.com/live/416.m3u8
 什邡新闻频道,https://live.sfcmc.cn:85/live/zhpd.m3u8
 什邡新闻频道|枫斗直播,http://live.sfrmt.com:85/live/zhpd.m3u8
@@ -457,7 +457,7 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 介休新闻频道|枫斗直播,http://yp.qqqtv.top/1/api.php?id=%E4%BB%8B%E4%BC%91%E6%96%B0%E9%97%BB%E9%A2%91%E9%81%93&auth=666858
 代理_广州新闻,https://justsometime.gztv.com/sec/xinwen.m3u8
 任城新闻|枫斗直播,http://1.94.31.214/php/qilu.php?id=jircxw
-任城新闻生活,http://121.199.48.54/live1/iqilu.m3u8?id=sdjirc1&usign=0dO8wDxBxS1OugRdGOkMsA
+任城新闻生活,http://121.199.48.54/live1/iqilu.m3u8?id=sdjirc1&usign=lPKK1RVCaFqUlOih8D2T5w
 任城新闻生活|枫斗直播,http://yp.qqqtv.top/1/api.php?id=%E4%BB%BB%E5%9F%8E%E6%96%B0%E9%97%BB%E7%94%9F%E6%B4%BB&auth=666858
 伊拉克 Sharqiya News,http://ns8.indexforce.com:1935/alsharqiyalive/mystream/playlist.m3u8
 伊金霍洛新闻,rtmp://cms-play.yjhlnews.cn/live/vedio?zneimd
@@ -481,7 +481,7 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 兖州新闻|枫斗直播,http://1.94.31.214/php/qilu.php?id=jiyzxw
 兖州新闻|枫斗直播,http://43.138.196.212/q0l.php?id=jiyzxw
 兖州新闻|枫斗直播,http://47.109.155.164/爱齐鲁.php?id=jiyzxw
-兖州新闻频道,http://121.199.48.54/live1/iqilu.m3u8?id=sdjiyz1&usign=0dO8wDxBxS1OugRdGOkMsA
+兖州新闻频道,http://121.199.48.54/live1/iqilu.m3u8?id=sdjiyz1&usign=lPKK1RVCaFqUlOih8D2T5w
 兖州新闻频道|枫斗直播,http://yp.qqqtv.top/1/api.php?id=%E5%85%96%E5%B7%9E%E6%96%B0%E9%97%BB%E9%A2%91%E9%81%93&auth=666858
 党建新闻,http://flv4mp4.people.com.cn/videofile7/pvmsvideo/2021/3/10/ShiXinPei_71ec1680d031363446f16a2366abccb9_android_c.mp4
 全天新闻,https://n24-cdn-live.ntv.co.jp/ch01/index.m3u8
@@ -491,25 +491,26 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 公共新闻频道,http://175.24.134.198:1234/626064693
 公共新闻频道,http://A/ku9/js/咪咕超简版.js?id=626064693
 公共新闻频道,http://bobohome.ignorelist.com:20247/migu?id=626064693
+公共新闻频道,http://hlsztemgsplive.miguvideo.com:8080/wd_r2/jstv/jsgonggong/600/index.m3u8?msisdn=20261227160246eed54b92fb2b4ba6a9d43a001d31586e&mdspid=&spid=699067&netType=0&sid=5500260520&pid=2028597139&timestamp=20261227160246&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=626064693&ParentNodeID=-99&assertID=5500260520&client_ip=218.28.233.106&SecurityKey=20261227160246&promotionId=&mvid=5100186429&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=85a5a4b37c22508d73bbab0c15aee538
 公共新闻频道,http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=whOx9m&tk=IaRTZBNZkJti
 公共新闻频道,http://mg.cttv.vip/626064693
 公共新闻频道,http://wfenf.x3322.net:7788/626064693
 公共新闻频道,http://xch819.cn:7788/626064693
 公共新闻频道,https://iptv.raind.fun/626064693
 公共新闻频道,https://my9.ltd/tv/migu/?pid=626064693
-公共新闻频道,https://tv123.cc.cd/live.php?ch=2758&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=de537374d32e81a92c83d4f6d9ea3a4d2aa629403543084c289a2a97e55303c2
+公共新闻频道,https://tv123.cc.cd/live.php?ch=2791&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=47327a36b1926b57261d18d439f6a2d985d80940455f28eb74080664bbb5e924
 六安新闻,http://pili-live-rtmp.luan2.hfmt.net/luan2/jjpd.m3u8
 六盘水新闻,https://tvfile.lpsrtv.com/nmip-media/channellive/channel110181/playlist.m3u8
 兰溪新闻,http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8?zzhed?
 兰考新闻,http://tvpull.dxhmt.cn:9081/tv/10225-1.m3u8?
 兰考新闻,http://tvpull.dxhmt.cn:9081/tv/10225-1.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
-共同通信News,https://tv123.cc.cd/live.php?ch=1618&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=f1a20bda5539a4dddc00d8182014f50a232d22260b9a03d7304e141a2b7f3d6e
-共同通信News,https://tv123.cc.cd/live.php?ch=425&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=0384a30cd20db171523f1307ded94f3c0a005f6c041f60990f70b0f5e23d9977
+共同通信News,https://tv123.cc.cd/live.php?ch=1651&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=1ed0b17522fbdc4fea50f1461266311eb4054979df2e3e893a4194c6810448d0
+共同通信News,https://tv123.cc.cd/live.php?ch=458&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=f2fb01d755849729fd617208b0b5984982c89c80bd2f0492eb566fc9adcff2a4
 共同通信News (ニュース／報道),https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news3hlscmaf-rakutenjp/playlist.m3u8
 内蒙古：包头新闻,http://live.btgdt.com/channels/btgd/xwzh/flv:500k/live
 内蒙古|内蒙古新闻,http://v2.91kds.cn/b9/hoge.m3u8?ip=nmtv&id=162&auth=rinimabi
 内蒙新闻,https://livestream-bt.nmtv.cn/nmtv/2316general.m3u8?txSecret=b4373417a82ed64e52b0982a66da8df2&txTime=771E8800
-冕宁新闻频道,http://121.199.48.54/live1/scy.m3u8?id=sclimn1&usign=0dO8wDxBxS1OugRdGOkMsA
+冕宁新闻频道,http://121.199.48.54/live1/scy.m3u8?id=sclimn1&usign=lPKK1RVCaFqUlOih8D2T5w
 冕宁新闻频道|枫斗直播,http://yp.qqqtv.top/1/api.php?id=%E5%86%95%E5%AE%81%E6%96%B0%E9%97%BB%E9%A2%91%E9%81%93&auth=666858
 凤凰资讯,http://101.35.240.114:88/phenix.php?id=fhzx
 凤凰资讯,http://103.236.69.25:2380/scgd/scgd/test2_4000.m3u8?E=&U=&A=&K=&P=&S=
@@ -519,6 +520,7 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 凤凰资讯,http://120.198.95.220:9901/tsfile/live/1037_1.m3u8?key=txiptv
 凤凰资讯,http://120.198.95.220:9901/tsfile/live/1037_1.m3u8?key=txiptv&playlive=1&authid=0
 凤凰资讯,http://120.198.95.220:9901/tsfile/live/1037_1.m3u8?key=txiptv&playlive=1&down=1
+凤凰资讯,http://120.237.39.10:9901/tsfile/live/1036_1.m3u8?key=txiptv&playlive=1&down=1
 凤凰资讯,http://129.211.14.102:25000/newtv.php?id=fhzx&token=www.9kds.com
 凤凰资讯,http://141.95.85.201:6666/livehttpplay?channel_id=20066&fbl=$加载慢
 凤凰资讯,http://141.95.85.201:6666/livehttpplay?channel_id=30015&fbl=$加载慢
@@ -537,7 +539,6 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 凤凰资讯,http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv
 凤凰资讯,http://45.192.97.170:8880/play/37304.m3u8
 凤凰资讯,http://49.234.202.57:40004/fhzx/index.m3u8
-凤凰资讯,http://49.234.31.101:7033/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
 凤凰资讯,http://8.218.84.3:8885/live/LxWcScuQ6WphaELY4DhkKm8SIv7_ZgNIJtNvFurqphvyqxUIU84OjKVCwFxMq9iUWdJdT-WvPAhPYAjqDDKUknI2Qgu2H4THar3t2qm5CfJDW3oVsOfc-rbdZFzD2Lybr1EdctHM-qT90R9UPodL2nKzV7EyOABx0QR2dts6OWSHtsa0zWi7JZHPykhh2gL-1HTjlyHCq6MZDtf1gui0jRYCedTismGdA915iCIozcMoT5gl1u-RHNMhb_AyfsUllhm3olGmi0Hmey4uCeMycw.m3u8?u=1756878715
 凤凰资讯,http://[2409:8087:2001:20:2800:0:df6e:eb19]:80/ott.mobaibox.com/PLTV/3/224/3221228524/index.m3u8
 凤凰资讯,http://[2409:8087:2001:20:2800:0:df6e:eb24]/wh7f454c46tw3553140416_-2021535160/ott.mobaibox.com/PLTV/3/224/3221228527/index.m3u8?icpid=3&RTS=1668336354&from=40&popid=40&hms_devid=2292&prioritypopid=40&vqe=3
@@ -581,10 +582,10 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 凤凰资讯,https://iptv.raind.fun/fengshows-info.flv?live=1
 凤凰资讯,https://playtv-live.ifeng.com/live/06OLEEWQKN4.m3u8
 凤凰资讯,https://smart.dxjc.pp.ua/smart.php?id=phoenixinfo_hd&token=tmxk
-凤凰资讯,https://tv123.cc.cd/live.php?ch=2458&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=aa7cfcf24084075c30560c41d24c5846535dfd2e47e2b9c6b91800c1ce99c606
-凤凰资讯,https://tv123.cc.cd/live.php?ch=2583&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=8b1e0881f633efdb0f9cc293a29cc9be74991d0c83e92411bc977ee4427d69bb
-凤凰资讯,https://tv123.cc.cd/live.php?ch=501&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=a0c7c9b1b99700e39869dbcb021aea9d6b83e085a47848ed895de0337de8c6c1
-凤凰资讯,https://tv123.cc.cd/live.php?ch=808&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=9798d2c401091029ce6057856cbc8272ffca4cb033cbefb58bccf9438414f4c4
+凤凰资讯,https://tv123.cc.cd/live.php?ch=2491&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=093142b3307f3e00f3f34a73f7a07737d8df66a23c227c12418bca823f22d9b0
+凤凰资讯,https://tv123.cc.cd/live.php?ch=2616&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=2a0a2cfe6a394ea22e978558df0d0981318293cdfa423a7ea2b281528407d3d8
+凤凰资讯,https://tv123.cc.cd/live.php?ch=534&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=9cf8251f80657ca7a068634ed0b4ca1df5978e06e79b7e1171ef622fa970739b
+凤凰资讯,https://tv123.cc.cd/live.php?ch=841&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=10ef0a719d2c47c6dcc7f4ad5cc4f308b6b3c58b2edef229cda45dadc7b131b9
 凤凰资讯1080,http://cc.123.rr.kg/163189/fhzx
 凤凰资讯480p,http://ccav.zone.id/php/fh.php?id=1
 凤凰资讯720,http://bobohome.ignorelist.com:20247/fengshows?id=1.m3u8
@@ -601,13 +602,13 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 凤凰资讯台,http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=ZODaRO&tk=IaRTZBNZkJti
 凤凰资讯台,http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=sz0hY1&tk=IaRTZBNZkJti
 凤凰资讯台,https://epg.pw/stream/d51b2b2c5d04dbc82a25641c304b46f6d003e6142f3cacf3d75b1a716fd0fc31.m3u8
-凤凰资讯台,https://tv123.cc.cd/live.php?ch=556&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=d0fa0f6e794f0205ab89e555304203837765ef0c8779239cde22feffec95e44c
+凤凰资讯台,https://tv123.cc.cd/live.php?ch=589&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=b2c5743aa97eb74c09f8f4ee644ee283a39ee24b3f0789b52256fe1126054298
 凤凰资讯台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476958.m3u8
 凤凰资讯频临,http://m.061899.xyz/mg/fhzx
 凤凰资讯高清,http://218.104.239.114:9901/tsfile/live/1012_1.m3u8
 刘耔彤-桃色新闻,http://em.21dtv.com/songs/60041606.mkv
 利津新闻|枫斗直播,http://1.94.31.214/php/qilu.php?id=dyljzh
-利津新闻频道,http://121.199.48.54/live1/iqilu.m3u8?id=sddylj1&usign=0dO8wDxBxS1OugRdGOkMsA
+利津新闻频道,http://121.199.48.54/live1/iqilu.m3u8?id=sddylj1&usign=lPKK1RVCaFqUlOih8D2T5w
 利津新闻频道|枫斗直播,http://yp.qqqtv.top/1/api.php?id=%E5%88%A9%E6%B4%A5%E6%96%B0%E9%97%BB%E9%A2%91%E9%81%93&auth=666858
 加拿大·Global新闻,https://live.corusdigitaldev.com/groupd/live/49a91e7f-1023-430f-8d66-561055f3d0f7/live.isml/master.m3u8
 包头新闻,http://live.btgdt.com/channels/btgd/xwzh/m3u8:500k/live
@@ -616,10 +617,10 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 北京|北京财经,http://222.128.98.255:4000/rtp/239.3.1.116:8000
 北京|北京财经,http://router.tonyliangli.cn:4022/udp/239.3.1.116:8000
 北京新闻,http://114.242.62.109:888/hls/25/index.m3u8
-北京新闻,http://121.199.48.54/live1/jsbv1.m3u8?id=btv9&usign=0dO8wDxBxS1OugRdGOkMsA
-北京新闻,http://121.199.48.54/live1/jsbv2b.m3u8?id=btv9&usign=0dO8wDxBxS1OugRdGOkMsA
+北京新闻,http://121.199.48.54/live1/jsbv1.m3u8?id=btv9&usign=lPKK1RVCaFqUlOih8D2T5w
+北京新闻,http://121.199.48.54/live1/jsbv2b.m3u8?id=btv9&usign=lPKK1RVCaFqUlOih8D2T5w
 北京新闻,http://123.112.208.143:4022/rtp/239.3.1.159:8000
-北京新闻,http://38.75.136.137:82/live2/btv.m3u8?id=btv9&usign=0dO8wDxBxS1OugRdGOkMsA
+北京新闻,http://38.75.136.137:82/live2/btv.m3u8?id=btv9&usign=lPKK1RVCaFqUlOih8D2T5w
 北京新闻,http://[2409:8087:1:20:20::2a]/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226437/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EncK5uEAdYwWMsf8WJWI1mQ%7E_eNUbgU9sJGUcVVduOMKhafLvQUgE_zlz_7pvDimJNO_LSIQh_h2P54Cz-MqgJqC%2CEND
 北京新闻,http://bj-zb-lt.sohu.blog:4000/rtp/239.3.1.159:8000
 北京新闻,http://iptv.huuc.edu.cn/hls/btv9hd.m3u8
@@ -630,10 +631,10 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 北京新闻|飞扬直播,http://m.061899.xyz/mg/bjxw
 北京新闻频道,http://www.ogrehq.com:20146/rtp/239.3.1.159:8000
 北京财经,http://114.242.62.109:888/hls/21/index.m3u8
-北京财经,http://121.199.48.54/live1/jsbv1.m3u8?id=btv5&usign=0dO8wDxBxS1OugRdGOkMsA
-北京财经,http://121.199.48.54/live1/jsbv2b.m3u8?id=btv5&usign=0dO8wDxBxS1OugRdGOkMsA
+北京财经,http://121.199.48.54/live1/jsbv1.m3u8?id=btv5&usign=lPKK1RVCaFqUlOih8D2T5w
+北京财经,http://121.199.48.54/live1/jsbv2b.m3u8?id=btv5&usign=lPKK1RVCaFqUlOih8D2T5w
 北京财经,http://123.112.208.143:4022/rtp/239.3.1.116:8000
-北京财经,http://38.75.136.137:82/live2/btv.m3u8?id=btv5&usign=0dO8wDxBxS1OugRdGOkMsA
+北京财经,http://38.75.136.137:82/live2/btv.m3u8?id=btv5&usign=lPKK1RVCaFqUlOih8D2T5w
 北京财经,http://beifeng.site:4000/rtp/239.3.1.116:8000
 北京财经,http://bj-zb-lt.sohu.blog:4000/rtp/239.3.1.116:8000
 北京财经,http://qqdwtypm.f3322.org:64022/rtp/239.3.1.116:8000
@@ -670,7 +671,7 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 华视新闻,http://8.218.84.3:8885/live/LxWcScuQ6WphaELY4DhkKm8SIv7_ZgNIJtNvFurqphvyqxUIU84OjKVCwFxMq9iUyH_fs26-c7nBUTry9_G9WKqScQqAKpRWYNyer9iIQlXfEfGOtgn4R3j-fMkdCF3Nrz8a8eWtVPoBarT83pADy0q9_LSk_YemjPXgslCED7SsSF1-vePW6HBPwNMbJZjVrVMIe8TvrqhAfpliA3zm12VWQgXhJALgwvtO8zKq0OSijpJ5tnyd4PioVRKZPphfrGIxVr2eJ06-AOUnncmLLA.m3u8?u=1756878715
 华视新闻,https://d2jc41c1shgcol.cloudfront.net/live/ctsnewsqt/playlist.m3u8
 华视新闻,https://hrtv.118138.xyz/hr/5Y2O6KeG5paw6Ze7.m3u8
-华视新闻,https://tv123.cc.cd/live.php?ch=2467&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=fc385c02fcce1ecc4a5e009489f7494c509f08e29b849915a7c7e25cc8823049
+华视新闻,https://tv123.cc.cd/live.php?ch=2500&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=1f93edd464348fecc68b96292fa492db7e760dd81ac445087ea3435a54afaecf
 华视新闻台[1280x720],http://awei.beimua.com/iptv.php?id=51
 华视新闻资讯,http://211.23.125.95:50007/4gtv-4gtv052/index.m3u8?proxy=true
 华视新闻资讯,http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=icXUR6&tk=IaRTZBNZkJti
@@ -686,18 +687,18 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 南昌资讯,rtsp://115.153.232.67/PLTV/88888888/224/3221227080/113409255.smil$南昌电信
 南昌资讯|飞扬直播,https://stream1.freetv.fun/88a155963494a4d798bfb33df80bff24c5384caae8f35114e7dab6ccc95b66f4.ctv
 南昌资讯政法,http://39.135.138.58:18890/PLTV/88888888/224/3221226228/index.m3u8
-南昌资讯频道,http://121.199.48.54/live1/jxnctv.m3u8?fmt=flv&id=jxnctv3&usign=0dO8wDxBxS1OugRdGOkMsA
-南昌资讯频道,http://121.199.48.54/live1/jxnctv.m3u8?id=jxnctv3&usign=0dO8wDxBxS1OugRdGOkMsA
-南昌资讯频道,http://121.199.48.54/live1/jxnctv1.m3u8?id=jxnctv3&usign=0dO8wDxBxS1OugRdGOkMsA
+南昌资讯频道,http://121.199.48.54/live1/jxnctv.m3u8?fmt=flv&id=jxnctv3&usign=lPKK1RVCaFqUlOih8D2T5w
+南昌资讯频道,http://121.199.48.54/live1/jxnctv.m3u8?id=jxnctv3&usign=lPKK1RVCaFqUlOih8D2T5w
+南昌资讯频道,http://121.199.48.54/live1/jxnctv1.m3u8?id=jxnctv3&usign=lPKK1RVCaFqUlOih8D2T5w
 南通新闻|枫斗直播,https://3.69mini.com/mg.php?token=84391b2c2b2d92150a1647050243b1
 南阳新闻|枫斗直播,http://help.lwfz.fun:8800/rtp/239.16.10.58:2000
-南阳新闻频道,http://121.199.48.54/live1/hanytv.m3u8?id=hanytv1&usign=0dO8wDxBxS1OugRdGOkMsA@@User-Agent=Mozilla/5.0@@
-南阳新闻频道,http://121.199.48.54/live1/hatv.m3u8?id=hanytv1&usign=0dO8wDxBxS1OugRdGOkMsA
+南阳新闻频道,http://121.199.48.54/live1/hanytv.m3u8?id=hanytv1&usign=lPKK1RVCaFqUlOih8D2T5w@@User-Agent=Mozilla/5.0@@
+南阳新闻频道,http://121.199.48.54/live1/hatv.m3u8?id=hanytv1&usign=lPKK1RVCaFqUlOih8D2T5w
 博山新闻,http://23.247.129.70:2026/live5/shandong/difang.php?id=zbbsxw
 博山新闻|枫斗直播,http://1.94.31.214/php/qilu.php?id=zbbsxw
 博山新闻|枫斗直播,http://43.138.196.212/q0l.php?id=zbbsxw
 博山新闻|枫斗直播,http://47.109.155.164/爱齐鲁.php?id=zbbsxw
-博山新闻频道,http://121.199.48.54/live1/iqilu.m3u8?id=sdzbbs1&usign=0dO8wDxBxS1OugRdGOkMsA
+博山新闻频道,http://121.199.48.54/live1/iqilu.m3u8?id=sdzbbs1&usign=lPKK1RVCaFqUlOih8D2T5w
 博山新闻频道|枫斗直播,http://yp.qqqtv.top/1/api.php?id=%E5%8D%9A%E5%B1%B1%E6%96%B0%E9%97%BB%E9%A2%91%E9%81%93&auth=666858
 卡拉玛依新闻,http://klmysjtzb.rcsxzx.com/hls/klmy5.m3u8
 厦门新闻广播0*0][0*0],http://ls.qingting.fm/live/1737.m3u8
@@ -705,7 +706,7 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 双滦新闻频道,https://jwcdnqx.hebyun.com.cn/live/slxw/1500k/tzwj_video.m3u8@@Referer=https://www.hebyun.com.cn/html/rft/live.html?channelId=3842870bca1844dcb960cf20b905a84f@@
 台儿庄新闻|枫斗直播,http://1.94.31.214/php/qilu.php?id=zztezxw
 台湾-民视新闻台,https://s2.pub/cctv-16
-台視新聞台 TTV News,https://tv123.cc.cd/live.php?ch=2548&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=60bbaa6e1ed4a34c48282b6975d80ea91809ab1dc9d2a03988feb8e9426a6934
+台視新聞台 TTV News,https://tv123.cc.cd/live.php?ch=2581&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=ef33435a4cb2587923a54193cf07649ccbfed0d506c2a38de9389e665ca611f1
 台视新闻,http://154.3.38.29/lyzx/live.php?id=4
 台视新闻,http://2023.stream-link.org/playlist/ttv_news.flv
 台视新闻,http://222.128.55.152:9080/live/ts.m3u8
@@ -718,7 +719,7 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 台视新闻,https://live.wcetv.com/hls/m3u8/ttvnews.m3u8
 台视新闻,https://live.wcetv.com/hls/master-ttvnews.m3u8
 台视新闻,https://smart.dxjc.pp.ua/smart.php?id=ttvnews_twn&token=tmxk
-台视新闻,https://tv123.cc.cd/live.php?ch=2464&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=d8f353adceb60ab64137316bfdf83069d8b9ef6bc8e387ca80a8c4bd33227973
+台视新闻,https://tv123.cc.cd/live.php?ch=2497&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=be3cb90309c8c9bfeb92ee338550cc6c2203c013b670115958afbaebab2a60fb
 台视新闻[1920x1080],http://38.64.72.148/hls/modn/list/4013/chunklist0.m3u8
 台视新闻[1920x1080],http://38.64.72.148/hls/modn/list/4013/playlist.m3u8
 台视新闻[1920x1080],http://38.64.72.148:80/hls/modn/list/4013/chunklist0.m3u8
@@ -740,7 +741,7 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 吉林市新闻|枫斗直播,https://stream1.freetv.fun/f229007f325ee603d39a4a6ef3046dd9140433eebfb43d2dfdbc410f22e6ad0a.m3u8
 吉林市新闻高清|枫斗直播,http://36.108.172.237:10206/stream/channelid/1547302023?ticket=d6f77584ffa38302512849dcd2cdba3f5d522066
 吉视公共.新闻,http://49.234.202.57:40001/jilinlt/PLTV/88888888/224/3221226027/10000100000000060000000015242270_0.smil/index.m3u8?fmt=ts2hls
-吕梁新闻频道,http://121.199.48.54/live1/sxtv.m3u8?id=sxlltv1&usign=0dO8wDxBxS1OugRdGOkMsA@@User-Agent=Mozilla/5.0@@
+吕梁新闻频道,http://121.199.48.54/live1/sxtv.m3u8?id=sxlltv1&usign=lPKK1RVCaFqUlOih8D2T5w@@User-Agent=Mozilla/5.0@@
 吕梁新闻频道,https://live.llxw.cn:8088/rftlive/b8786a5cba024cd0938dbd3268b058f5/b8786a5cba024cd0938dbd3268b058f5.m3u8
 吕梁新闻频道|枫斗直播,http://yp.qqqtv.top/1/api.php?id=%E5%90%95%E6%A2%81%E6%96%B0%E9%97%BB%E9%A2%91%E9%81%93&auth=666858
 周口新闻|枫斗直播,http://help.lwfz.fun:8800/rtp/239.16.10.59:2000
@@ -775,8 +776,8 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 四川新闻|枫斗直播,http://shawn1057.myqnapcloud.com:4022/rtp/239.93.0.47:5140
 四川新闻|枫斗直播,http://uo202.1985001.xyz:66/rtp/239.93.0.47:5140
 四川新闻|枫斗直播,http://xdnas.teop.cn:8189/rtp/239.93.0.47:5140
-四川新闻频道,http://121.199.48.54/live1/jsbv1.m3u8?id=sctv4&usign=0dO8wDxBxS1OugRdGOkMsA
-四川新闻频道,http://121.199.48.54/live1/jsbv2b.m3u8?id=sctv4&usign=0dO8wDxBxS1OugRdGOkMsA
+四川新闻频道,http://121.199.48.54/live1/jsbv1.m3u8?id=sctv4&usign=lPKK1RVCaFqUlOih8D2T5w
+四川新闻频道,http://121.199.48.54/live1/jsbv2b.m3u8?id=sctv4&usign=lPKK1RVCaFqUlOih8D2T5w
 四川新闻频道,http://ep.b1791.com/php/sctv.php?id=scxw
 四川新闻频道|枫斗直播,http://yp.qqqtv.top/1/api.php?id=%E5%9B%9B%E5%B7%9D%E6%96%B0%E9%97%BB%E9%A2%91%E9%81%93&auth=666858
 四川达州新闻,http://tv.drs.dzxw.net/channellive/xwzhpd-dz1.flv
@@ -784,12 +785,12 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 固镇新闻,http://www.guzhenm.com:7001/hls/hd-live.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
 地方财经,http://[2409:8087:3428:20:500::1009]:6610/PLTV/88888888/224/3221227087/index.m3u8?servicetype=1&IASHttpSessionId=RR423820220409134714119178
 垦利新闻,https://livealone302.iqilu.com/kenli/kenli_tv01/playlist.m3u8?shandd
-垦利新闻频道,http://121.199.48.54/live1/iqilu.m3u8?id=sddykl1&usign=0dO8wDxBxS1OugRdGOkMsA
+垦利新闻频道,http://121.199.48.54/live1/iqilu.m3u8?id=sddykl1&usign=lPKK1RVCaFqUlOih8D2T5w
 垦利新闻频道|枫斗直播,http://yp.qqqtv.top/1/api.php?id=%E5%9E%A6%E5%88%A9%E6%96%B0%E9%97%BB%E9%A2%91%E9%81%93&auth=666858
-壹新闻,https://tv123.cc.cd/live.php?ch=2360&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=93a07edc9a8807b47f78f4a5c41b3f89b728a71759f892f439556a693429ffcd
-壹新闻,https://tv123.cc.cd/live.php?ch=2563&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=0fa26510acf1345a92d8f2769053318b0eedb34977d8481a162428a23cfb8684
-壹新闻,https://tv123.cc.cd/live.php?ch=911&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=0d014e51f3537557734bf279aeb9de8ceba118d7f9ce7ee06ba2009fbf6fbd75
-壹新闻,https://tv123.cc.cd/live.php?ch=912&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=49e875cfb03c3abec4eeffa4d9e2da9c5101526e55e34af477fa309c87de0045
+壹新闻,https://tv123.cc.cd/live.php?ch=2393&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=93c98e3725f84f7efeafa9a0c539bf2334318f620d63a3228d81063838b703df
+壹新闻,https://tv123.cc.cd/live.php?ch=2596&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=648bee076bd0ae407df07f1982455e40dd58ba631f25aac4529636e4638f2d4f
+壹新闻,https://tv123.cc.cd/live.php?ch=944&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=a3fa38bc44054aa8a69840a07c960087a88970b7d3d37134027d4d58dc359204
+壹新闻,https://tv123.cc.cd/live.php?ch=945&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=82646e9f33359901d3ee2720f90e4caf074cba5a554175bf2141162131cf6b5c
 壹电视新闻,http://8.218.84.3:8885/live/LxWcScuQ6WphaELY4DhkKm8SIv7_ZgNIJtNvFurqphvyqxUIU84OjKVCwFxMq9iU-PTrevW4Nb5kml8ZMd3at6KxercJcKp5FzOodsLjAhZrDBWIDK8NNvC4BgglNqWKEjLnzLU4RSIUO3o3jvVbs9cmoZ_SNo3oZ9iHIOCBCzS-bxtPu-iQqNaa-3mZwVW7Qo3_1XzatE0yXUR7vGanORE791NoW_7RNtLnvtkx78XGyUIrGuVwu0iSk9vQfZAZKIK86x7qxdjAcepj6-nDSA.m3u8?u=1756878715
 夏邑新闻频道,http://live.dxhmt.cn:9081/tv/11426-1.m3u8
 夏韶声-新闻报道,http://em.21dtv.com/songs/60050959.mkv
@@ -803,8 +804,8 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 天全新闻频道|枫斗直播,https://m3u8channel-tq.yunxya.com/nmip-media/channellive/channel100634/playlist.m3u8
 天津|天津新闻,http://117.14.55.102:18080/hls/34/index.m3u8
 天津|滨海新闻,http://traffic.jbh.tjbh.com/live/bhtv1/playlist.m3u8
-天津新闻,http://121.199.48.54/live1/jsbv1.m3u8?id=tjtv1&usign=0dO8wDxBxS1OugRdGOkMsA
-天津新闻,http://121.199.48.54/live1/jsbv2b.m3u8?id=tjtv1&usign=0dO8wDxBxS1OugRdGOkMsA
+天津新闻,http://121.199.48.54/live1/jsbv1.m3u8?id=tjtv1&usign=lPKK1RVCaFqUlOih8D2T5w
+天津新闻,http://121.199.48.54/live1/jsbv2b.m3u8?id=tjtv1&usign=lPKK1RVCaFqUlOih8D2T5w
 天津新闻,http://38.75.136.137:98/gslb/dsdqpub/tjtv1.m3u8?auth=testpub
 天津新闻,http://ha.xushining.com:50000/udp/225.1.1.130:5002
 天津新闻,http://livebackold2.wisetv.com.cn/TJIPTV/TJXW/playlist.m3u8?wsSecret=4ad2004f4b57fbe43f8b316c86ae6478&wsTime=669208dd&begintimeback=8544&GUID=b7edf4fb24e257664a53a6e24aa39e45&wsSession=98b80eccfb65b8fe8eb9fb4c-172050562949441
@@ -823,7 +824,7 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 安吉新闻频道,http://32664.hlsplay.aodianyun.com/tv_radio_32664/tv_channel_1499.m3u8
 安吉新闻频道|枫斗直播,http://yp.qqqtv.top/1/api.php?id=%E5%AE%89%E5%90%89%E6%96%B0%E9%97%BB%E9%A2%91%E9%81%93&auth=666858
 安庆新闻|枫斗直播,https://aq-live.media.xinhuamm.net/r/252b77197b104e1aa2456481204fb656.m3u8?auth_key=2341308330-0-0-4e8ffbdb0c0dcfab23e1b8962730f59d
-安康新闻频道,http://121.199.48.54/live1/tianma1.m3u8?ip=snaktv&id=36&usign=0dO8wDxBxS1OugRdGOkMsA
+安康新闻频道,http://121.199.48.54/live1/tianma1.m3u8?ip=snaktv&id=36&usign=lPKK1RVCaFqUlOih8D2T5w
 安康新闻频道,http://pili-live-hls.akrt.cn/akapptv/zhpdhd.m3u8
 安康新闻频道,http://pili-snapshot.akrt.cn/akapptv/zhpdhd.m3u8
 安徽：固镇新闻,http://www.guzhenm.com:7001/hls/hd-live.m3u8?zanhd
@@ -836,7 +837,7 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 安顺新闻|枫斗直播,http://hplayer1.juyun.tv/camera/154379194.m3u8
 安顺新闻频道,http://hplayer1.juyun.tv/camera/197226150.m3u8
 定陶新闻|枫斗直播,http://47.109.155.164/爱齐鲁.php?id=hzdt1
-定陶新闻频道,http://121.199.48.54/live1/iqilu.m3u8?id=sdhzdt1&usign=0dO8wDxBxS1OugRdGOkMsA
+定陶新闻频道,http://121.199.48.54/live1/iqilu.m3u8?id=sdhzdt1&usign=lPKK1RVCaFqUlOih8D2T5w
 定陶新闻频道|枫斗直播,http://yp.qqqtv.top/1/api.php?id=%E5%AE%9A%E9%99%B6%E6%96%B0%E9%97%BB%E9%A2%91%E9%81%93&auth=666858
 宜兴新闻,https://live.chinacert.cftest5.cn/cnmg/live/955227996
 宜兴新闻,https://t.freetv.fun/live/yi-xing-xin-wen-zong-he-1.m3u8
@@ -873,13 +874,13 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 寰宇新闻台湾,https://hrtv.118138.xyz/hr/5a-w5a6H5paw6Ze75Y-w5rm-.m3u8
 寰宇财经台,http://iptv.4666888.xyz/iptv2A.php?id=42
 寰宇财经台,https://smart.dxjc.pp.ua/smart.php?id=huanyutaiwan_twn&token=tmxk
-寿光新闻频道,http://121.199.48.54/live1/iqilu.m3u8?id=sdwfsg1&usign=0dO8wDxBxS1OugRdGOkMsA
+寿光新闻频道,http://121.199.48.54/live1/iqilu.m3u8?id=sdwfsg1&usign=lPKK1RVCaFqUlOih8D2T5w
 寿光新闻频道|枫斗直播,http://yp.qqqtv.top/1/api.php?id=%E5%AF%BF%E5%85%89%E6%96%B0%E9%97%BB%E9%A2%91%E9%81%93&auth=666858
 山东|山东新闻,http://api2.52tb.xyz/info?id=522&token=20230218htjgzi
 山东|山东新闻,http://v2.91kds.cn/b9/sdtv.m3u8?id=sdgg&auth=rinimabi
 山东新闻,http://112.235.200.120:9901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
 山东新闻,http://119.164.216.162:9901/tsfile/live/1004_1.m3u8
-山东新闻,http://121.199.48.54/live1/sdxw.m3u8?id=sdgg&usign=0dO8wDxBxS1OugRdGOkMsA
+山东新闻,http://121.199.48.54/live1/sdxw.m3u8?id=sdgg&usign=lPKK1RVCaFqUlOih8D2T5w
 山东新闻,http://123.129.70.178:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
 山东新闻,http://221.2.148.205:8154/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
 山东新闻,http://live.xmcdn.com/live/1440/64.m3u8
@@ -904,24 +905,24 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 嵩县综合新闻,http://wshls.live.migucloud.com/live/MZCYG799_C0/playlist.m3u8?zhend
 巨野新闻|枫斗直播,http://1.94.31.214/php/qilu.php?id=hzjyxw
 巨野新闻|枫斗直播,http://47.109.155.164/爱齐鲁.php?id=hzjyxw
-巨野新闻频道,http://121.199.48.54/live1/iqilu.m3u8?id=sdhzjy1&usign=0dO8wDxBxS1OugRdGOkMsA
+巨野新闻频道,http://121.199.48.54/live1/iqilu.m3u8?id=sdhzjy1&usign=lPKK1RVCaFqUlOih8D2T5w
 巨野新闻频道|枫斗直播,http://yp.qqqtv.top/1/api.php?id=%E5%B7%A8%E9%87%8E%E6%96%B0%E9%97%BB%E9%A2%91%E9%81%93&auth=666858
 巴州新闻,http://hbbz.chinashadt.com:2036/live/stream:bzxw.stream/chunklist_w877242305.m3u8
 巴彦淖尔新闻,https://livestream-bt.nmtv.cn/nmtv/2348general.m3u8?txSecret=6a4ddce077e41b976fe33619fbef2b30&txTime=771E8800
-常州新闻,http://121.199.48.54/live1/jscztv.m3u8?id=jscztv1&usign=0dO8wDxBxS1OugRdGOkMsA
-常州新闻,http://121.199.48.54/live1/jstv1.m3u8?id=jscztv1&usign=0dO8wDxBxS1OugRdGOkMsA@@Referer=https://live.jstv.com/@@
-常州新闻,http://38.75.136.137:82/live2/jsqx.m3u8?id=jscztv1&usign=0dO8wDxBxS1OugRdGOkMsA
-常州新闻,http://38.75.136.137:82/live2/jsqx1.m3u8?id=jscztv1&usign=0dO8wDxBxS1OugRdGOkMsA
-常熟新闻频道,http://121.199.48.54/live1/jstv1.m3u8?id=jsszcs1&usign=0dO8wDxBxS1OugRdGOkMsA@@Referer=https://live.jstv.com/@@
-常熟新闻频道,http://38.75.136.137:82/live2/jsqx.m3u8?id=jsszcs1&usign=0dO8wDxBxS1OugRdGOkMsA
-常熟新闻频道,http://38.75.136.137:82/live2/jsqx1.m3u8?id=jsszcs1&usign=0dO8wDxBxS1OugRdGOkMsA
+常州新闻,http://121.199.48.54/live1/jscztv.m3u8?id=jscztv1&usign=lPKK1RVCaFqUlOih8D2T5w
+常州新闻,http://121.199.48.54/live1/jstv1.m3u8?id=jscztv1&usign=lPKK1RVCaFqUlOih8D2T5w@@Referer=https://live.jstv.com/@@
+常州新闻,http://38.75.136.137:82/live2/jsqx.m3u8?id=jscztv1&usign=lPKK1RVCaFqUlOih8D2T5w
+常州新闻,http://38.75.136.137:82/live2/jsqx1.m3u8?id=jscztv1&usign=lPKK1RVCaFqUlOih8D2T5w
+常熟新闻频道,http://121.199.48.54/live1/jstv1.m3u8?id=jsszcs1&usign=lPKK1RVCaFqUlOih8D2T5w@@Referer=https://live.jstv.com/@@
+常熟新闻频道,http://38.75.136.137:82/live2/jsqx.m3u8?id=jsszcs1&usign=lPKK1RVCaFqUlOih8D2T5w
+常熟新闻频道,http://38.75.136.137:82/live2/jsqx1.m3u8?id=jsszcs1&usign=lPKK1RVCaFqUlOih8D2T5w
 常熟新闻频道,http://cstvplay.21cs.cn/cstv1/cstv1.m3u8
 平度新闻|枫斗直播,http://1.94.31.214/php/qilu.php?id=qdpdxw
 平江新闻频道,https://liveplay-srs.voc.com.cn/hls/tv/168_ce2a0c.m3u8@@Referer=https://xhncloud.voc.com.cn/@User-Agent=Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/99.0.4844.84Safari/537.36HBPC/12.1.3.306@@
 平湖新闻,http://l.cztvcloud.com/channels/lantian/SXpinghu1/720p.m3u8?zzhed?
-平邑新闻频道,http://121.199.48.54/live1/iqilu.m3u8?id=sdlypy1&usign=0dO8wDxBxS1OugRdGOkMsA
+平邑新闻频道,http://121.199.48.54/live1/iqilu.m3u8?id=sdlypy1&usign=lPKK1RVCaFqUlOih8D2T5w
 平邑新闻频道|枫斗直播,http://yp.qqqtv.top/1/api.php?id=%E5%B9%B3%E9%82%91%E6%96%B0%E9%97%BB%E9%A2%91%E9%81%93&auth=666858
-平顶山新闻,http://121.199.48.54/live1/hatv.m3u8?id=hapds1&usign=0dO8wDxBxS1OugRdGOkMsA
+平顶山新闻,http://121.199.48.54/live1/hatv.m3u8?id=hapds1&usign=lPKK1RVCaFqUlOih8D2T5w
 平顶山新闻,http://live.dxhmt.cn:9080/13781808226/9a468f23270e457d8872da5e630d9e54.m3u8
 平顶山新闻,http://live.muzhifm.com/shuazhibo/room2980_pc.m3u8?auth_key=1785035772-0-0-320b3c9961718d03cbecc9021bd27580
 平顶山新闻|枫斗直播,http://help.lwfz.fun:8800/rtp/239.16.20.137:11370
@@ -929,8 +930,8 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 年代新闻,http://8.218.84.3:8885/live/LxWcScuQ6WphaELY4DhkKm8SIv7_ZgNIJtNvFurqphvyqxUIU84OjKVCwFxMq9iUaB2MBpZJIecyktt2dzKZQvzDmsGPRsuRU2uKtozBIbVuj3nQ76zeQNSfvlqaCO74L1hE9YA3539hcp4FLk3RsP67gciU6sMI9_Ho3bTvoNl5lAWH0RAIF53EiwGIB1btqj1CJWfr7pdC0PMT5nku57JdhxBU8vjD_Be8N6lFdkCGP61-QcU2SJ38Xv_HOGSnGTLVAVAzlWXdVwjiDGte9w.m3u8?u=1756878715
 年代新闻,https://hrtv.118138.xyz/hr/5bm05Luj5paw6Ze7.m3u8
 年代新闻,https://smart.dxjc.pp.ua/smart.php?id=niandainews_twn&token=tmxk
-年代新闻,https://tv123.cc.cd/live.php?ch=2516&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=cfb19227becc4ae3aafdf2de81be6304fa2358b7de18a37956abde5a247dccaf
-年代新闻,https://tv123.cc.cd/live.php?ch=917&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=b08b7e0e6c4a4ec0ef27a6bed0d538070b6e6fe1066d1ab5716c0996ee426d12
+年代新闻,https://tv123.cc.cd/live.php?ch=2549&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=16fb28e305fa4596b4a77a619ddd1b916d3d21985d15a0a32a7adb49f4c5b9e7
+年代新闻,https://tv123.cc.cd/live.php?ch=950&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=d5d72bcc5584e9c42aebab3cadb0be438a6f8005a9af9f70c96b56bba70e8299
 年代新闻[1920x1080],http://198.16.100.90:8278/niandainews_twn/playlist.m3u8?tid=MBCB9184423891844238&ct=19249&tsum=ac0331d98099429b19c53fe6d20972ec
 广东.东莞生活资讯,https://stream.sun0769.com/dgrtv1/mp4tv2_800/index.m3u8
 广东.广州新闻,http://php.jdshipin.com:8880/gztv.php?id=xinwen
@@ -956,13 +957,14 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 广东新闻,http://120.198.95.220:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
 广东新闻,http://120.198.95.220:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&down=1
 广东新闻,http://120.238.85.131:9901/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&authid=0
+广东新闻,http://120.238.94.10:9901/tsfile/live/1010_1.m3u8
 广东新闻,http://120.238.94.82:9901/tsfile/live/1013_1.m3u8?key=txiptv&playlive=1&authid=0
 广东新闻,http://120.87.19.109:80/PLTV/88888973/224/3221225719/10000100000000060000000000334142_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xIxuG/ppvtsqNE5wJr63vnQWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
 广东新闻,http://121.11.160.7:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
-广东新闻,http://121.199.48.54/live1/jsbv1.m3u8?id=gdxw&usign=0dO8wDxBxS1OugRdGOkMsA
-广东新闻,http://121.199.48.54/live1/jsbv1.m3u8?id=gdxwa&usign=0dO8wDxBxS1OugRdGOkMsA
-广东新闻,http://121.199.48.54/live1/jsbv2b.m3u8?id=gdxw&usign=0dO8wDxBxS1OugRdGOkMsA
-广东新闻,http://121.199.48.54/live1/jsbv2b.m3u8?id=gdxwa&usign=0dO8wDxBxS1OugRdGOkMsA
+广东新闻,http://121.199.48.54/live1/jsbv1.m3u8?id=gdxw&usign=lPKK1RVCaFqUlOih8D2T5w
+广东新闻,http://121.199.48.54/live1/jsbv1.m3u8?id=gdxwa&usign=lPKK1RVCaFqUlOih8D2T5w
+广东新闻,http://121.199.48.54/live1/jsbv2b.m3u8?id=gdxw&usign=lPKK1RVCaFqUlOih8D2T5w
+广东新闻,http://121.199.48.54/live1/jsbv2b.m3u8?id=gdxwa&usign=lPKK1RVCaFqUlOih8D2T5w
 广东新闻,http://125.89.163.44:8888/udp/239.77.0.173:5146
 广东新闻,http://14.145.143.166:14022/rtp/239.77.0.173:5146
 广东新闻,http://14.145.143.91:14022/rtp/239.77.0.173:5146
@@ -992,14 +994,11 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 广东新闻,http://218.13.74.202:9901/tsfile/live/0001_5.m3u8?key=txiptv&playlive=0&authid=0
 广东新闻,http://218.15.183.23:9901/tsfile/live/23010_1.m3u8
 广东新闻,http://218.17.143.73:9901/tsfile/live/1001_1.m3u8?key=txiptv&url=tvzb.com
-广东新闻,http://38.75.136.137:82/live2/gdtv.m3u8?id=gdxw&usign=0dO8wDxBxS1OugRdGOkMsA
-广东新闻,http://38.75.136.137:98/gslb/dsdqbv/gdxw.m3u8?auth=test20251009
+广东新闻,http://38.75.136.137:82/live2/gdtv.m3u8?id=gdxw&usign=lPKK1RVCaFqUlOih8D2T5w
 广东新闻,http://38.75.136.137:98/gslb/dsdqpub/gdxw.m3u8?auth=testpub
 广东新闻,http://38.75.136.137:98/gslb/dsdqpub/gdxwa.m3u8?auth=testpub
-广东新闻,http://49.234.31.101:7033/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0
-广东新闻,http://49.234.31.101:7040/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&authid=0
 广东新闻,http://61.145.188.90:50055/udp/239.77.0.173:5146
-广东新闻,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gdxw#http://38.75.136.137:98/gslb/dsdqpub/gdxw.m3u8?auth=testpub
+广东新闻,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gdxw
 广东新闻,http://74.91.26.218:82/live/gdxw.m3u8
 广东新闻,http://8.217.90.28:9999/触电.php?id=gdxw
 广东新闻,http://chuangye168.gnway.org:56994/g8dyou.php?id=gdnews_1500
@@ -1078,13 +1077,13 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 广州新闻,http://113.95.135.148:8188/rtp/239.253.43.72:5146
 广州新闻,http://119.32.12.17:2901/udp/224.1.100.38:11111
 广州新闻,http://119.32.12.32:2901/udp/224.1.100.38:11111
-广州新闻,http://121.199.48.54/live1/gdgztv.m3u8?id=gdgzxw&usign=0dO8wDxBxS1OugRdGOkMsA
+广州新闻,http://121.199.48.54/live1/gdgztv.m3u8?id=gdgzxw&usign=lPKK1RVCaFqUlOih8D2T5w
 广州新闻,http://125.89.163.44:8888/udp/239.253.43.72:5146
 广州新闻,http://14.145.143.166:14022/rtp/239.253.43.72:5146
 广州新闻,http://14.157.24.38:2345/rtp/239.253.43.72:5146
 广州新闻,http://183.30.201.84:10002/rtp/239.253.43.72:5146
 广州新闻,http://183.7.19.121:4022/rtp/239.253.43.72:5146
-广州新闻,http://38.75.136.137:82/live2/gdgztv.m3u8?id=gdgzxw&usign=0dO8wDxBxS1OugRdGOkMsA
+广州新闻,http://38.75.136.137:82/live2/gdgztv.m3u8?id=gdgzxw&usign=lPKK1RVCaFqUlOih8D2T5w
 广州新闻,http://45.192.97.170:8880/play/6381.m3u8
 广州新闻,http://chuangye168.gnway.org:56994/g8dyou.php?id=gznews_1500
 广州新闻,http://dns.yiandrive.com:15907/gztv/xinwen
@@ -1126,8 +1125,8 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 广州新闻,https://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=c8ffc2c11f17d87d365f3b29bf8ef7fa&txTime=18f3392b07f
 广州新闻,https://tencentplaygzrb01.gztv.com/live/xinwen.m3u8
 广州新闻,https://tencentplaywebsite.gztv.com/live/xinwen.m3u8?txSecret=c53d0e4d014632321a8e0efd6abecda4&txTime=193108637cb
-广州新闻,https://tv123.cc.cd/live.php?ch=2655&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=4e55867969b0edaa8a10958d0cf1e953d50bee77dc830dc03ce0373433fcf0ca
-广州新闻,https://tv123.cc.cd/live.php?ch=624&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=6be30948eae38db4862c4baa5dd99995fe31d55a62efb288476534b7149dc967
+广州新闻,https://tv123.cc.cd/live.php?ch=2688&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=25645c839aa006827f194faad1fd07820d2f3137f8b334f7ef556f9cf0f7a4ca
+广州新闻,https://tv123.cc.cd/live.php?ch=657&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=c398b28b1f866b394d767a25de241cfa2356822581f703879c43e54c362e1627
 广州新闻,rtsp://183.59.131.100:554/PLTV/88888905/224/3221230113/453206913.smil?0&accountinfo=%7E%7EV2.0%7E0SFQT4d134tJBYGpDmeXDQ%7EzJeEdQQK6GK7r2Q5jZjxjKYhZiHklGs8wg1XyXUSKdk5d8f2s2AYjzO2-qcyDeaExan3Pra4cuU_Whoju6BKGf666OGX7-GKwJrfpZjwyfM~ExtInfoWNHSPSTb+3AG0FnUkYLPMw=-1%2C0%2C1%2C%2C%2C2%2C%2C%2C%2C2%2CEND&GuardEncType=2
 广州新闻|枫斗直播,http://47.108.20.161:8866/guangdong/guangzhou.php?id=xinwen
 广州新闻|枫斗直播,http://yp.qqqtv.top/1/api.php?id=%E5%B9%BF%E5%B7%9E%E6%96%B0%E9%97%BB&auth=666858
@@ -1149,8 +1148,8 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 广西|广西新闻,http://111.59.63.32:9901/tsfile/live/1007_1.m3u8
 广西新闻,http://103.236.69.25:2380/gxi.chinamobile.com/PLTV/77777777/224/3221226407/index.m3u8?servicetype=1
 广西新闻,http://107.150.60.122/live/gxxw.m3u8
-广西新闻,http://121.199.48.54/live1/jsbv1.m3u8?id=gxxw&usign=0dO8wDxBxS1OugRdGOkMsA
-广西新闻,http://121.199.48.54/live1/jsbv2b.m3u8?id=gxxw&usign=0dO8wDxBxS1OugRdGOkMsA
+广西新闻,http://121.199.48.54/live1/jsbv1.m3u8?id=gxxw&usign=lPKK1RVCaFqUlOih8D2T5w
+广西新闻,http://121.199.48.54/live1/jsbv2b.m3u8?id=gxxw&usign=lPKK1RVCaFqUlOih8D2T5w
 广西新闻,http://192.151.150.154/live/gxxw.m3u8
 广西新闻,http://198.204.228.26/live/gxxw.m3u8
 广西新闻,http://36.136.38.87:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -1162,9 +1161,10 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 广西新闻|枫斗直播,http://media.lzqp.com:4022/udp/239.81.0.5:4056
 广西桂林新闻,https://pull.gltvs.com/live/glxw/playlist.m3u8?v=b0528684bf934e120e1c30fc808e6576&t=1796868188
 广饶新闻|枫斗直播,http://1.94.31.214/php/qilu.php?id=dygrzh
-庆云新闻频道,http://121.199.48.54/live1/iqilu.m3u8?id=sddzqy1&usign=0dO8wDxBxS1OugRdGOkMsA
+庆云新闻频道,http://121.199.48.54/live1/iqilu.m3u8?id=sddzqy1&usign=lPKK1RVCaFqUlOih8D2T5w
 庆云新闻频道|枫斗直播,http://yp.qqqtv.top/1/api.php?id=%E5%BA%86%E4%BA%91%E6%96%B0%E9%97%BB%E9%A2%91%E9%81%93&auth=666858
 应城新闻党建,https://yingcheng-live21.cjyun.org/10135/s10135-YCZH.m3u8?auth_key=1798732799-ced13be0a8ae11efa7dfa7dfd677b8f3-0-9ef12543bb6178c5df642769f92b5396@@Referer=https://m.ycrmtzx.cn/@@
+廊坊新闻,http://121.19.134.146:808/tsfile/live/1038_1.m3u8?key=txiptv&playlive=1&authid=0
 廊坊新闻,http://60.10.139.113:8801/hls/48/index.m3u8
 廊坊新闻|枫斗直播,http://www.160606.xyz:10010/rtp/239.254.200.183:6000
 廊坊新闻|枫斗直播,rtmp://222.222.126.18/live/lfxw
@@ -1179,7 +1179,7 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 张掖新闻,http://play.kankanlive.com/live/1675849013180979.m3u8
 张掖新闻|枫斗直播,https://play.kankanlive.com/live/1720583434627241.m3u8
 徐州新闻|枫斗直播,https://3.69mini.com/mg.php?token=c6990ad15583684264f80b7150f6e3
-德州新闻频道,http://121.199.48.54/live1/iqilu.m3u8?id=sddztv1&usign=0dO8wDxBxS1OugRdGOkMsA
+德州新闻频道,http://121.199.48.54/live1/iqilu.m3u8?id=sddztv1&usign=lPKK1RVCaFqUlOih8D2T5w
 德州新闻频道|枫斗直播,http://yp.qqqtv.top/1/api.php?id=%E5%BE%B7%E5%B7%9E%E6%96%B0%E9%97%BB%E9%A2%91%E9%81%93&auth=666858
 德阳新闻|枫斗直播,https://zb.scdytv.cn/live/xwpd.m3u8
 恩阳新闻,http://103.236.69.25:2380/scgd/scgd/eyxw_2000.m3u8?E=&U=&A=&K=&P=&S=
@@ -1191,9 +1191,9 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 成都经济资讯,http://cqshushu.us.kg:2086/公众号【医工学习日志】/四川/chengdu.php?id=cdtv2
 扬中新闻频道,http://yangzhong-tv-hls.cm.jstv.com/yangzhong-tv/xwzh.m3u8?zjiangsd
 扬中新闻频道,http://yangzhong-tv-hls.cm.jstv.com/yangzhong-tv/xwzh.m3u8@@Referer=http://yangzhong.cm.jstv.com/@@
-扬州新闻频道,http://121.199.48.54/live1/jstv1.m3u8?id=jsyztv1&usign=0dO8wDxBxS1OugRdGOkMsA@@Referer=https://live.jstv.com/@@
-扬州新闻频道,http://38.75.136.137:82/live2/jsqx.m3u8?id=jsyztv1&usign=0dO8wDxBxS1OugRdGOkMsA
-扬州新闻频道,http://38.75.136.137:82/live2/jsqx1.m3u8?id=jsyztv1&usign=0dO8wDxBxS1OugRdGOkMsA
+扬州新闻频道,http://121.199.48.54/live1/jstv1.m3u8?id=jsyztv1&usign=lPKK1RVCaFqUlOih8D2T5w@@Referer=https://live.jstv.com/@@
+扬州新闻频道,http://38.75.136.137:82/live2/jsqx.m3u8?id=jsyztv1&usign=lPKK1RVCaFqUlOih8D2T5w
+扬州新闻频道,http://38.75.136.137:82/live2/jsqx1.m3u8?id=jsyztv1&usign=lPKK1RVCaFqUlOih8D2T5w
 承德新闻|枫斗直播,http://www.160606.xyz:10010/rtp/239.254.200.32:6000
 文山新闻,http://tvdrs.wsrtv.com.cn:8100/channellive/ch1.flv?zyund
 新乡新闻|枫斗直播,http://help.lwfz.fun:8800/rtp/239.16.20.139:11390
@@ -1201,14 +1201,17 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 新昌新闻綜合,http://l.cztvcloud.com/channels/lantian/SXxinchang1/720p.m3u8
 新昌新闻频道,http://42483.hlsplay.aodianyun.com/tv_radio_42483/tv_channel_1361.m3u8?auth_key=4822776050-0-0-4962c7b74dc899703bfbba3439ce0fe2&extra_key=2vtD8BdG6zU_tdWMbQ3NhQgb0T-EUej6APZOEIIFMIXy-Qo8suohFB31MQ8Yfs4NbDBbjUuK1dm9poPK9TNHJYi1LmeV9yFZW7PGDnAVdPRc8Bfn3G_z-YHOF4oWZDkwlpDzJEnv0XpVyYEvaYWovw2FApRPUzlQ8OMBCXApCo07Yd3A2mNI9LAy51E0B4zV
 新沂新闻,http://live.xysrmt.cn/xwzh/sd/live.m3u8?zjiangsd"
-新沂新闻频道,http://121.199.48.54/live1/jstv1.m3u8?id=jsxzxy1&usign=0dO8wDxBxS1OugRdGOkMsA@@Referer=https://live.jstv.com/@@
-新沂新闻频道,http://38.75.136.137:82/live2/jsqx.m3u8?id=jsxzxy1&usign=0dO8wDxBxS1OugRdGOkMsA
-新沂新闻频道,http://38.75.136.137:82/live2/jsqx1.m3u8?id=jsxzxy1&usign=0dO8wDxBxS1OugRdGOkMsA
+新沂新闻频道,http://121.199.48.54/live1/jstv1.m3u8?id=jsxzxy1&usign=lPKK1RVCaFqUlOih8D2T5w@@Referer=https://live.jstv.com/@@
+新沂新闻频道,http://38.75.136.137:82/live2/jsqx.m3u8?id=jsxzxy1&usign=lPKK1RVCaFqUlOih8D2T5w
+新沂新闻频道,http://38.75.136.137:82/live2/jsqx1.m3u8?id=jsxzxy1&usign=lPKK1RVCaFqUlOih8D2T5w
 新沂新闻频道,http://live.xysrmt.cn/xwzh/sd/live.m3u8
 新沂新闻频道,http://live.xysrmt.cn/xwzh/sd/live.m3u8?zjiangsd
 新疆新闻广播 FM96.1 (Opt-1)[0*0],http://ls.qingting.fm/live/1902.m3u8
+新闻,http://221.13.234.176:9901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
+新闻,http://221.13.235.37:9901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
 新闻频道,http://49.234.202.57:40800/hendx/hd0462c19/PLTV1/720/index.m3u8?icpid=dxrm1&servicetype=1
 新闻频道,http://jycb.f3322.net:85/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
+新闻频道,http://tvcdn.stream3.hndt.com/tv/65bb6966017e100059b75a8500000000_transios/playlist.m3u8?wsSecret=7bf59611f28cf10bef90f70c4cbd3e82&wsTime=1798380231
 无线新闻,http://162.19.247.76:22222/live/tvbnews/index.m3u8
 无线新闻,http://2022.stream-link.org/playlist/tvb_news.ts
 无线新闻,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=5&s=2
@@ -1223,8 +1226,8 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 无线新闻,https://epg.pw/stream/8a901f8dbc93b286fc53ceceda0a7198f41dfd91a2ca2a528e314aea87eb806b.m3u8
 无线新闻,https://h5cdn3.kylintv.tv/live/tvbnews_iphone.m3u8
 无线新闻,https://smart.dxjc.pp.ua/smart.php?id=inews_twn&token=tmxk
-无线新闻,https://tv123.cc.cd/live.php?ch=2591&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=8703d5da03f191242201d8e7d99ef4d45b93fcfc9b1af02005d21ff68d4c60c2
-无线新闻,https://tv123.cc.cd/live.php?ch=2609&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=f4a04c7d5d5af279d05d14fb345c1c2faef12184d0f65380e6887c68bed6361c
+无线新闻,https://tv123.cc.cd/live.php?ch=2624&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=965f3fdeb049f43af504339e835388ae05262d87a993346e1f13eff2a181648c
+无线新闻,https://tv123.cc.cd/live.php?ch=2642&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=d755ee26a7e56043ab5139b7974bd838de31dba42443cdbab729f907b32330c6
 无线新闻台,http://120.234.44.98:18180/TV00000000000000000034@HHZT$天威hh
 无线新闻台,http://128.14.206.166/pull-f5-mptcp.flive.douyincdn.com/live/wxxw.flv
 无线新闻台,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/wxxw.flv
@@ -1244,7 +1247,7 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 无线新闻台,https://cdn6.101.qzz.io/163189/wxxw
 无线新闻台,https://cdn6.cc.cd/163189/wxxw
 无线新闻台,https://cdn6.cc.cd/163189/wxxwt
-无线新闻台,https://tv123.cc.cd/live.php?ch=507&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=f14f2b86cefd2ffb93b157d96fb5f84055d9f62accfe5a7ef9c1e4d83dd468e5
+无线新闻台,https://tv123.cc.cd/live.php?ch=540&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=647ffd4034ad91e3652118a4b63f738a6dd39c2ad87841899776d0bb1aaacfbc
 无线新闻台(北美),http://cdn6.123.rr.kg/163189/wxxwt
 无线新闻台1,http://cdn6.123.rr.kg/163189/wxxw
 无线新闻台1080,http://cc.123.rr.kg/163189/wxxw
@@ -1267,7 +1270,7 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 无锡新闻,http://stream.thmz.com/wxtv1/sd/live.m3u8?_upt=4ba3ab191698644028
 无锡新闻广播 FM93.7[0*0],http://ls.qingting.fm/live/2777.m3u8
 无锡资讯,http://m.m3u8.wifiwx.com/live/wifiwx-240.m3u8
-无锡都市资讯,http://121.199.48.54/live1/jswxtv.m3u8?id=jswxtv3&usign=0dO8wDxBxS1OugRdGOkMsA
+无锡都市资讯,http://121.199.48.54/live1/jswxtv.m3u8?id=jswxtv3&usign=lPKK1RVCaFqUlOih8D2T5w
 无锡都市资讯,http://stream.thmz.com/wxtv3/playlist.m3u8
 无锡都市资讯,http://stream.thmz.com/wxtv3/playlist.m3u8$无锡广电
 无锡都市资讯,http://stream.thmz.com/wxtv3/playlist.m3u8?_upt=1758133b1706166861
@@ -1275,19 +1278,19 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 无锡都市资讯,http://stream.thmz.com/wxtv3/sd/live.m3u8?zjiangsd
 无锡都市资讯,http://stream.thmz.com/wxtv3/sd/live.m3u8?zjiangsd$无锡广电
 无锡都市资讯频道,http://stream.thmz.com/wxtv3/playlist.m3u8?_upt=f8565e4d1707369057
-日テレNEWS,https://tv123.cc.cd/live.php?ch=1614&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=51e0fc49e79ba630856d9baa0cdda26e9ab13e84430c23b996f61d77c4949742
-日テレNEWS,https://tv123.cc.cd/live.php?ch=1680&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=2b93570dfe2943418a70833df532e978eaa04699e21c6caf63be7ddb811bdaeb
-日テレNEWS,https://tv123.cc.cd/live.php?ch=421&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=7ab720b9c4aa40f7597b353f3845fc29fc037eaf27699aaae8bc8340fcf3cbc5
+日テレNEWS,https://tv123.cc.cd/live.php?ch=1647&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=e05a4fcd827db3ac7aa0defc56096eeb63b409c79d185b564d6564b38c4badde
+日テレNEWS,https://tv123.cc.cd/live.php?ch=1713&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=5396684e1c29297c6a6e26d9fe367d94c6b53629bbb4e1618e77cd36c57b6860
+日テレNEWS,https://tv123.cc.cd/live.php?ch=454&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=35d368f03d50b6d759f79d2b04d6ed2427d405dad87bb232f8e2381c38c9376c
 日テレNEWS (ニュース／報道),https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news1hlscmaf-rakutenjp/playlist.m3u8
-日テレNEWSセレクト,https://tv123.cc.cd/live.php?ch=1617&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=4c7ab9c6f2680be664faa36ffbe168716df530620a16efdd2f7476eba0af21cc
-日テレNEWSセレクト,https://tv123.cc.cd/live.php?ch=424&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=d80e8eb09381271d9efbcf64b21effdb6779d063a1a22c249834be3dddbff684
+日テレNEWSセレクト,https://tv123.cc.cd/live.php?ch=1650&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=9f3653084efaec491284c97d389f0491584d418a315785bf0922fd2d6f4249e5
+日テレNEWSセレクト,https://tv123.cc.cd/live.php?ch=457&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=58e6ba95fe31cb591cbfa24b6fe30aa3fca40aeb1d364397fecd1fbd11581aa9
 日テレNEWSセレクト グルメや生活情報、ニュース解説満載！ (ニュース／報道),https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-ntv-newsselect-cmaf-rakutenjp/playlist.m3u8
 晋中新闻,http://jzlive.jztvnews.com:83/live/mount_for_ts/jzzh.m3u8?zshanxd
 晋中新闻,http://jzlive.jztvnews.com:90/live/jzzh.m3u8?zshanxd
-晋中新闻频道,http://121.199.48.54/live1/sxtv.m3u8?id=sxjztv1&usign=0dO8wDxBxS1OugRdGOkMsA@@User-Agent=Mozilla/5.0@@
+晋中新闻频道,http://121.199.48.54/live1/sxtv.m3u8?id=sxjztv1&usign=lPKK1RVCaFqUlOih8D2T5w@@User-Agent=Mozilla/5.0@@
 晋中新闻频道,http://jzlive.jztvnews.com:83/live/mount_for_ts/jzzh.m3u8
 晋中新闻频道|枫斗直播,http://yp.qqqtv.top/1/api.php?id=%E6%99%8B%E4%B8%AD%E6%96%B0%E9%97%BB%E9%A2%91%E9%81%93&auth=666858
-晋城新闻,http://121.199.48.54/live1/sxtv.m3u8?id=sxjctv1&usign=0dO8wDxBxS1OugRdGOkMsA@@User-Agent=Mozilla/5.0@@
+晋城新闻,http://121.199.48.54/live1/sxtv.m3u8?id=sxjctv1&usign=lPKK1RVCaFqUlOih8D2T5w@@User-Agent=Mozilla/5.0@@
 晋城新闻,http://live.jinnews.com.cn/xwzh/playlist.m3u8
 晋城新闻,http://live.jinnews.com.cn/xwzh/sd/live.m3u8
 晋城新闻,http://live.jinnews.com.cn/xwzh/sd/live.m3u8?zshanxd
@@ -1296,7 +1299,7 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 普陀新闻,http://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8?zzhed?
 景德镇新闻,http://play-sh.quklive.com/live/1724916607073321.flv
 曲阜新闻|枫斗直播,http://1.94.31.214/php/qilu.php?id=jiqfxw
-曲阜新闻频道,http://121.199.48.54/live1/iqilu.m3u8?id=sdjiqf1&usign=0dO8wDxBxS1OugRdGOkMsA
+曲阜新闻频道,http://121.199.48.54/live1/iqilu.m3u8?id=sdjiqf1&usign=lPKK1RVCaFqUlOih8D2T5w
 曲阜新闻频道|枫斗直播,http://yp.qqqtv.top/1/api.php?id=%E6%9B%B2%E9%98%9C%E6%96%B0%E9%97%BB%E9%A2%91%E9%81%93&auth=666858
 有线新闻,http://2022.stream-link.org/playlist/cable_news.ts
 有线新闻,http://61.10.2.140/live_freedirect/freehd209_h.live/playlist.m3u8
@@ -1314,7 +1317,7 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 有线财经信息台,http://61.10.2.140/live_freedirect/freehd208_h.live/playlist.m3u8
 有线财经资讯,http://61.10.2.146/live_freedirect/freehd208_h.live/playlist.m3u8
 来宾新闻荟萃,http://zb.lbnews.com.cn:1935/live/xwhc.stream/playlist.m3u8
-東森新聞 ETTV News,https://tv123.cc.cd/live.php?ch=2544&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=3a13aae04e211868e425d27aa25ed7078babef6069731ffda80a7dad2565a59a
+東森新聞 ETTV News,https://tv123.cc.cd/live.php?ch=2577&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=28dbf6979d1afb431d055a0ccf8720d1430697da032bd5ceab96ab8372ba2e00
 松新闻,http://live.strmtzx.cn/stxw/sd/live.m3u8?zguizd
 松桃新闻,http://live.strmtzx.cn/stxw/sd/live.m3u8
 枣庄新闻,http://stream.zztvzd.com/1/playlist.m3u8
@@ -1322,14 +1325,14 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 枣庄新闻,http://stream.zztvzd.com/1/sd/live.m3u8?shandd
 栖霞区新闻频道,http://pili-live-hls.140.i2863.com/i2863-140/live_140_236499.m3u8
 栖霞区新闻频道,http://pili-live-rtmp.140.i2863.com/i2863-140/live_140_236499.m3u8
-栖霞市新闻频道,http://121.199.48.54/live1/iqilu.m3u8?id=sdytqx1&usign=0dO8wDxBxS1OugRdGOkMsA
+栖霞市新闻频道,http://121.199.48.54/live1/iqilu.m3u8?id=sdytqx1&usign=lPKK1RVCaFqUlOih8D2T5w
 栖霞市新闻频道|枫斗直播,http://yp.qqqtv.top/1/api.php?id=%E6%A0%96%E9%9C%9E%E5%B8%82%E6%96%B0%E9%97%BB%E9%A2%91%E9%81%93&auth=666858
 栾川新闻频道,http://tvpull.dxhmt.cn:9081/tv/10324-1.m3u8
 桂林新闻,https://pull.gltvs.com:443/live/glxw/playlist.m3u8?v=b0528684bf934e120e1c30fc808e6576&t=1796868188
 桐乡新闻|枫斗直播,http://nas.dous.cc:4023/udp/233.50.201.169:5140
 桐乡新闻|枫斗直播,http://xjdd.top:8500/udp/233.50.201.169:5140
 桐乡新闻|枫斗直播,http://xnnas.com:4023/udp/233.50.201.169:5140
-桓台新闻频道,http://121.199.48.54/live1/iqilu.m3u8?id=sdzbht1&usign=0dO8wDxBxS1OugRdGOkMsA
+桓台新闻频道,http://121.199.48.54/live1/iqilu.m3u8?id=sdzbht1&usign=lPKK1RVCaFqUlOih8D2T5w
 桓台新闻频道|枫斗直播,http://yp.qqqtv.top/1/api.php?id=%E6%A1%93%E5%8F%B0%E6%96%B0%E9%97%BB%E9%A2%91%E9%81%93&auth=666858
 桦川新闻,https://rmplive.hljtv.com/live/huachuan.m3u8
 梁汉文-新闻女郎,http://em.21dtv.com/songs/60050960.mkv
@@ -1343,7 +1346,7 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 武汉新闻|枫斗直播,http://zhangkx717.cn:9999/rtp/239.254.96.228:9448
 武汉新闻|枫斗直播,http://zhangkx717.cn:9999/rtp/239.69.1.145:10506
 武进新闻频道,https://live.wjyanghu.com/live/CH1.m3u8
-民視新聞台 FTV News,https://tv123.cc.cd/live.php?ch=2549&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=ed75ec6836a94eb05d8ebfc091e8a87d4d123700e832b5d7c9c57b8a370aa1ee
+民視新聞台 FTV News,https://tv123.cc.cd/live.php?ch=2582&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=ddb825159597ba3a27065b87d35c13f3f2fdac3a1af85157961a33a5bce755b9
 民视新闻,http://123.51.149.68:18663/0.m3u8
 民视新闻,http://154.3.38.29/lyzx/live.php?id=13
 民视新闻,http://2023.stream-link.org/playlist/ftv_news.flv
@@ -1354,7 +1357,7 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 民视新闻,http://8.218.84.3:8885/live/LxWcScuQ6WphaELY4DhkKm8SIv7_ZgNIJtNvFurqphvyqxUIU84OjKVCwFxMq9iUyH_fs26-c7nBUTry9_G9WHdV2sgD9eLXBTtpA8gvijo2TECYOuADgePR1KGB1I0kBeQk6nfWoWYZS8LBGnrwe-H0Y5zDerMJ20JnIYjg7FdzsWdk2VzlYLRS7nw6e46l7FidsTRkFTa7r8OcBlACj9McQ4HcQZuv-LIAtu0KWX_F3p1gvJPvugSkVD9JO18SLD9aoCCItP557mqCgCQ0ug.m3u8?u=1756878715
 民视新闻,https://d2jc41c1shgcol.cloudfront.net/live/ftvnewsqt/playlist.m3u8
 民视新闻,https://hrtv.118138.xyz/hr/5rCR6KeG5paw6Ze7.m3u8
-民视新闻,https://tv123.cc.cd/live.php?ch=2470&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=f3dcca6269b8f249fc3c7b6461cec810b95fe27e9285239994be9a0ff6435042
+民视新闻,https://tv123.cc.cd/live.php?ch=2503&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=6010518a43f5d65b2d906bf40f2cc34a5ffcc80c67dba68bbc4cd6729d53802e
 民视新闻[1920x1080],http://123.51.230.108:18663/.m3u8
 民视新闻[1920x1080],http://38.64.72.148/hls/modn/list/4012/chunklist0.m3u8
 民视新闻[1920x1080],http://38.64.72.148/hls/modn/list/4012/playlist.m3u8
@@ -1379,11 +1382,11 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 江苏|溧水新闻,http://live.lsrmw.cn/zhpd/sd/live.m3u8
 江苏|苏州生活资讯,http://api2.52tb.xyz/info?id=465&token=20230218htjgzi
 江苏公共新闻,http://[2409:8087:2001:20:2800:0:df6e:eb0e]/wh7f454c46tw4180964299_994803683/ott.mobaibox.com/PLTV/3/224/3221225925/index.m3u8
-江苏新闻,http://121.199.48.54/live1/jstv1.m3u8?id=jsgg&usign=0dO8wDxBxS1OugRdGOkMsA@@Referer=https://live.jstv.com/@@
-江苏新闻,http://121.199.48.54/live1/jstv2.m3u8?id=jsgg&usign=0dO8wDxBxS1OugRdGOkMsA@@Referer=https://live.jstv.com/@@
-江苏新闻,http://38.75.136.137:82/live2/jsqx.m3u8?id=jsgg&usign=0dO8wDxBxS1OugRdGOkMsA
-江苏新闻,http://38.75.136.137:82/live2/jsqx1.m3u8?id=jsgg&usign=0dO8wDxBxS1OugRdGOkMsA
-江苏新闻,http://38.75.136.137:82/live2/jstv.m3u8?id=jsgg&usign=0dO8wDxBxS1OugRdGOkMsA
+江苏新闻,http://121.199.48.54/live1/jstv1.m3u8?id=jsgg&usign=lPKK1RVCaFqUlOih8D2T5w@@Referer=https://live.jstv.com/@@
+江苏新闻,http://121.199.48.54/live1/jstv2.m3u8?id=jsgg&usign=lPKK1RVCaFqUlOih8D2T5w@@Referer=https://live.jstv.com/@@
+江苏新闻,http://38.75.136.137:82/live2/jsqx.m3u8?id=jsgg&usign=lPKK1RVCaFqUlOih8D2T5w
+江苏新闻,http://38.75.136.137:82/live2/jsqx1.m3u8?id=jsgg&usign=lPKK1RVCaFqUlOih8D2T5w
+江苏新闻,http://38.75.136.137:82/live2/jstv.m3u8?id=jsgg&usign=lPKK1RVCaFqUlOih8D2T5w
 江苏新闻,http://8.138.7.223/tv/jstv.php?id=jsxw
 江苏新闻,http://[2409:8087:2001:20:2800:0:df6e:eb0e]/wh7f454c46tw4180964299_994803683/ott.mobaibox.com/PLTV/3/224/3221225925/index.m3u8?icpid=3&RTS=1669268990&from=40&popid=40&hms_devid=2111&prioritypopid=40&vqe=3
 江苏新闻,https://zhibo-hls.jstv.com/litchi/zhibo-jsgg.m3u8
@@ -1412,19 +1415,19 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 江西新闻,rtsp://118.212.169.134/PLTV/88888888/224/3221226945/10000100000000060000000000527282_0.smil$江西联通
 江西新闻,rtsp://118.212.169.134/PLTV/88888888/224/3221227051/10000100000000060000000000571126_0.smil$江西联通
 江西新闻频道,http://107.150.60.122/live/jxtv7.m3u8
-江西新闻频道,http://121.199.48.54/live1/jsbv1.m3u8?id=jxtv7&usign=0dO8wDxBxS1OugRdGOkMsA
-江西新闻频道,http://121.199.48.54/live1/jsbv1.m3u8?id=jxtv7a&usign=0dO8wDxBxS1OugRdGOkMsA
-江西新闻频道,http://121.199.48.54/live1/jsbv2b.m3u8?id=jxtv7&usign=0dO8wDxBxS1OugRdGOkMsA
+江西新闻频道,http://121.199.48.54/live1/jsbv1.m3u8?id=jxtv7&usign=lPKK1RVCaFqUlOih8D2T5w
+江西新闻频道,http://121.199.48.54/live1/jsbv1.m3u8?id=jxtv7a&usign=lPKK1RVCaFqUlOih8D2T5w
+江西新闻频道,http://121.199.48.54/live1/jsbv2b.m3u8?id=jxtv7&usign=lPKK1RVCaFqUlOih8D2T5w
 江西新闻频道,http://192.151.150.154/live/jxtv7.m3u8
 江西新闻频道,http://198.204.228.26/live/jxtv7.m3u8
-江西新闻频道,http://38.75.136.137:82/live2/jxtv.m3u8?id=jxtv7&usign=0dO8wDxBxS1OugRdGOkMsA
+江西新闻频道,http://38.75.136.137:82/live2/jxtv.m3u8?id=jxtv7&usign=lPKK1RVCaFqUlOih8D2T5w
 江西新闻频道,http://39.134.115.191:8080/ysten.jx.chinamobile.com/PLTV/88888888/224/3221225576/2/index.m3u8?fmt=ts2hls
 江西新闻频道,http://php.jdshipin.com:8880/TVOD/iptv.php?id=jxxw
 江西新闻高清,http://113.195.172.192:808/hls/96/index.m3u8
 池州东至新闻,http://223.247.33.124:1935/live/zonghe/playlist.m3u8
-汶上新闻频道,http://121.199.48.54/live1/iqilu.m3u8?id=sdjiws1&usign=0dO8wDxBxS1OugRdGOkMsA
+汶上新闻频道,http://121.199.48.54/live1/iqilu.m3u8?id=sdjiws1&usign=lPKK1RVCaFqUlOih8D2T5w
 汶上新闻频道|枫斗直播,http://yp.qqqtv.top/1/api.php?id=%E6%B1%B6%E4%B8%8A%E6%96%B0%E9%97%BB%E9%A2%91%E9%81%93&auth=666858
-沈阳新闻,http://121.199.48.54/live1/lnsytv.m3u8?id=lnsyxw&usign=0dO8wDxBxS1OugRdGOkMsA@@Referer=https://sjvue.yunshengjing.com/@@
+沈阳新闻,http://121.199.48.54/live1/lnsytv.m3u8?id=lnsyxw&usign=lPKK1RVCaFqUlOih8D2T5w@@Referer=https://sjvue.yunshengjing.com/@@
 沈阳新闻,http://httplive.slave.bfgd.com.cn:14311/playurl?playtype=live&protocol=http&accesstoken=R5F2408FEU3198804BK78052214IE73560DFP2BF4M340CE68V0Z339CBW1626D4D261E46FEA&playtoken=ABCDEFGH&programid=4200000059
 沈阳新闻|枫斗直播,http://sh.lnott.top:880/dx28.m3u8
 沈阳新闻广播 FM104.5[0*0],http://ls.qingting.fm/live/23891.m3u8
@@ -1456,7 +1459,8 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 河南|鹿邑新闻,http://tvpull.dxhmt.cn:9081/tv/11628-1.m3u8
 河南新闻,http://1.197.249.58:9901/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0
 河南新闻,http://1.197.250.68:9901/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0
-河南新闻,http://121.199.48.54/live1/hatv.m3u8?id=hatv6&usign=0dO8wDxBxS1OugRdGOkMsA
+河南新闻,http://121.199.48.54/live1/hatv.m3u8?id=hatv6&usign=lPKK1RVCaFqUlOih8D2T5w
+河南新闻,http://182.114.48.108:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
 河南新闻,http://39.164.164.132:9901/tsfile/live/1049_1.m3u8?key=txiptv&playlive=0&authid=0#CCTV1-综合,http://zzssw01.55555.io:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
 河南新闻,http://v4d.xiepeiru.top:1123/iptv/hm/HeNanXinWen
 河南新闻,https://hngd-cdn-hls-pull-tx-1.hntv.tv/saas_live/6b74358e0b514f8bbe95640403a91445/playlist.m3u8?wsSecret=f0f60173cd9c52c693cc5aec0f98138d&wsTime=1978133090
@@ -1481,9 +1485,9 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 泗阳资讯,http://43.251.226.89:8080/play/530.m3u8
 泗阳资讯频道,http://siyang-tv-hls.cm.jstv.com/siyang-tv/siyangzx.m3u8
 泗阳资讯频道,http://siyang-tv-replay.cm.jstv.com/siyang-tv/siyangzx.m3u8
-泰兴新闻频道,http://121.199.48.54/live1/jstv1.m3u8?id=jstztx1&usign=0dO8wDxBxS1OugRdGOkMsA@@Referer=https://live.jstv.com/@@
-泰兴新闻频道,http://38.75.136.137:82/live2/jsqx.m3u8?id=jstztx1&usign=0dO8wDxBxS1OugRdGOkMsA
-泰兴新闻频道,http://38.75.136.137:82/live2/jsqx1.m3u8?id=jstztx1&usign=0dO8wDxBxS1OugRdGOkMsA
+泰兴新闻频道,http://121.199.48.54/live1/jstv1.m3u8?id=jstztx1&usign=lPKK1RVCaFqUlOih8D2T5w@@Referer=https://live.jstv.com/@@
+泰兴新闻频道,http://38.75.136.137:82/live2/jsqx.m3u8?id=jstztx1&usign=lPKK1RVCaFqUlOih8D2T5w
+泰兴新闻频道,http://38.75.136.137:82/live2/jsqx1.m3u8?id=jstztx1&usign=lPKK1RVCaFqUlOih8D2T5w
 泰兴新闻频道,http://sj.smarttaixing.com:1935/live/_definst_/txzb/playlist.m3u8
 泰兴新闻频道,rtmp://sj.smarttaixing.com:1935/live/txzb
 泰国 ASTV News 1,http://news1.live14.com/stream/news1_hi.m3u8
@@ -1496,8 +1500,8 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 津市新闻频道,https://liveplay-srs.voc.com.cn/hls/tv/187_2abf84.m3u8
 津市新闻频道,https://liveplay-srs.voc.com.cn/hls/tv/187_2abf84.m3u8@@Referer=https://xhncloud.voc.com.cn/@User-Agent=Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/99.0.4844.84Safari/537.36HBPC/12.1.3.306@@
 洪湖新闻频道,https://honghu-live21.cjyun.org/10087/s10087-0823-HONGHUTV01.m3u8?auth_key=1735660799-0-0-ee46a4c41ab551c99632c3762df4d7a0
-济南新闻,http://121.199.48.54/live1/sdjntv.m3u8?fmt=flv&id=sdjnxw&usign=0dO8wDxBxS1OugRdGOkMsA@@Referer=txqc.com@@
-济南新闻,http://121.199.48.54/live1/sdjntv.m3u8?id=sdjnxw&usign=0dO8wDxBxS1OugRdGOkMsA@@Referer=txqc.com@@
+济南新闻,http://121.199.48.54/live1/sdjntv.m3u8?fmt=flv&id=sdjnxw&usign=lPKK1RVCaFqUlOih8D2T5w@@Referer=txqc.com@@
+济南新闻,http://121.199.48.54/live1/sdjntv.m3u8?id=sdjnxw&usign=lPKK1RVCaFqUlOih8D2T5w@@Referer=txqc.com@@
 济南新闻|枫斗直播,http://yp.qqqtv.top/1/api.php?id=%E6%B5%8E%E5%8D%97%E6%96%B0%E9%97%BB&auth=666858
 济宁新闻,http://lives.jnnews.tv/video/s10001-JNTV-1/index.m3u8
 浙江|公共新闻,http://hw-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8
@@ -1509,14 +1513,18 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 浙江公共新闻,https://stream1.freetv.fun/zhe-jiang-gong-gong-xin-wen-1.m3u8
 浙江公共新闻,https://stream1.freetv.fun/zhe-jiang-gong-gong-xin-wen-2.ctv
 浙江公共新闻|枫斗直播,https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8
+浙江新闻,http://101.66.194.149:9901/tsfile/live/1005_1.m3u8?key=txiptv&playlive=0&authid=0
+浙江新闻,http://101.66.195.168:9901/tsfile/live/1005_1.m3u8?key=txiptv&playlive=0&authid=0
+浙江新闻,http://101.66.198.104:9901/tsfile/live/1005_1.m3u8?key=txiptv&playlive=0&authid=0
+浙江新闻,http://101.66.198.154:9901/tsfile/live/1005_1.m3u8?key=txiptv&playlive=0&authid=0
+浙江新闻,http://101.66.198.56:9901/tsfile/live/1005_1.m3u8?key=txiptv&playlive=0&authid=0
 浙江新闻,http://103.236.69.25:2380/zj.chinamobile.com/PLTV/88888888/224/3221233052/1/index.m3u8?fmt=ts2hls
 浙江新闻,http://120.55.49.231:3095/rtp/233.50.201.137:5140
-浙江新闻,http://121.199.48.54/live1/zjtv.m3u8?id=zjtv7&usign=0dO8wDxBxS1OugRdGOkMsA
-浙江新闻,http://121.199.48.54/live1/zjtv1.m3u8?id=zjtv7&usign=0dO8wDxBxS1OugRdGOkMsA
-浙江新闻,http://121.199.48.54/live1/zjtv2.m3u8?id=zjtv7&usign=0dO8wDxBxS1OugRdGOkMsA
+浙江新闻,http://121.199.48.54/live1/zjtv.m3u8?id=zjtv7&usign=lPKK1RVCaFqUlOih8D2T5w
+浙江新闻,http://121.199.48.54/live1/zjtv1.m3u8?id=zjtv7&usign=lPKK1RVCaFqUlOih8D2T5w
+浙江新闻,http://121.199.48.54/live1/zjtv2.m3u8?id=zjtv7&usign=lPKK1RVCaFqUlOih8D2T5w
 浙江新闻,http://124.90.45.52:9901/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&authid=0
 浙江新闻,http://183.129.255.66:8480/hls/25/index.m3u8
-浙江新闻,http://45.192.97.170:8880/play/11751.m3u8
 浙江新闻,http://45.192.97.170:8880/play/11752.m3u8
 浙江新闻,http://45.192.97.170:8880/play/11753.m3u8
 浙江新闻,http://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8$浙江广电
@@ -1560,11 +1568,12 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 海南广播电视总台新闻频道,http://113.98.11.46:3000/962067517
 海南广播电视总台新闻频道,http://175.24.134.198:1234/962067517
 海南广播电视总台新闻频道,http://bobohome.ignorelist.com:20247/migu?id=962067517
+海南广播电视总台新闻频道,http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/lnysj/50/20251225/index.m3u8?msisdn=20261227160249382737acd8064eceb36a34be5d788ce7&mdspid=&spid=600697&netType=0&sid=5910022326&pid=2028597139&timestamp=20261227160249&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=962067517&ParentNodeID=-99&assertID=5910022326&client_ip=218.28.233.106&SecurityKey=20261227160249&promotionId=&mvid=5900006789&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=a7ec63ccb651a11389b577a119caa4f8
 海南广播电视总台新闻频道,http://mg.cttv.vip/962067517
 海南广播电视总台新闻频道,http://wfenf.x3322.net:7788/962067517
 海南广播电视总台新闻频道,http://xch819.cn:7788/962067517
-海南广播电视总台新闻频道,https://tv123.cc.cd/live.php?ch=2776&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=8af6a658499dbbfb14e0d69e03b5c678a893221c7ab2588b023e8c36ef3e03b3
-海南新闻,http://121.199.48.54/live1/hitv.m3u8?id=hixw&usign=0dO8wDxBxS1OugRdGOkMsA
+海南广播电视总台新闻频道,https://tv123.cc.cd/live.php?ch=2809&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=5516f6726c8e3b6e814c0040fedf591227543f50e39c477deea907a663955866
+海南新闻,http://121.199.48.54/live1/hitv.m3u8?id=hixw&usign=lPKK1RVCaFqUlOih8D2T5w
 海南新闻,http://[2409:8087:5e01:34::21]:6610/ZTE_CMS/08984400000000060000000000000321/index.m3u8?IAS
 海南新闻,http://lu1.cc/c/tv/sjtv/hin/hnxl.php?id=hnxw
 海南新闻,https://hainaniptv.pages.dev/play?id=3
@@ -1591,11 +1600,11 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 淄川新闻|枫斗直播,http://1.94.31.214/php/qilu.php?id=zbzcxw
 淄川新闻|枫斗直播,http://43.138.196.212/q0l.php?id=zbzcxw
 淄川新闻|枫斗直播,http://47.109.155.164/爱齐鲁.php?id=zbzcxw
-淄川新闻频道,http://121.199.48.54/live1/iqilu.m3u8?id=sdzbzc1&usign=0dO8wDxBxS1OugRdGOkMsA
+淄川新闻频道,http://121.199.48.54/live1/iqilu.m3u8?id=sdzbzc1&usign=lPKK1RVCaFqUlOih8D2T5w
 淄川新闻频道|枫斗直播,http://yp.qqqtv.top/1/api.php?id=%E6%B7%84%E5%B7%9D%E6%96%B0%E9%97%BB%E9%A2%91%E9%81%93&auth=666858
 淮北新闻|枫斗直播,https://live.hbnews.net/video/xwzh/index.m3u8
-淮北新闻频道,http://38.75.136.137:82/live2/ahtv2.m3u8?id=ahhbtv1&usign=0dO8wDxBxS1OugRdGOkMsA
-淮北新闻频道,http://38.75.136.137:82/live2/ahtv3.m3u8?id=ahhbtv1&usign=0dO8wDxBxS1OugRdGOkMsA
+淮北新闻频道,http://38.75.136.137:82/live2/ahtv2.m3u8?id=ahhbtv1&usign=lPKK1RVCaFqUlOih8D2T5w
+淮北新闻频道,http://38.75.136.137:82/live2/ahtv3.m3u8?id=ahhbtv1&usign=lPKK1RVCaFqUlOih8D2T5w
 淮北新闻频道,https://vms-x.hbnews.net/video/xwzh/index.m3u8
 淮安新闻|枫斗直播,https://3.69mini.com/mg.php?token=1350b5c7cee45443e1cadc02a2a143
 深圳财经,http://113.65.163.139:4333/rtp/239.77.1.242:5146
@@ -1674,7 +1683,7 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 环球新闻,http://103.236.69.25:2380/nm.chinamobile.com/PLTV/88888890/224/3221225783/1.m3u8?fmt=ts2hls
 珙县新闻,http://103.236.69.25:2380/scgd/scgd/gxzh_2000.m3u8?E=&U=&A=&K=&P=&S=
 珙县新闻频道,http://m3u8.chuanqigongxian.cn/nmip-media/channellive/channel100449/playlist.m3u8
-珠海新闻,http://121.199.48.54/live1/cutv2.m3u8?id=gdzhtv1&usign=0dO8wDxBxS1OugRdGOkMsA
+珠海新闻,http://121.199.48.54/live1/cutv2.m3u8?id=gdzhtv1&usign=lPKK1RVCaFqUlOih8D2T5w
 珠海新闻,https://publive.zhrct.com/zhtv1/zhtv1.m3u8?auth_key=1697183630-0-0-237458bc86c8bc697f92b9525a090953
 珠海新闻|枫斗直播,http://yp.qqqtv.top/1/api.php?id=%E7%8F%A0%E6%B5%B7%E6%96%B0%E9%97%BB&auth=666858
 珲春新闻,http://stream8.jlntv.cn/hctv/sd/live.m3u8?zjild
@@ -1683,9 +1692,9 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 白冰冰-现金寄治股市,http://em.21dtv.com/songs/60048499.mkv
 益阳南县新闻,http://nas.jqcykj.com:88/gdy?id=yiyangnx
 盐城新闻|枫斗直播,https://3.69mini.com/mg.php?token=1db371c0078a4d2ac13a5f79f521e3
-盱眙新闻频道,http://121.199.48.54/live1/jstv1.m3u8?id=jshaxy1&usign=0dO8wDxBxS1OugRdGOkMsA@@Referer=https://live.jstv.com/@@
-盱眙新闻频道,http://38.75.136.137:82/live2/jsqx.m3u8?id=jshaxy1&usign=0dO8wDxBxS1OugRdGOkMsA
-盱眙新闻频道,http://38.75.136.137:82/live2/jsqx1.m3u8?id=jshaxy1&usign=0dO8wDxBxS1OugRdGOkMsA
+盱眙新闻频道,http://121.199.48.54/live1/jstv1.m3u8?id=jshaxy1&usign=lPKK1RVCaFqUlOih8D2T5w@@Referer=https://live.jstv.com/@@
+盱眙新闻频道,http://38.75.136.137:82/live2/jsqx.m3u8?id=jshaxy1&usign=lPKK1RVCaFqUlOih8D2T5w
+盱眙新闻频道,http://38.75.136.137:82/live2/jsqx1.m3u8?id=jshaxy1&usign=lPKK1RVCaFqUlOih8D2T5w
 睢县新闻频道,http://live.dxhmt.cn:9081/tv/11422-1.m3u8
 睢县新闻频道,http://tvpull.dxhmt.cn:9081/tv/11422-1.m3u8
 睢宁资讯,http://221.229.243.45:9001/hls/live/live4/stream.m3u8
@@ -1700,16 +1709,16 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 石家庄新闻,http://121.19.134.146:808/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0
 石阡新闻,http://111.123.209.13:9000/hls/main/playlist.m3u8
 石阡新闻,http://cmsrtmp.todcy.cn/live/154/c6cc918d93fc47b1ad882de4c80eb496/c6cc918d93fc47b1ad882de4c80eb496.m3u8
-礼泉新闻频道,http://121.199.48.54/live1/snxylq.m3u8?id=snxylq1&usign=0dO8wDxBxS1OugRdGOkMsA
+礼泉新闻频道,http://121.199.48.54/live1/snxylq.m3u8?id=snxylq1&usign=lPKK1RVCaFqUlOih8D2T5w
 福建.新闻,http://110.80.17.38:9901/tsfile/live/0122_1.m3u8
 福建.新闻,http://live2.fjtv.net/xwpd/hd/live.m3u8?_upt=3b9100f81732214591
 福建.福州新闻,https://live.zohi.tv/video/s10001-fztv-1/index.m3u8
 福建|漳州新闻,http://31182.hlsplay.aodianyun.com/lms_31182/tv_channel_175.m3u8
 福建|福州新闻,http://live.zohi.tv/video/s10001-fztv-1/index.m3u8
 福建新闻,http://103.236.69.25:2380/fujtv/PLTV/88888888/224/3221227180/index.m3u8?servicetype=1
-福建新闻,http://121.199.48.54/live1/fjtv.m3u8?id=fjxw&usign=0dO8wDxBxS1OugRdGOkMsA
-福建新闻,http://121.199.48.54/live1/jsbv1.m3u8?id=fjxw&usign=0dO8wDxBxS1OugRdGOkMsA
-福建新闻,http://121.199.48.54/live1/jsbv2b.m3u8?id=fjxw&usign=0dO8wDxBxS1OugRdGOkMsA
+福建新闻,http://121.199.48.54/live1/fjtv.m3u8?id=fjxw&usign=lPKK1RVCaFqUlOih8D2T5w
+福建新闻,http://121.199.48.54/live1/jsbv1.m3u8?id=fjxw&usign=lPKK1RVCaFqUlOih8D2T5w
+福建新闻,http://121.199.48.54/live1/jsbv2b.m3u8?id=fjxw&usign=lPKK1RVCaFqUlOih8D2T5w
 福建新闻,http://satellitepull.cnr.cn/live/wx32fjxwgb/playlist.m3u8
 秦岛新闻|枫斗直播,http://www.160606.xyz:10010/rtp/239.254.200.39:6000
 第一财经,http://110.154.192.81:7788/608780988
@@ -1718,8 +1727,8 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 第一财经,http://113.120.243.10:7788/608780988
 第一财经,http://116.236.204.18:1234/608780988
 第一财经,http://116.52.173.151:1234/608780988
-第一财经,http://121.199.48.54/live1/yicai.m3u8?id=dycj&usign=0dO8wDxBxS1OugRdGOkMsA
-第一财经,http://121.199.48.54/live1/yicai.m3u8?id=dycja&usign=0dO8wDxBxS1OugRdGOkMsA
+第一财经,http://121.199.48.54/live1/yicai.m3u8?id=dycj&usign=lPKK1RVCaFqUlOih8D2T5w
+第一财经,http://121.199.48.54/live1/yicai.m3u8?id=dycja&usign=lPKK1RVCaFqUlOih8D2T5w
 第一财经,http://139.155.176.95:1905/608780988
 第一财经,http://222.134.19.49:8090/608780988
 第一财经,http://223.247.25.235:1234/608780988
@@ -1735,7 +1744,7 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 第一财经,http://[2409:8087:7001:20:1000::88]:6610/000000001000/5000000010000027146/index.m3u8?channel-id=bestzb&Contentid=5000000010000027146&livemode=1&stbId=3
 第一财经,http://a1live.livecdn.yicai.com/live/radio_tv.m3u8
 第一财经,http://bp-livetytv.bestv.cn/ch/bestvdycj.m3u8
-第一财经,http://hlsztemgsplive.miguvideo.com:8080/wd_r1/2018/bestv/dycj/1000/index.m3u8?msisdn=2026122608024553e8a4b22e854af884721afe446254ec&mdspid=&spid=699212&netType=0&sid=2201008312&pid=2028597139&timestamp=20261226080245&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=608780988&ParentNodeID=-99&assertID=2201008312&client_ip=218.28.233.106&SecurityKey=20261226080245&promotionId=&mvid=2201008312&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=42514abba4e8d502d60a6f4c75bfb50d
+第一财经,http://hlsztemgsplive.miguvideo.com:8080/wd_r1/2018/bestv/dycj/1000/index.m3u8?msisdn=20261227080244f6df073cccc84f3190e32cc12accffc7&mdspid=&spid=699212&netType=0&sid=2201008312&pid=2028597139&timestamp=20261227080244&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=608780988&ParentNodeID=-99&assertID=2201008312&client_ip=218.28.233.106&SecurityKey=20261227080244&promotionId=&mvid=2201008312&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=40a30243a619af90c2ceb3860f1a7142
 第一财经,http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=0771&tk=a0c4f6cfaba3
 第一财经,http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=0917&tk=2aca1ad9a849
 第一财经,http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=4640&tk=e503191f8e20
@@ -1775,11 +1784,11 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 第一财经,https://www.freetv.top/migu/608780988.m3u8?migutoken=62e21890acbd9928d0be0b4eae9f5e32e1879604b785ee7ce8751d5001a9ff431d7714025aa03d48a2b190ff214e5115dcb6ba455c3d26b1db0f5b3cb49c5967429ff3b1fe8e96e87cc6146543
 第一财经,https://www.freetv.top/migu/608780988.m3u8?migutoken=94882e783c75b9369ca6a018f97fe3a3c0018f9da123958e316bb810ef22e907f0672a7d63496e5cb5041eb125b1f1ee6996ac856b0c0c9828348878b8a4101384b9a851fb1dea60a7fafeea35
 第一财经,https://zby.130519.xyz/PLTV/11/224/3221225737/index.m3u8
-第一财经HD,http://121.199.48.54/live1/jsbv1.m3u8?id=dycjhd&usign=0dO8wDxBxS1OugRdGOkMsA
-第一财经HD,http://121.199.48.54/live1/jsbv2b.m3u8?id=dycjhd&usign=0dO8wDxBxS1OugRdGOkMsA
-第一财经HD,http://121.199.48.54/live1/yicai.m3u8?id=dycjhd&usign=0dO8wDxBxS1OugRdGOkMsA
-第一财经HD,http://121.199.48.54/live1/yicai.m3u8?id=dycjhda&usign=0dO8wDxBxS1OugRdGOkMsA
-第一财经HD,http://38.75.136.137:82/live2/shkk.m3u8?id=dycjhd&usign=0dO8wDxBxS1OugRdGOkMsA
+第一财经HD,http://121.199.48.54/live1/jsbv1.m3u8?id=dycjhd&usign=lPKK1RVCaFqUlOih8D2T5w
+第一财经HD,http://121.199.48.54/live1/jsbv2b.m3u8?id=dycjhd&usign=lPKK1RVCaFqUlOih8D2T5w
+第一财经HD,http://121.199.48.54/live1/yicai.m3u8?id=dycjhd&usign=lPKK1RVCaFqUlOih8D2T5w
+第一财经HD,http://121.199.48.54/live1/yicai.m3u8?id=dycjhda&usign=lPKK1RVCaFqUlOih8D2T5w
+第一财经HD,http://38.75.136.137:82/live2/shkk.m3u8?id=dycjhd&usign=lPKK1RVCaFqUlOih8D2T5w
 第一财经HD,http://38.75.136.137:98/gslb/dsdqpub/dycjhd.m3u8?auth=testpub
 第一财经HD|枫斗直播,http://yp.qqqtv.top/1/api.php?id=%E7%AC%AC%E4%B8%80%E8%B4%A2%E7%BB%8FHD&auth=666858
 第一财经|枫斗直播,http://yp.qqqtv.top/1/api.php?id=%E7%AC%AC%E4%B8%80%E8%B4%A2%E7%BB%8F&auth=666858
@@ -1803,7 +1812,7 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 耀才财经,https://v3.mediacast.hk/webcast/bshdlive-pc/chunklist_w99771165.m3u8
 耀才财经[1024*576],https://v3.mediacast.hk/webcast/bshdlive-pc/playlist.m3u8
 联通烟台新闻|枫斗直播,http://xiaole51.3322.org:7000/rtp/239.253.248.254:8000
-胶州新闻频道,http://121.199.48.54/live1/iqilu.m3u8?id=sdqdjz1&usign=0dO8wDxBxS1OugRdGOkMsA
+胶州新闻频道,http://121.199.48.54/live1/iqilu.m3u8?id=sdqdjz1&usign=lPKK1RVCaFqUlOih8D2T5w
 胶州新闻频道|枫斗直播,http://yp.qqqtv.top/1/api.php?id=%E8%83%B6%E5%B7%9E%E6%96%B0%E9%97%BB%E9%A2%91%E9%81%93&auth=666858
 舒兰新闻,http://stream8.jlntv.cn/shulan/sd/live.m3u8?zjild
 舟曲新闻,http://pili-live-hls.hfmt.net/gntv/zqtv.m3u8?zgand
@@ -1816,7 +1825,7 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 苏州生活资讯,https://liveshowbak2.kan0512.com/norecord/ncsztv5_sd/playlist.m3u8?zjiangsd
 苏州生活资讯,rtmp://36.137.190.15:1935/live/c04
 英国BBC新闻 美国版,https://d3pxo1qcgzxtxs.cloudfront.net/10005/99951298/hls/playlist.m3u8?ads.xumo_channelId=99951298
-荆州新闻,http://38.75.136.137:82/live2/hbtv.m3u8?id=hbjztv1&usign=0dO8wDxBxS1OugRdGOkMsA@@Referer=https://m.hbtv.com.cn/@@
+荆州新闻,http://38.75.136.137:82/live2/hbtv.m3u8?id=hbjztv1&usign=lPKK1RVCaFqUlOih8D2T5w@@Referer=https://m.hbtv.com.cn/@@
 荆州新闻,http://61.184.30.36:9090/live/jztv1h.m3u8
 荆州新闻,https://jingzhou-live21.cjyun.org/10085/s10085-jingzhou-tv01.m3u8?auth_key=1798732799-ced13be0a8ae11efa7dfa7dfd677b8f3-0-50a898eaef51ac67469ff9a58da20831@@Referer=https://wap.cjyunjianghanfeng.cn/@@
 荆门新闻,http://stream.jmtv.com.cn/xwzh/playlist.m3u8
@@ -1827,7 +1836,7 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 蒙城新闻频道,https://p2hs.vzan.com/200263/698384284379943742/live.m3u8?zbid=200263&tpid=1914190744
 蒙城新闻频道,https://play-hsbj.vzan.com/200263/698384284379943742/live.m3u8
 蓬莱新闻|枫斗直播,http://43.138.196.212/q0l.php?id=ytplxw
-蓬莱新闻频道,http://121.199.48.54/live1/iqilu.m3u8?id=sdytpl1&usign=0dO8wDxBxS1OugRdGOkMsA
+蓬莱新闻频道,http://121.199.48.54/live1/iqilu.m3u8?id=sdytpl1&usign=lPKK1RVCaFqUlOih8D2T5w
 蓬莱新闻频道,http://sdpl.chinashadt.com:2036/live/stream:1.stream/playlist.m3u8
 蓬莱新闻频道,http://sdpl.chinashadt.com:2036/live/stream:3.stream/playlist.m3u8
 蓬莱新闻频道|枫斗直播,http://yp.qqqtv.top/1/api.php?id=%E8%93%AC%E8%8E%B1%E6%96%B0%E9%97%BB%E9%A2%91%E9%81%93&auth=666858
@@ -1858,9 +1867,9 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 象山新闻,http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8?zzhed?
 贾汪新闻,http://[2409:8087:2001:20:2800:0:df6e:eb03]/wh7f454c46tw3005294665_-433598957/ott.mobaibox.com/PLTV/3/224/3221227385/index.m3u8
 贾汪新闻,http://[2409:8087:2001:20:2800:0:df6e:eb14]/wh7f454c46tw3676988403_-40659425/ott.mobaibox.com/PLTV/3/224/3221228152/index.m3u8?icpid=3&RTS=1663229762&from=40&popid=40&hms_devid=2115&prioritypopid=40&vqe=3
-贾汪新闻频道,http://121.199.48.54/live1/jstv1.m3u8?id=jsxzjw1&usign=0dO8wDxBxS1OugRdGOkMsA@@Referer=https://live.jstv.com/@@
-贾汪新闻频道,http://38.75.136.137:82/live2/jsqx.m3u8?id=jsxzjw1&usign=0dO8wDxBxS1OugRdGOkMsA
-贾汪新闻频道,http://38.75.136.137:82/live2/jsqx1.m3u8?id=jsxzjw1&usign=0dO8wDxBxS1OugRdGOkMsA
+贾汪新闻频道,http://121.199.48.54/live1/jstv1.m3u8?id=jsxzjw1&usign=lPKK1RVCaFqUlOih8D2T5w@@Referer=https://live.jstv.com/@@
+贾汪新闻频道,http://38.75.136.137:82/live2/jsqx.m3u8?id=jsxzjw1&usign=lPKK1RVCaFqUlOih8D2T5w
+贾汪新闻频道,http://38.75.136.137:82/live2/jsqx1.m3u8?id=jsxzjw1&usign=lPKK1RVCaFqUlOih8D2T5w
 贾汪新闻频道,http://jiawang-tv-hls.cm.jstv.com/jiawang-tv/jwxw.m3u8
 贾汪新闻频道,http://jiawang-tv-hls.cm.jstv.com/jiawang-tv/jwxw.m3u8?zjiangsd
 贾汪新闻频道,http://jiawang-tv-hls.cm.jstv.com/jiawang-tv/jwxw.m3u8@@Referer=http://jiawang.cm.jstv.com/@@
@@ -1888,8 +1897,8 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 重庆.重庆新闻,http://183.66.13.82:60033/tsfile/live/0016_1.m3u8
 重庆|重庆新闻,http://api2.52tb.xyz/info?id=611&token=20230218htjgzi
 重庆|重庆新闻,http://stream3.xiancity.cn/5/sd/live.m3u8
-重庆新闻,http://121.199.48.54/live1/jsbv1.m3u8?id=cqxw&usign=0dO8wDxBxS1OugRdGOkMsA
-重庆新闻,http://121.199.48.54/live1/jsbv2b.m3u8?id=cqxw&usign=0dO8wDxBxS1OugRdGOkMsA
+重庆新闻,http://121.199.48.54/live1/jsbv1.m3u8?id=cqxw&usign=lPKK1RVCaFqUlOih8D2T5w
+重庆新闻,http://121.199.48.54/live1/jsbv2b.m3u8?id=cqxw&usign=lPKK1RVCaFqUlOih8D2T5w
 重庆新闻,http://38.75.136.137:98/gslb/dsdqpub/cqxw.m3u8?auth=testpub
 重庆新闻,https://cqonsitecdn.cbgcloud.com/qf6jl2/1yk9j0.m3u8
 重庆新闻,https://sj.cbg.cn/wap/list/4918/1.html
@@ -1899,7 +1908,7 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 重庆新闻广播 FM96.80*0][0*0],http://live.xmcdn.com/live/128/64.m3u8
 重庆新闻广播 FM96.80*0][0*0],http://ls.qingting.fm/live/1498.m3u8
 重庆新闻频道,http://222.86.13.51:9999/rtp/235.254.196.199:7980
-金乡新闻频道,http://121.199.48.54/live1/iqilu.m3u8?id=sdjiji1&usign=0dO8wDxBxS1OugRdGOkMsA
+金乡新闻频道,http://121.199.48.54/live1/iqilu.m3u8?id=sdjiji1&usign=lPKK1RVCaFqUlOih8D2T5w
 金乡新闻频道|枫斗直播,http://yp.qqqtv.top/1/api.php?id=%E9%87%91%E4%B9%A1%E6%96%B0%E9%97%BB%E9%A2%91%E9%81%93&auth=666858
 金华新闻|枫斗直播,http://nas.dous.cc:4023/udp/233.50.201.161:5140
 金华新闻|枫斗直播,http://www.liangcl.top:8686/rtp/233.50.201.161:514
@@ -1907,9 +1916,9 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 金华新闻|枫斗直播,http://xnnas.com:4023/udp/233.50.201.161:5140
 金坛新闻频道,http://jintan-tv-ori-hls.jstv.com/jintan-tv-ori/jintan_xw.m3u8
 金川新闻,http://live.jinchuanrmt.com:90/live/zhxw.m3u8
-镇江新闻时政,http://121.199.48.54/live1/jstv1.m3u8?id=jszjtv1&usign=0dO8wDxBxS1OugRdGOkMsA@@Referer=https://live.jstv.com/@@
-镇江新闻时政,http://38.75.136.137:82/live2/jsqx.m3u8?id=jszjtv1&usign=0dO8wDxBxS1OugRdGOkMsA
-镇江新闻时政,http://38.75.136.137:82/live2/jsqx1.m3u8?id=jszjtv1&usign=0dO8wDxBxS1OugRdGOkMsA
+镇江新闻时政,http://121.199.48.54/live1/jstv1.m3u8?id=jszjtv1&usign=lPKK1RVCaFqUlOih8D2T5w@@Referer=https://live.jstv.com/@@
+镇江新闻时政,http://38.75.136.137:82/live2/jsqx.m3u8?id=jszjtv1&usign=lPKK1RVCaFqUlOih8D2T5w
+镇江新闻时政,http://38.75.136.137:82/live2/jsqx1.m3u8?id=jszjtv1&usign=lPKK1RVCaFqUlOih8D2T5w
 镇江新闻时政,http://cm.wshls.homecdn.com/live/2aa50.m3u8
 镇江新闻时政,http://zjtv-wshls.homecdn.com/live/2aa50.m3u8
 镇海新闻频道,https://netlive.zhxwzx.com/live/ZHTV-2.m3u8
@@ -1921,8 +1930,9 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 镜电视新闻,http://45.192.97.170:8880/play/1309.m3u8
 镜电视新闻台[1280x720],http://awei.beimua.com/iptv.php?id=52
 长沙新闻,http://ls.qingting.fm/live/4877.m3u8
+长沙新闻,http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5ODM1NDg2OSZ1dWlkPWNkN2M1ZjQzODhlZTRmOThhZjE2YTAzZWY2Yjk5NzZlJnM9OGE4ZGUwNmFjYzUxODRhY2RlMmY5YzI4OWQ4YTQ2NzYmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA
 长沙新闻|枫斗直播,http://8.138.7.223/tv/mgtv.php?id=269
-长沙新闻频道,http://121.199.48.54/live1/hntv.m3u8?id=hncsxw&usign=0dO8wDxBxS1OugRdGOkMsA
+长沙新闻频道,http://121.199.48.54/live1/hntv.m3u8?id=hncsxw&usign=lPKK1RVCaFqUlOih8D2T5w
 长清新闻,http://23.247.129.70:2026/live5/shandong/difang.php?id=jncqxw
 长清新闻|枫斗直播,http://1.94.31.214/php/qilu.php?id=jncqxw
 长清新闻|枫斗直播,http://47.109.155.164/爱齐鲁.php?id=jncqxw
@@ -1935,8 +1945,8 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 陕西|西安新闻,http://api2.52tb.xyz/info?id=621&token=20230218htjgzi
 陕西新闻,http://lu1.cc/c/tv/sjtv/sx/sxxl.php?id=sxxwzx
 陕西新闻|枫斗直播,https://3.69mini.com/mg.php?token=559a87e8a2dcd238503ebeddc7fe68
-陕西新闻资讯,http://121.199.48.54/live1/jsbv1.m3u8?id=sntv1&usign=0dO8wDxBxS1OugRdGOkMsA
-陕西新闻资讯,http://121.199.48.54/live1/jsbv2b.m3u8?id=sntv1&usign=0dO8wDxBxS1OugRdGOkMsA
+陕西新闻资讯,http://121.199.48.54/live1/jsbv1.m3u8?id=sntv1&usign=lPKK1RVCaFqUlOih8D2T5w
+陕西新闻资讯,http://121.199.48.54/live1/jsbv2b.m3u8?id=sntv1&usign=lPKK1RVCaFqUlOih8D2T5w
 陕西新闻资讯,http://[2409:8087:7000:20::4]:80/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226357/index.m3u8
 陕西新闻资讯,http://gslbmgsplive.miguvideo.com/migu/kailu/sxxwzx/51/20250804/index.m3u8?msisdn=20250919080136670d8cf97d464e1f874949e449ebd1ac&mdspid=&spid=600572&netType=0&sid=5910022187&pid=2028597139&timestamp=20250919080136&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=956909289&ParentNodeID=-99&assertID=5910022187&client_ip=106.13.250.88&SecurityKey=20250919080136&promotionId=&mvid=5900006710&mcid=500020&playurlVersion=WX-A1-8.9.1-RELEASE&userid=&jmhm=&videocodec=h264&bean=mgspad&tid=android&conFee=0&puData=01b1afdabd15fc39dd9264ccca9ac59f&ddCalcu=f091e5b1c16aa09fadcacbcd41652f9cd3d9
 陕西新闻资讯,http://gslbmgsplive.miguvideo.com/migu/kailu/sxxwzx/51/20250804/index.m3u8?msisdn=202510230801447f8d4c3a1a3c4ca1bd0de217472d80f2&mdspid=&spid=600572&netType=0&sid=5910022187&pid=2028597139&timestamp=20251023080144&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=956909289&ParentNodeID=-99&assertID=5910022187&client_ip=106.13.250.83&SecurityKey=20251023080144&promotionId=&mvid=5900006710&mcid=500020&playurlVersion=WX-A1-8.9.2-RELEASE&userid=&jmhm=&videocodec=h264&bean=mgspad&tid=android&conFee=0&puData=6ed563603d847927c8983a33d5b70e32&ddCalcu=263eeed2056760b356d0333da834879982c7
@@ -1949,17 +1959,18 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 陕西新闻资讯频道,http://175.24.134.198:1234/956909289
 陕西新闻资讯频道,http://A/ku9/js/咪咕超简版.js?id=956909289
 陕西新闻资讯频道,http://bobohome.ignorelist.com:20247/migu?id=956909289
+陕西新闻资讯频道,http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/sxxwzx/50/20250804/index.m3u8?msisdn=20261227160248f5c3d65116cd430ab5a790b26f1925e6&mdspid=&spid=600572&netType=0&sid=5910022187&pid=2028597139&timestamp=20261227160248&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=956909289&ParentNodeID=-99&assertID=5910022187&client_ip=218.28.233.106&SecurityKey=20261227160248&promotionId=&mvid=5900006710&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=80d6f77305ae47b3036da610d7c2d7f9
 陕西新闻资讯频道,http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=A1fKEc&tk=IaRTZBNZkJti
 陕西新闻资讯频道,http://mg.cttv.vip/956909289
 陕西新闻资讯频道,http://wfenf.x3322.net:7788/956909289
 陕西新闻资讯频道,http://xch819.cn:7788/956909289
 陕西新闻资讯频道,https://iptv.raind.fun/956909289
 陕西新闻资讯频道,https://my9.ltd/tv/migu/?pid=956909289
-陕西新闻资讯频道,https://tv123.cc.cd/live.php?ch=2773&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=e9dc3445a6e4c55651affaf191759926a4c0e4796134ba4b67c17fd425e9c18a
+陕西新闻资讯频道,https://tv123.cc.cd/live.php?ch=2806&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=7bc5c4f6e7f4654f403707469a95a31830bc5586acd970b6fe76a9ed76f3c2c3
 陕西都市广播-陕广新闻 FM101.8[0*0],http://ls.qingting.fm/live/1609.m3u8
-陵城新闻频道,http://121.199.48.54/live1/iqilu.m3u8?id=sddzlc1&usign=0dO8wDxBxS1OugRdGOkMsA
+陵城新闻频道,http://121.199.48.54/live1/iqilu.m3u8?id=sddzlc1&usign=lPKK1RVCaFqUlOih8D2T5w
 陵城新闻频道|枫斗直播,http://yp.qqqtv.top/1/api.php?id=%E9%99%B5%E5%9F%8E%E6%96%B0%E9%97%BB%E9%A2%91%E9%81%93&auth=666858
-雁江新闻频道,http://121.199.48.54/live1/tianma.m3u8?ip=https://appmgr.zyrb.com.cn&id=4&usign=0dO8wDxBxS1OugRdGOkMsA
+雁江新闻频道,http://121.199.48.54/live1/tianma.m3u8?ip=https://appmgr.zyrb.com.cn&id=4&usign=lPKK1RVCaFqUlOih8D2T5w
 雁江新闻频道|枫斗直播,http://yp.qqqtv.top/1/api.php?id=%E9%9B%81%E6%B1%9F%E6%96%B0%E9%97%BB%E9%A2%91%E9%81%93&auth=666858
 雅安新闻|枫斗直播,https://play.yunxya.com/channellive/xinwen.m3u8
 霸州新闻频道,http://hbbz.chinashadt.com:2036/live/stream:bzxw.stream/playlist.m3u8
@@ -2006,10 +2017,10 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 鹿邑新闻频道,http://live.dxhmt.cn:9081/tv/11628-1.m3u8
 鹿邑新闻频道,http://tvpull.dxhmt.cn:9081/tv/11628-1.m3u8?zhend//live.dxhmt.cn:9080/live/yshnpre.m3u8
 黄冈新闻,http://huanggang-live21.cjyun.org/10210/s10210-xwzh.m3u8?auth_key=1735660799-0-0-d97fed8905fc6066ed8fa063e40b13c0
-黄冈新闻频道,http://38.75.136.137:82/live2/hbtv.m3u8?id=hbhgtv1&usign=0dO8wDxBxS1OugRdGOkMsA@@Referer=https://m.hbtv.com.cn/@@
+黄冈新闻频道,http://38.75.136.137:82/live2/hbtv.m3u8?id=hbhgtv1&usign=lPKK1RVCaFqUlOih8D2T5w@@Referer=https://m.hbtv.com.cn/@@
 黄冈新闻频道,https://huanggang-live21.cjyun.org/10210/s10210-xwzh.m3u8?auth_key=1735660799-0-0-d97fed8905fc6066ed8fa063e40b13c0
 黄山新闻|枫斗直播,http://hslive.hsnewsnet.com/lsdream/hve9Wjs/1000/live.m3u8
-黄岛生活财经,http://121.199.48.54/live1/iqilu.m3u8?id=sdqdhd2&usign=0dO8wDxBxS1OugRdGOkMsA
+黄岛生活财经,http://121.199.48.54/live1/iqilu.m3u8?id=sdqdhd2&usign=lPKK1RVCaFqUlOih8D2T5w
 黄岛生活财经|枫斗直播,http://yp.qqqtv.top/1/api.php?id=%E9%BB%84%E5%B2%9B%E7%94%9F%E6%B4%BB%E8%B4%A2%E7%BB%8F&auth=666858
 黄陂新闻|枫斗直播,http://livehprm.hptv.com.cn/zbpd/sd/live.m3u8
 黑河新闻|枫斗直播,https://rmplive.hljtv.com/live/heihe.m3u8
@@ -2040,7 +2051,7 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 黑龙江新闻法治HD,http://39.134.65.149/PLTV/88888888/224/3221225967/1.m3u8
 黑龙江新闻法治HD,http://39.134.65.175/PLTV/88888888/224/3221225868/1.m3u8
 黑龙江新闻法治|枫斗直播,http://shuangyashan.coccc.online:65000/tsfile/live/1028_1.m3u8?key=txiptv&playlive=1&authid=0
-齐河新闻频道,http://121.199.48.54/live1/iqilu.m3u8?id=sddzqh1&usign=0dO8wDxBxS1OugRdGOkMsA
+齐河新闻频道,http://121.199.48.54/live1/iqilu.m3u8?id=sddzqh1&usign=lPKK1RVCaFqUlOih8D2T5w
 齐河新闻频道|枫斗直播,http://yp.qqqtv.top/1/api.php?id=%E9%BD%90%E6%B2%B3%E6%96%B0%E9%97%BB%E9%A2%91%E9%81%93&auth=666858
 齐齐哈尔新闻|枫斗直播,https://rmplive.hljtv.com/live/qiqihaer.m3u8
 龙广新闻广播 FM94.6[0*0],http://ls.qingting.fm/live/4974.m3u8
@@ -2049,7 +2060,7 @@ Zee News,https://smart.dxjc.pp.ua/smart.php?id=Zeenews&token=tmxk
 龙游新闻|枫斗直播,https://l.cztvcloud.com/channels/lantian/SXlongyou1/720p.m3u8
 🇸🇬新加坡Channel News Asia,https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8
 🇺🇸美国Cable News Network,https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnn_slate/VIDEO_0_3564000.m3u8
-🔴 ESPN News FHD US,https://tv123.cc.cd/live.php?ch=99&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=a8f8dfbc3fb1e07af5ecedd16243e1efd6d372afa8ff119b571ba9ea654d265c
-🔴 FOX NEWS UHD US,https://tv123.cc.cd/live.php?ch=89&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=ee0485464f77e03a0882fcaa98f99838e3394cc7560afc89cea13a0791c8ccc2
-🔴 Nova News HD BG,https://tv123.cc.cd/live.php?ch=319&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=4ccc024341fb498cf960625742098268e47eb6daa9b0d12d3d8ba5eed40a4325
-🔴 Polsat News FHD PL,https://tv123.cc.cd/live.php?ch=206&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=f9a5efeb94e2f677f74f8993ac7d38ea6344738c0646a59792119101e273b37f
+🔴 ESPN News FHD US,https://tv123.cc.cd/live.php?ch=102&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=757559934f88667337d616820745219ab5f1eb6f64d79b75c0cecdc14bf99172
+🔴 FOX NEWS UHD US,https://tv123.cc.cd/live.php?ch=92&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=38e69a81b44631c0ca73b01e7fa02b34d617da3861b8a1ec804d7441ccfdd491
+🔴 Nova News HD BG,https://tv123.cc.cd/live.php?ch=352&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=50c5a5db09be5b5679f3250c875732561ded7a81a140dd4c567fd56119f17faf
+🔴 Polsat News FHD PL,https://tv123.cc.cd/live.php?ch=220&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=196a38bfa8ef3aaf243c70935e5bce967cfccee711392febe496a791d7e4542f

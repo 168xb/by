@@ -10,7 +10,9 @@ CCTV世界地理,http://111.20.40.163/PLTV/88888893/224/3221226947/index.m3u8
 CCTV世界地理,http://111.20.40.170/PLTV/88888893/224/3221226947/index.m3u8
 CCTV世界地理,http://111.20.40.171/PLTV/88888893/224/3221226947/index.m3u8
 CCTV世界地理,http://111.61.236.247:9081/hls/62/index.m3u8
+CCTV世界地理,http://173.208.212.130:8181/1080p/sjdl.m3u8
 CCTV世界地理,http://173.208.212.130:8181/720p/sjdl.m3u8
+CCTV世界地理,http://192.151.150.154/live/sjdl.m3u8
 CCTV世界地理,http://207.56.13.146:81/cdnlive/sjdl.m3u8
 CCTV世界地理,http://39.135.126.62/hwottcdn1.ln.chinamobile.com/PLTV/11/224/3221227739/index.m3u8
 CCTV世界地理,http://58.205.220.58:8088/tlivectfree-cdn.ysp.cctv.cn/ysp/2012513302.m3u8
@@ -39,15 +41,15 @@ Discovery,http://mytv.cdn.com.mp/live/d/stream.m3u8
 Discovery,http://ott.watch/stream/E9LDH2ZCN7/146.m3u8
 Discovery,http://ott.watch/stream/E9LDH2ZCN7/177.m3u8
 Discovery,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477713.m3u8
-Discovery,https://tv123.cc.cd/live.php?ch=1988&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=b4804a5cc485410c910f5d489a032dd3d7f1c86eb6e69166caebfd315e0414b9
+Discovery,https://tv123.cc.cd/live.php?ch=2021&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=c86995e3dfd1fa5365d214c30257a7699bf205f2b90acbcdd4619f2589ac0f35
 Discovery_Science[1920x1080],http://198.16.100.90:8278/discoverysc_twn/playlist.m3u8?tid=MEDE7333306673333066&ct=19254&tsum=c17c57e395a30ccf636418530f7811a9
 Discovery_Science[1920x1080],http://50.7.238.114:8278/discoverysc_twn/playlist.m3u8?tid=MEDE7333306673333066&ct=19254&tsum=c17c57e395a30ccf636418530f7811a9
 Discovery Asia,https://smart.dxjc.pp.ua/smart.php?id=discoverytwn_twn&token=tmxk
-Discovery Asia,https://tv123.cc.cd/live.php?ch=1747&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=712d8e9d0053a1a97baaec8f106f9cd94e1b1c8629755e2c6c2e2a75a61fccc3
+Discovery Asia,https://tv123.cc.cd/live.php?ch=1780&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=f19c7928cc234374c07da44cecaddbc0f1f2c06c6290661800132ab0bb13de0f
 DiscoveryAsia[1280x720],http://198.16.100.90:8278/discoverytwn_twn/playlist.m3u8?tid=MB1B4014431840144318&ct=19254&tsum=a72e8caa6986ef92c4d6cb743e22a78f
 DiscoveryAsia[1280x720],http://50.7.238.114:8278/discoverytwn_twn/playlist.m3u8?tid=MB1B4014431840144318&ct=19254&tsum=a72e8caa6986ef92c4d6cb743e22a78f
-Discovery Channel,https://tv123.cc.cd/live.php?ch=1583&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=dc928cafa69c3662368ecc40a0f6f3ef6fb4aecb0a2ee60ae4ee7898bae823df
-Discovery Family Channel,https://tv123.cc.cd/live.php?ch=2084&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=29be90ddcc44cd60fcc829c02e93f9817522da774de192b63fa60280f3541c84
+Discovery Channel,https://tv123.cc.cd/live.php?ch=1616&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=dccf65c3a48ad0929cd6d106366df11e76a1e4dde754cd6c6e7653f77fa91052
+Discovery Family Channel,https://tv123.cc.cd/live.php?ch=2117&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=d657e9995c6dec948db0970780fbb7d975607f1257f4a92dc85bd37bdb658ef2
 DISCOVERY HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476277.m3u8
 Discovery HD,https://smart.dxjc.pp.ua/smart.php?id=discoveryhd_twn&token=tmxk
 DiscoveryHD[1920x1080],http://198.16.100.90:8278/discoveryhd_twn/playlist.m3u8?tid=MF6F9560989795609897&ct=19254&tsum=5c76a2419ab5b56e7202248db95be60e
@@ -55,13 +57,13 @@ DiscoveryHD[1920x1080],http://50.7.238.114:8278/discoveryhd_twn/playlist.m3u8?ti
 Discovery Tamil,https://smart.dxjc.pp.ua/smart.php?id=discoverytamil_raj&token=tmxk
 DiscoveryTurbo[1280x720],http://198.16.100.90:8278/discoveryturbo_twn/playlist.m3u8?tid=MA4A9062409890624098&ct=19254&tsum=a08aaae68298f6df5540cb41f9d7fdd5
 DiscoveryTurbo[1280x720],http://50.7.238.114:8278/discoveryturbo_twn/playlist.m3u8?tid=MA4A9062409890624098&ct=19254&tsum=a08aaae68298f6df5540cb41f9d7fdd5
-Discovery Turbo TV,https://tv123.cc.cd/live.php?ch=2017&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=7a877012d8df19a1b91ed4f84c59c8d36a382105cc62406da8f995dbc2a24b96
+Discovery Turbo TV,https://tv123.cc.cd/live.php?ch=2050&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=19ce36239b7493be9185e8ec6e83dd6af83fe8035c474eb81271d5a9625c3f29
 Discovery World Tamil,https://smart.dxjc.pp.ua/smart.php?id=discoveryworldtam_raj&token=tmxk
 DiscoveryWorldTamil[1920x1080],http://198.16.100.90:8278/discoveryworldtam_raj/playlist.m3u8?tid=MCEC6115648861156488&ct=19254&tsum=37c93ae7da63829245608ed1857a0f97
 DISCOVERY乐队-爱上你是我今生唯一的决定,http://em.21dtv.com/songs/60008683.mkv
 Discovery频道[1920x1080],http://50.7.238.114:8278/ba86fcd935/playlist.m3u8?tid=m1b458a366fcb&ct=18335&tsum=6ee1498a5e37d8bd1e3f62954629ed4f
-Documentary+,https://tv123.cc.cd/live.php?ch=1965&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=1c4274e2f4bc6a3e093ca295bdbf00b82efd43f378bf28300defe47a4951f635
-fun探索娛樂台,https://tv123.cc.cd/live.php?ch=993&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=0226ae7e2bb3feed263df8f136106a26e13717e82bacfe0674f6d773efba853e
+Documentary+,https://tv123.cc.cd/live.php?ch=1998&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=b5634cb184b218dd2d4ce90df8129d36c0b7165e2d52ef7363a6d1c4a56c6fef
+fun探索娛樂台,https://tv123.cc.cd/live.php?ch=1026&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=9a2c5806ee79c4b26807b17e98d8d109056463132bd2085ff76c0c863621a625
 GRTN纪录片,https://tplaylive.grtn.cn/live/jilupian.m3u8
 IPTV地理,http://222.86.13.51:9999/rtp/235.254.198.78:1588
 JDYP009.KK.纪实司机啪嫩模,https://t33.cdn2020.com/video/m3u8/2022/06/17/e31152e6/index.m3u8
@@ -121,7 +123,6 @@ RT Documentary,https://rt-rtd.rttv.com/live/rtdoc/playlist_4500Kb.m3u8
 世界地理,http://183.7.19.121:4022/rtp/239.253.43.7:5146
 世界地理,http://38.75.136.137:98/gslb/dsdqpub/sjdl.m3u8?auth=testpub$【38.75】
 世界地理,http://49.234.202.57:40001/jilinlt/PLTV/88888888/224/3221225783/10000100000000060000000014254033_0.smil/index.m3u8?fmt=ts2hls
-世界地理,http://49.234.31.101:7033/tsfile/live/1088_1.m3u8?key=txiptv&playlive=1&authid=0
 世界地理,http://[2409:8087:3869:8021:1001::e5]:6610/PLTV/88888888/224/3221226290/2/index.m3u8$江西移动V6
 世界地理,http://[2409:8087:7001:20:2::3]:80/dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226947/index.m3u8
 世界地理,http://[2409:8087:7004:20:1000::22]:6610/yinhe/2/ch00000090990000002485/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
@@ -138,7 +139,6 @@ RT Documentary,https://rt-rtd.rttv.com/live/rtdoc/playlist_4500Kb.m3u8
 世界地理高清,rtsp://183.59.56.116:554/PLTV/88888905/224/3221229959/10000100000000060000000011037426_0.smil?0&accountinfo=%7E%7EV2.0%7EitOVtQcPxFXPmllDB1u98w%7EzJeEdQQK6GK7r2Q5jZjxjKYhZiHklGs8wg1XyXUSKdk5d8f2s2AYjzO2-qcyDeaExan3Pra4cuU_Whoju6BKGf666OGX7-GKwJrfpZjwyfM~ExtInfoWNHSPSTb+3AG0FnUkYLPMw=-1%2C0%2C1%2C%2C%2C2%2C%2C%2C%2C2%2CEND&GuardEncType=2
 世界纪录大全,https://goodiptv.club/douyu/9406359
 世界纪录大全,https://live.ottiptv.cc/douyu/9406359
-世界纪录大全,https://lunbo.ottiptv.cc/douyu/9406359
 东方纪实|飞扬直播,http://m.061899.xyz/mg/xjs
 中国味道 第4季-美食纪录片,https://goodiptv.club/yy/1382736845
 中国味道 第4季-美食纪录片,https://live.ottiptv.cc/yy/1382736845
@@ -187,10 +187,10 @@ RT Documentary,https://rt-rtd.rttv.com/live/rtdoc/playlist_4500Kb.m3u8
 北京纪实,https://framagit.org/k-web/ku9/js/knnnn/n/-/raw/main/f/bjtime.js?id=bjjs
 北京纪实,rtsp://118.212.169.134/PLTV/88888888/224/3221227367/499934339.smil$江西联通
 北京纪实8K,http://101.35.240.114:88/brtv8k.php
-北京纪实8K,http://111.196.133.116:20000/rtp/239.3.1.115:8000
 北京纪实8K,http://173.208.212.130:8181/720p/btv3.m3u8
 北京纪实8K,http://204.12.221.218:8181/3m1080p/btv3.m3u8
 北京纪实8K,http://38.75.136.137:98/gslb/dsdqbv/btv3.m3u8?auth=test20251009
+北京纪实8K,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_BEIJINGJS-HQ/G_BEIJINGJS-HQ.m3u8
 北京纪实|枫斗直播,http://47.108.20.161:8866/beijing/beijing.php?id=bjjs
 北京纪实|飞扬直播,http://m.061899.xyz/mg/bjjs
 北京纪实科教,http://103.236.69.25:2380/hunanchinamobile/180000001002/32024021915401878655075619734783/main.m3u8?channel-id=ystenlive&Contentid=1915401878655075619734783&livemode=1&stbId=4
@@ -198,14 +198,14 @@ RT Documentary,https://rt-rtd.rttv.com/live/rtdoc/playlist_4500Kb.m3u8
 北京纪实科教,http://111.29.9.33:6610/000000001000/1000000001000028380/index.m3u8?channel-id=bestzb&Contentid=1000000001000028380&livemode=1&stbId=3
 北京纪实科教,http://114.242.62.109:888/hls/19/index.m3u8
 北京纪实科教,http://120.198.86.186:9901/tsfile/live/1103_1.m3u8?key=txiptv&playlive=1&authid=0
-北京纪实科教,http://121.199.48.54/live1/jsbv1.m3u8?id=btv3&usign=0dO8wDxBxS1OugRdGOkMsA
-北京纪实科教,http://121.199.48.54/live1/jsbv2b.m3u8?id=btv3&usign=0dO8wDxBxS1OugRdGOkMsA
+北京纪实科教,http://121.199.48.54/live1/jsbv1.m3u8?id=btv3&usign=lPKK1RVCaFqUlOih8D2T5w
+北京纪实科教,http://121.199.48.54/live1/jsbv2b.m3u8?id=btv3&usign=lPKK1RVCaFqUlOih8D2T5w
 北京纪实科教,http://123.112.208.143:4022/rtp/239.3.1.115:8000
 北京纪实科教,http://192.151.150.154/live/btv3.m3u8
 北京纪实科教,http://198.204.228.26/live/btv3.m3u8
 北京纪实科教,http://223.106.228.24/downflv.brtvcloud.com/8klive/8kliveok.m3u8
 北京纪实科教,http://223.109.210.41/1301-tx.otvstream.otvcloud.com/otv/skcc/live/channel22030/index.m3u8
-北京纪实科教,http://38.75.136.137:82/live2/btv.m3u8?id=btv3&usign=0dO8wDxBxS1OugRdGOkMsA
+北京纪实科教,http://38.75.136.137:82/live2/btv.m3u8?id=btv3&usign=lPKK1RVCaFqUlOih8D2T5w
 北京纪实科教,http://38.75.136.137:98/gslb/dsdqpub/btv3.m3u8?auth=testpub
 北京纪实科教,http://49.234.202.57:40800/hendx/hd0462c19/PLTV1/190074/index.m3u8?icpid=dxrm2&servicetype=1
 北京纪实科教,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001231/index.m3u8
@@ -215,7 +215,6 @@ RT Documentary,https://rt-rtd.rttv.com/live/rtdoc/playlist_4500Kb.m3u8
 北京纪实科教,http://rrs03.hw.gmcc.net:8088/PLTV/81/224/3221226656/1.m3u8$rrs01
 北京纪实科教,http://rrs03.hw.gmcc.net:8088/PLTV/81/224/3221226658/1.m3u8$rrs01
 北京纪实科教,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_BEIJINGJS-HD/G_BEIJINGJS-HD.m3u8
-北京纪实科教,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_BEIJINGJS-HQ/G_BEIJINGJS-HQ.m3u8
 北京纪实科教,http://www.ogrehq.com:20146/rtp/239.3.1.115:8000
 北京纪实科教,https://live.goodiptv.club/api/cqyx.php?id=bjayjsSD
 北京纪实科教[1920*1080],http://120.196.232.124:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226656/1.m3u8
@@ -253,7 +252,6 @@ RT Documentary,https://rt-rtd.rttv.com/live/rtdoc/playlist_4500Kb.m3u8
 宇宙探索飞船,http://live.nctv.top/douyu1.php?id=9456028
 宇宙探索飞船,https://goodiptv.club/douyu/9456028
 宇宙探索飞船,https://live.ottiptv.cc/douyu/9456028
-宇宙探索飞船,https://lunbo.ottiptv.cc/douyu/9456028
 峰爆优酷独家纪录片,https://hd.ijycnd.com/play/PdRyp0bG/index.m3u8
 影迷纪实台,http://www.336699.live:1935/blocksix/4gtv-live023.stream/chunklist.m3u8
 探索,http://61.221.215.25:8800/hls/50/index.m3u8
@@ -265,10 +263,10 @@ RT Documentary,https://rt-rtd.rttv.com/live/rtdoc/playlist_4500Kb.m3u8
 探索发现,http://hls.cntv.kcdnvip.com/asp/hls/1200/0303000a/3/default/25137bd7c4494128bf0cba271974928f/1200.m3u8
 探索科学[1920x1080],http://198.16.100.90:8278/discoverysc_twn/playlist.m3u8?tid=MECE1045237810452378&ct=18393&tsum=806a4803bc2c402750bf7fde4daaf50e
 探索科学[1920x1080],http://198.16.100.90:8278/discoverysc_twn/playlist.m3u8?tid=mc6599c2e8abf17200438&ct=17877&tsum=04c82c404888445ec55711287ad6b21b
-探索纪录,http://121.199.48.54/live1/jsbv1.m3u8?id=hstsjl&usign=0dO8wDxBxS1OugRdGOkMsA
-探索纪录,http://121.199.48.54/live1/jsbv2b.m3u8?id=hstsjl&usign=0dO8wDxBxS1OugRdGOkMsA
-探索频道,https://tv123.cc.cd/live.php?ch=2558&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=75118b8299eee98368df4d6cec5d3c43b00257090a60c615c853dd69fbf90f7b
-新纪实,http://38.75.136.137:82/live2/shkk.m3u8?id=xjspd&usign=0dO8wDxBxS1OugRdGOkMsA
+探索纪录,http://121.199.48.54/live1/jsbv1.m3u8?id=hstsjl&usign=lPKK1RVCaFqUlOih8D2T5w
+探索纪录,http://121.199.48.54/live1/jsbv2b.m3u8?id=hstsjl&usign=lPKK1RVCaFqUlOih8D2T5w
+探索频道,https://tv123.cc.cd/live.php?ch=2591&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=67ecd41bd709fa054de6302af1b2ec743ead1aa0e9d8003f9d0a8e08e92ee354
+新纪实,http://38.75.136.137:82/live2/shkk.m3u8?id=xjspd&usign=lPKK1RVCaFqUlOih8D2T5w
 新纪实|枫斗直播,http://yp.qqqtv.top/1/api.php?id=%E6%96%B0%E7%BA%AA%E5%AE%9E&auth=666858
 最后的狮子-探险纪录片,http://8.155.43.98:35455/yy/1382735577
 杭州导视纪录|枫斗直播,http://yp.qqqtv.top/1/api.php?id=%E6%9D%AD%E5%B7%9E%E5%AF%BC%E8%A7%86%E7%BA%AA%E5%BD%95&auth=666858
@@ -277,8 +275,8 @@ RT Documentary,https://rt-rtd.rttv.com/live/rtdoc/playlist_4500Kb.m3u8
 求索地理,http://137.175.111.185/bfgd/?id=286
 求索地理,http://cfss.cc/ds/bfgd.php?id=286&Cf.m3u8
 求索纪录,http://120.198.84.146:9901/tsfile/live/1097_1.m3u8?key=txiptv&playlive=1&authid=0
-求索纪录,http://121.199.48.54/live1/jsbv1.m3u8?id=qsjl&usign=0dO8wDxBxS1OugRdGOkMsA
-求索纪录,http://121.199.48.54/live1/jsbv2b.m3u8?id=qsjl&usign=0dO8wDxBxS1OugRdGOkMsA
+求索纪录,http://121.199.48.54/live1/jsbv1.m3u8?id=qsjl&usign=lPKK1RVCaFqUlOih8D2T5w
+求索纪录,http://121.199.48.54/live1/jsbv2b.m3u8?id=qsjl&usign=lPKK1RVCaFqUlOih8D2T5w
 求索纪录,http://[2409:8087:1a01:df::7005]/PLTV/88888888/224/3221225713/main.m3u8$江西移动V6
 求索纪录,http://[2409:8087:1a01:df::7005]:80/000000001000/6000000002000032052/index.m3u8?channel-id=wasusyt&Contentid=6000000002000032052$江西移动V6
 求索纪录,http://[2409:8087:1a01:df::7005]:80/000000001000/6000000002000032052/index.m3u8?channel-id=wasusyt&Contentid=6000000002000032052&livemode=1&stbId=3$江西移动V6
@@ -287,25 +285,23 @@ RT Documentary,https://rt-rtd.rttv.com/live/rtdoc/playlist_4500Kb.m3u8
 求索纪录HD,http://39.134.13.34:6610/000000001000/2000000004000000010/index.m3u8?livemode=1&stbId=10&channel-id=hnbblive&Contentid=2000000004000000010
 求索纪录HD,http://39.134.13.34:6610/000000001000/6000000002000032052/index.m3u8?livemode=1&stbId=10&channel-id=wasusyt&Contentid=6000000002000032052
 求索纪录HD|飞扬直播,http://yp.qqqtv.top/1/api.php?id=%E6%B1%82%E7%B4%A2%E7%BA%AA%E5%BD%95HD&auth=666858
-浙江之江纪录,http://121.199.48.54/live1/zjtv.m3u8?id=zjsmsd&usign=0dO8wDxBxS1OugRdGOkMsA
-浙江之江纪录,http://121.199.48.54/live1/zjtv1.m3u8?id=zjsmsd&usign=0dO8wDxBxS1OugRdGOkMsA
-浙江之江纪录,http://121.199.48.54/live1/zjtv2.m3u8?id=zjsmsd&usign=0dO8wDxBxS1OugRdGOkMsA
+浙江之江纪录,http://121.199.48.54/live1/zjtv.m3u8?id=zjsmsd&usign=lPKK1RVCaFqUlOih8D2T5w
+浙江之江纪录,http://121.199.48.54/live1/zjtv1.m3u8?id=zjsmsd&usign=lPKK1RVCaFqUlOih8D2T5w
+浙江之江纪录,http://121.199.48.54/live1/zjtv2.m3u8?id=zjsmsd&usign=lPKK1RVCaFqUlOih8D2T5w
 浙江之江纪录,http://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8
 浙江之江纪录,https://ali-xwl.cztv.com/live/channel121080Plxw.m3u8
 浙江之江纪录|枫斗直播,http://yp.qqqtv.top/1/api.php?id=%E6%B5%99%E6%B1%9F%E4%B9%8B%E6%B1%9F%E7%BA%AA%E5%BD%95&auth=666858
 湖南.金鹰纪实,http://tvbox6.icu/tv/mgtv.php?id=316
 湖南|金鹰纪实,http://119.39.128.18:88/hls/45/index.m3u8
 湖南|金鹰纪实,http://api2.52tb.xyz/info?id=569&token=20230218htjgzi
-湖南金鹰纪实,http://111.196.133.116:20000/rtp/239.3.1.58:8156
+湖南金鹰纪实,http://1.203.174.137:8180/rtp/225.1.8.31:8156
+湖南金鹰纪实,http://106.120.39.118:4022/rtp/225.1.8.31:8156
 湖南金鹰纪实,http://114.254.36.150:8888/rtp/239.3.1.58:8156
-湖南金鹰纪实,http://123.112.210.241:4022/rtp/239.3.1.58:8156
-湖南金鹰纪实,http://183.184.44.3:8001/rtp/226.0.2.194:9464
+湖南金鹰纪实,http://114.254.95.167:4022/rtp/239.3.1.58:8156
+湖南金鹰纪实,http://123.112.181.227:4022/rtp/239.3.1.58:8156
 湖南金鹰纪实,http://192.151.150.154/live/hnjyjs.m3u8
-湖南金鹰纪实,http://198.204.228.26/live/hnjyjs.m3u8
-湖南金鹰纪实,http://202.99.136.208:8188/rtp/239.253.92.103:6054
 湖南金鹰纪实,http://218.77.84.102:85/tsfile/live/152/2008_1.m3u8?key=txiptv
-湖南金鹰纪实,http://221.226.51.220:50081/newlive/live/hls/39/live.m3u8
-湖南金鹰纪实,http://27.223.9.202:4001/rtp/239.253.254.103:8000
+湖南金鹰纪实,http://60.4.28.38:8077/rtp/239.253.92.103:6054
 湖南金鹰纪实,http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000001699/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 湖南金鹰纪实,http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226351/index.m3u8
 湖南金鹰纪实,http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=6268&tk=23a9aca1f79f
@@ -382,7 +378,6 @@ RT Documentary,https://rt-rtd.rttv.com/live/rtdoc/playlist_4500Kb.m3u8
 纪录片,http://cfss.cc/ds/bfgd.php?id=295&Cf.m3u8
 纪录片之家字幕组,https://goodiptv.club/douyu/8834003
 纪录片之家字幕组,https://live.ottiptv.cc/douyu/8834003
-纪录片之家字幕组,https://lunbo.ottiptv.cc/douyu/8834003
 纪录片封神,http://8.155.43.98:35455/yy/1382736825
 经典纪实,http://bj.new1cloud.com/bdcdncmn3-inter-71edge-com.new1cloud.com/tslive/c56_lb_220_600_t10/c56_lb_220_600_t10.m3u8?key
 美食纪录片,http://113.46.232.109:3366/live/lunbo/huya/hy.php?id=11352955
@@ -415,11 +410,11 @@ RT Documentary,https://rt-rtd.rttv.com/live/rtdoc/playlist_4500Kb.m3u8
 金鹰纪实,http://121.19.134.200:808/tsfile/live/1028_1.m3u8?key=txiptv&playlive=1&authid=0
 金鹰纪实,http://121.19.134.222:808/tsfile/live/1037_1.m3u8
 金鹰纪实,http://121.19.134.70:808/tsfile/live/1037_1.m3u8?key=txiptv&playlive=1&authid=0
-金鹰纪实,http://121.199.48.54/live1/hntv.m3u8?id=hnjyjs&usign=0dO8wDxBxS1OugRdGOkMsA
-金鹰纪实,http://121.199.48.54/live1/jsbv1.m3u8?id=hnjyjs&usign=0dO8wDxBxS1OugRdGOkMsA
-金鹰纪实,http://121.199.48.54/live1/jsbv1.m3u8?id=hnjyjsa&usign=0dO8wDxBxS1OugRdGOkMsA
-金鹰纪实,http://121.199.48.54/live1/jsbv2b.m3u8?id=hnjyjs&usign=0dO8wDxBxS1OugRdGOkMsA
-金鹰纪实,http://121.199.48.54/live1/jsbv2b.m3u8?id=hnjyjsa&usign=0dO8wDxBxS1OugRdGOkMsA
+金鹰纪实,http://121.199.48.54/live1/hntv.m3u8?id=hnjyjs&usign=lPKK1RVCaFqUlOih8D2T5w
+金鹰纪实,http://121.199.48.54/live1/jsbv1.m3u8?id=hnjyjs&usign=lPKK1RVCaFqUlOih8D2T5w
+金鹰纪实,http://121.199.48.54/live1/jsbv1.m3u8?id=hnjyjsa&usign=lPKK1RVCaFqUlOih8D2T5w
+金鹰纪实,http://121.199.48.54/live1/jsbv2b.m3u8?id=hnjyjs&usign=lPKK1RVCaFqUlOih8D2T5w
+金鹰纪实,http://121.199.48.54/live1/jsbv2b.m3u8?id=hnjyjsa&usign=lPKK1RVCaFqUlOih8D2T5w
 金鹰纪实,http://123.112.208.143:4022/rtp/239.3.1.58:8156
 金鹰纪实,http://124.232.233.17:6610/000000001001/201600020008/1400.m3u8?IASHttpSessionId=SLB2046220190906022827233263&m3u8_level=2
 金鹰纪实,http://14.145.143.166:14022/rtp/239.77.0.160:5146
@@ -440,7 +435,6 @@ RT Documentary,https://rt-rtd.rttv.com/live/rtdoc/playlist_4500Kb.m3u8
 金鹰纪实,http://39.135.140.104:6610/PLTV/88888888/224/3221225595/1/index.m3u8?fmt=ts2hls$江西移动
 金鹰纪实,http://49.234.202.57:40001/jilinlt/PLTV/88888888/224/3221226053/10000100000000060000000015417310_0.smil/index.m3u8?fmt=ts2hls
 金鹰纪实,http://49.234.202.57:40800/hendx/hd0462c19/PLTV2/90031/index.m3u8?icpid=dxrm2&servicetype=1
-金鹰纪实,http://49.234.31.101:7033/tsfile/live/1060_1.m3u8?key=txiptv&playlive=1&authid=0
 金鹰纪实,http://58.57.40.22:9901/tsfile/live/1070_1.m3u8
 金鹰纪实,http://60.10.139.113:8801/hls/33/index.m3u8
 金鹰纪实,http://60.2.190.206:4000/udp/239.253.92.103:6054
@@ -542,4 +536,4 @@ RT Documentary,https://rt-rtd.rttv.com/live/rtdoc/playlist_4500Kb.m3u8
 金鹰纪实高清,http://103.236.69.25:2380/hunanchinamobile/180000001002/00000001000000000016000000007228/main.m3u8
 金鹰纪实高清,http://171.213.132.228:4000/udp/239.93.0.130:5140
 陈思成-探索成长的神奇,http://em.21dtv.com/songs/60137019.mkv
-🔴 Discovery Channel FHD UK,https://tv123.cc.cd/live.php?ch=87&sid=aa75fb0362567433ea548a4d2b08a22d&exp=1798321848&sig=6a169a7b06c721b0dc776d98b35547d9e9d25434473bc77eaaaf84aaae4f3c79
+🔴 Discovery Channel FHD UK,https://tv123.cc.cd/live.php?ch=90&sid=de79b07c24d39207f4e64a1dfc403faa&exp=1798409541&sig=8080af7a49d0573b465e501dfe66b1058d4697efcb46545174e22e3931eb5e82
