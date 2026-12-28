@@ -1,537 +1,146 @@
-﻿<!doctype html>
-<html lang="zh-CN">
-<head>
-    <meta charset="UTF-8">
-    <title>老薛主机 - 专业的海外空间解决方案提供商</title>
-    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
-    <meta http-equiv="Cache-Control" content="no-siteapp" />
-    <meta name="renderer" content="webkit">
-    <meta name="force-rendering" content="webkit">
-    <link rel="stylesheet" href="static/css/reset.css">
-    <link rel="stylesheet" href="static/css/font-awesome.min.css">
-        <link rel="stylesheet" href="static/css/style.css">
-    <script src="static/js/jquery.min.js"></script>
-    <script src="static/js/jquery.superslide.2.1.2.js"></script>
-    <script src="static/js/main.js"></script>
-    
-		<script type="text/javascript">
-			window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/11\/72x72\/","ext":".png","svgUrl":"https:\/\/s.w.org\/images\/core\/emoji\/11\/svg\/","svgExt":".svg","source":{"concatemoji":"http:\/\/www.laoxuehost.com\/wp-includes\/js\/wp-emoji-release.min.js?ver=d17490a007ed649eff9f2cc989e2a5d6"}};
-			!function(a,b,c){function d(a,b){var c=String.fromCharCode;l.clearRect(0,0,k.width,k.height),l.fillText(c.apply(this,a),0,0);var d=k.toDataURL();l.clearRect(0,0,k.width,k.height),l.fillText(c.apply(this,b),0,0);var e=k.toDataURL();return d===e}function e(a){var b;if(!l||!l.fillText)return!1;switch(l.textBaseline="top",l.font="600 32px Arial",a){case"flag":return!(b=d([55356,56826,55356,56819],[55356,56826,8203,55356,56819]))&&(b=d([55356,57332,56128,56423,56128,56418,56128,56421,56128,56430,56128,56423,56128,56447],[55356,57332,8203,56128,56423,8203,56128,56418,8203,56128,56421,8203,56128,56430,8203,56128,56423,8203,56128,56447]),!b);case"emoji":return b=d([55358,56760,9792,65039],[55358,56760,8203,9792,65039]),!b}return!1}function f(a){var c=b.createElement("script");c.src=a,c.defer=c.type="text/javascript",b.getElementsByTagName("head")[0].appendChild(c)}var g,h,i,j,k=b.createElement("canvas"),l=k.getContext&&k.getContext("2d");for(j=Array("flag","emoji"),c.supports={everything:!0,everythingExceptFlag:!0},i=0;i<j.length;i++)c.supports[j[i]]=e(j[i]),c.supports.everything=c.supports.everything&&c.supports[j[i]],"flag"!==j[i]&&(c.supports.everythingExceptFlag=c.supports.everythingExceptFlag&&c.supports[j[i]]);c.supports.everythingExceptFlag=c.supports.everythingExceptFlag&&!c.supports.flag,c.DOMReady=!1,c.readyCallback=function(){c.DOMReady=!0},c.supports.everything||(h=function(){c.readyCallback()},b.addEventListener?(b.addEventListener("DOMContentLoaded",h,!1),a.addEventListener("load",h,!1)):(a.attachEvent("onload",h),b.attachEvent("onreadystatechange",function(){"complete"===b.readyState&&c.readyCallback()})),g=c.source||{},g.concatemoji?f(g.concatemoji):g.wpemoji&&g.twemoji&&(f(g.twemoji),f(g.wpemoji)))}(window,document,window._wpemojiSettings);
-		</script>
-		<style type="text/css">
-img.wp-smiley,
-img.emoji {
-	display: inline !important;
-	border: none !important;
-	box-shadow: none !important;
-	height: 1em !important;
-	width: 1em !important;
-	margin: 0 .07em !important;
-	vertical-align: -0.1em !important;
-	background: none !important;
-	padding: 0 !important;
-}
-</style>
-<link rel='stylesheet' id='wp-syntax-css-css'  href='static/css/wp-syntax.css' type='text/css' media='all' />
+📺中央频道,#genre#
+CCTV1,http://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv1hd/1200/index.m3u8?msisdn=2afb3821eb10c0266905fa562ef21d27&mdspid=&spid=699004&netType=0&sid=2201057821&pid=2028597139&timestamp=20261228190802&Channel_ID=0116_2600034600-99000-201600010010036&ProgramID=608807420&ParentNodeID=-99&assertID=2201057821&client_ip=121.76.12.72&SecurityKey=20261228190802&promotionId=&mvid=2201057821&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=d838ea96d2776a26d7b73118fe554b0b&ddCalcu=bd08vb3a48y5ea5ae9f68d12173776ba72d6&sv=10004&ct=android
+CCTV2,http://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv2hd/1500/index.m3u8?msisdn=0b1cc59661fb21b309740fe264dff7d6&mdspid=&spid=699004&netType=0&sid=5500346945&pid=2028597139&timestamp=20261228190803&Channel_ID=0116_2600034600-99000-201600010010064&ProgramID=631780532&ParentNodeID=-99&assertID=5500346945&client_ip=36.61.198.219&SecurityKey=20261228190803&promotionId=&mvid=5101064231&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=d982587c5d7ed6ab67b4766247cb8c30&ddCalcu=0d39vc8a82zb5ac8774c256d677e4db67a6b&sv=10004&ct=android
+CCTV3,http://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/cctv3hd/2000/index.m3u8?msisdn=0b1cc59661fb21b309740fe264dff7d6&mdspid=&spid=699004&netType=0&sid=5500212864&pid=2028597139&timestamp=20261228190804&Channel_ID=0116_2600034600-99000-201600010010044&ProgramID=624878271&ParentNodeID=-99&assertID=5500212864&client_ip=116.13.198.0&SecurityKey=20261228190804&promotionId=&mvid=5100001683&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=a3755efb54003b836b0103ca5bdf5c99&ddCalcu=9a93vc7a55af5adebf5ba5c43000130bb863&sv=10004&ct=android
+CCTV4,http://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv4hd/1500/index.m3u8?msisdn=d96e36cfb27154e1be4c362e7803317f&mdspid=&spid=699004&netType=0&sid=5500346947&pid=2028597139&timestamp=20261228190804&Channel_ID=0116_2600034600-99000-201600010010016&ProgramID=631780421&ParentNodeID=-99&assertID=5500346947&client_ip=222.51.211.163&SecurityKey=20261228190804&promotionId=&mvid=5101064235&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=90e6679c98fe9b3b4e3d4bfd3cc9fe33&ddCalcu=3930veeaf6y96ac7c93cd9f8bf4ed93be34b&sv=10004&ct=android
+CCTV4欧洲,http://gslbmgsplive.miguvideo.com/migu/kailu/20200324/cctv4ouhd/51/index.m3u8?msisdn=94b064706283f3e7112770d921d343d8&mdspid=&spid=699004&netType=0&sid=2200179315&pid=2028597139&timestamp=20261228190805&Channel_ID=0116_2600034600-99000-201600010010087&ProgramID=608807419&ParentNodeID=-99&assertID=2200179315&client_ip=60.195.207.43&SecurityKey=20261228190805&promotionId=&mvid=2200179315&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=89c16fa2ced69675ccb58fc7bb3bcd54&ddCalcu=4859vdcac1yb6a3fbab27ccefd8659b6c7c5&sv=10004&ct=android
+CCTV4美洲,http://gslbmgsplive.miguvideo.com/migu/kailu/20200324/cctv4meihd/51/index.m3u8?msisdn=94b064706283f3e7112770d921d343d8&mdspid=&spid=699004&netType=0&sid=2200179344&pid=2028597139&timestamp=20261228190806&Channel_ID=0116_2600034600-99000-201600010010072&ProgramID=608807416&ParentNodeID=-99&assertID=2200179344&client_ip=121.76.49.45&SecurityKey=20261228190806&promotionId=&mvid=2200179344&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=be9f8e510091ee268bd442973aeae24b&ddCalcu=bb4ev29aefya8aeea531709029414edeb286&sv=10004&ct=android
+CCTV5,http://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv5hdnew/1200/index.m3u8?msisdn=136d4f1a4bd05962ac95750aca9ae54e&mdspid=&spid=699004&netType=0&sid=5500516171&pid=2028597139&timestamp=20261228190806&Channel_ID=0116_2600034600-99000-201600010010052&ProgramID=641886683&ParentNodeID=-99&assertID=5500516171&client_ip=222.78.140.182&SecurityKey=20261228190806&promotionId=&mvid=5102048712&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=428d918eea9ac0df71f8489ceb992bef&ddCalcu=f4e2vb8a2dw99a91b8eece9a894a8cf01d7f&sv=10004&ct=android
+CCTV5+,http://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv5plusnew/1200/index.m3u8?msisdn=136d4f1a4bd05962ac95750aca9ae54e&mdspid=&spid=699004&netType=0&sid=5500516288&pid=2028597139&timestamp=20261228190807&Channel_ID=0116_2600034600-99000-201600010010063&ProgramID=641886773&ParentNodeID=-99&assertID=5500516288&client_ip=210.40.153.62&SecurityKey=20261228190807&promotionId=&mvid=5102048803&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=bb6faed3cdca3788a79370c4d8dbb6fd&ddCalcu=dbfbv66abfxbaade8dd34ccd0c7a339778a8&sv=10004&ct=android
+CCTV6,http://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/cctv6hd/2000/index.m3u8?msisdn=9af68ea234cd19a103e55411ad4da879&mdspid=&spid=699004&netType=0&sid=5500212872&pid=2028597139&timestamp=20261228190808&Channel_ID=0116_2600034600-99000-201600010010008&ProgramID=624878396&ParentNodeID=-99&assertID=5500212872&client_ip=139.200.74.4&SecurityKey=20261228190808&promotionId=&mvid=5100001694&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=8cff885c0a60e317b77a65804c922761&ddCalcu=186cv7fa2fb28a98c54c008a5660ae7371b7&sv=10004&ct=android
+CCTV7,http://gslbmgsplive.miguvideo.com/migu/kailu/20200324/cctv7hd/51/index.m3u8?msisdn=3dc2662cbbb57907d9ad311831afda16&mdspid=&spid=699004&netType=0&sid=5501083622&pid=2028597139&timestamp=20261228190808&Channel_ID=0116_2600034600-99000-201600010010084&ProgramID=673168121&ParentNodeID=-99&assertID=5501083622&client_ip=171.11.198.9&SecurityKey=20261228190808&promotionId=&mvid=5102910278&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=d88c45a6758f4075d283ef74ea48b0ca&ddCalcu=adc8v08abcd84a45aae64775f8ef348027d5&sv=10004&ct=android
+CCTV8,http://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/cctv8hd/2000/index.m3u8?msisdn=3dc2662cbbb57907d9ad311831afda16&mdspid=&spid=699004&netType=0&sid=5500212868&pid=2028597139&timestamp=20261228190809&Channel_ID=0116_2600034600-99000-201600010010084&ProgramID=624878356&ParentNodeID=-99&assertID=5500212868&client_ip=116.13.9.87&SecurityKey=20261228190809&promotionId=&mvid=5100001695&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=9ef4d2d540bb4a156a82cd7f6f2983c8&ddCalcu=89cev3fa84b9da22fd65f470dbcb248aa165&sv=10004&ct=android
+CCTV9,http://gslbmgsplive.miguvideo.com/migu/kailu/20200324/cctv9hd/51/index.m3u8?msisdn=5f3a908229704d56949f29a9fc920e32&mdspid=&spid=699004&netType=0&sid=5501083624&pid=2028597139&timestamp=20261228190810&Channel_ID=0116_2600034600-99000-201600010010020&ProgramID=673168140&ParentNodeID=-99&assertID=5501083624&client_ip=118.125.237.177&SecurityKey=20261228190810&promotionId=&mvid=5102910384&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=efd0615f02d7e8ead55396f5450ddad2&ddCalcu=2edfvadad0dd6a01554f50f26d973e585eda&sv=10004&ct=android
+CCTV10,http://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/cctv10hd/2000/index.m3u8?msisdn=2d72b3c3b5283af71777a80674559525&mdspid=&spid=699004&netType=0&sid=5500212874&pid=2028597139&timestamp=20261228190810&Channel_ID=0116_2600034600-99000-201600010010041&ProgramID=624878405&ParentNodeID=-99&assertID=5500212874&client_ip=139.212.161.104&SecurityKey=20261228190810&promotionId=&mvid=5100001696&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=b075b714a8a6a73062fa8102fafaf1da&ddCalcu=abd0v17af5yabaf7a1f42a081a86aaf72360&sv=10004&ct=android
+CCTV11,http://gslbmgsplive.miguvideo.com/migu/kailu/cctv11hd/51/20200103/index.m3u8?msisdn=2d72b3c3b5283af71777a80674559525&mdspid=&spid=699004&netType=0&sid=5500988610&pid=2028597139&timestamp=20261228190811&Channel_ID=0116_2600034600-99000-201600010010019&ProgramID=667987558&ParentNodeID=-99&assertID=5500988610&client_ip=61.236.104.232&SecurityKey=20261228190811&promotionId=&mvid=5102751362&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=36e77655ec9282d0eb3e2b6def2f011b&ddCalcu=b316v1ea07zf7a26f5e5de6cb922e832bde0&sv=10004&ct=android
+CCTV12,http://gslbmgsplive.miguvideo.com/migu/kailu/20200324/cctv12hd/51/index.m3u8?msisdn=fafa812b727a61b7e671b3916a1054d9&mdspid=&spid=699004&netType=0&sid=5501083627&pid=2028597139&timestamp=20261228190812&Channel_ID=0116_2600034600-99000-201600010010084&ProgramID=673168185&ParentNodeID=-99&assertID=5501083627&client_ip=59.151.66.220&SecurityKey=20261228190812&promotionId=&mvid=5102910389&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=fb2793126f18d814073b4f9e4c8b895e&ddCalcu=ef5bv92a87db9a83c142e69ff148bd387104&sv=10004&ct=android
+CCTV13,http://gslbmgsplive.miguvideo.com/envivo_x/2018/SD/cctv13/2000/index.m3u8?msisdn=740a613f7b8e7aff4a1b9e894ca4f0da&mdspid=&spid=699004&netType=0&sid=2202208864&pid=2028597139&timestamp=20261228190812&Channel_ID=0116_2600034600-99000-201600010010038&ProgramID=608807423&ParentNodeID=-99&assertID=2202208864&client_ip=118.119.49.75&SecurityKey=20261228190812&promotionId=&mvid=2202208864&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=1130a8a3117cb3a2cbd651e0eaba79b0&ddCalcu=01b1v93a70yaaab8aae301e1175c6bd3bac2&sv=10004&ct=android
+CCTV14,http://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/cctv14hd/2000/index.m3u8?msisdn=740a613f7b8e7aff4a1b9e894ca4f0da&mdspid=&spid=699004&netType=0&sid=5500212875&pid=2028597139&timestamp=20261228190813&Channel_ID=0116_2600034600-99000-201600010010043&ProgramID=624878440&ParentNodeID=-99&assertID=5500212875&client_ip=222.66.9.203&SecurityKey=20261228190813&promotionId=&mvid=5100001697&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=bfa654a80cb2beaf3ea799db2cb8c9e5&ddCalcu=5befv9aac6y85ab4ca28b0dc9b927baeea3f&sv=10004&ct=android
+CCTV15,http://gslbmgsplive.miguvideo.com/migu/kailu/20200324/cctv15hd/51/index.m3u8?msisdn=a6820cd044ca9243c6150da125d1a51f&mdspid=&spid=699004&netType=0&sid=5501083628&pid=2028597139&timestamp=20261228190814&Channel_ID=0116_2600034600-99000-201600010010085&ProgramID=673168223&ParentNodeID=-99&assertID=5501083628&client_ip=116.13.4.221&SecurityKey=20261228190814&promotionId=&mvid=5102910391&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=6e2ba342d385745c147d76de0134d060&ddCalcu=066ev02adba4aa331402edd36875d774451c&sv=10004&ct=android
+CCTV17,http://gslbmgsplive.miguvideo.com/migu/kailu/20200324/cctv17hd/51/index.m3u8?msisdn=775ed3c4cf6ecfb7d1b44b927145c941&mdspid=&spid=699004&netType=0&sid=5501083631&pid=2028597139&timestamp=20261228190814&Channel_ID=0116_2600034600-99000-201600010010007&ProgramID=673168256&ParentNodeID=-99&assertID=5501083631&client_ip=171.9.206.105&SecurityKey=20261228190814&promotionId=&mvid=5102910396&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=6bca3be56d651b723abe7e7c7d09b146&ddCalcu=664bv1cabaa93a0bde75c67de675e1bba732&sv=10004&ct=android
+CGTN,http://gslbmgsplive.miguvideo.com/envivo_v/2018/SD/cctv/doc/1000/index.m3u8?msisdn=775ed3c4cf6ecfb7d1b44b927145c941&mdspid=&spid=699004&netType=0&sid=2200179356&pid=2028597139&timestamp=20261228190815&Channel_ID=0116_2600034600-99000-201600010010046&ProgramID=609006487&ParentNodeID=-99&assertID=2200179356&client_ip=36.58.217.236&SecurityKey=20261228190815&promotionId=&mvid=2200179356&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=610bb78dcb63140e5a487eacd43fddd9&ddCalcu=96d1vd0adbyfba3748ddccabe6738144a05e&sv=10004&ct=android
+CGTN阿语,http://gslbmgsplive.miguvideo.com/envivo_v/SD/cctv/alabo/1000/index.m3u8?msisdn=3156ed9c3c932692645573d15f8cf58d&mdspid=&spid=699004&netType=0&sid=2200179303&pid=2028597139&timestamp=20261228190816&Channel_ID=0116_2600034600-99000-201600010010030&ProgramID=609154345&ParentNodeID=-99&assertID=2200179303&client_ip=139.211.63.184&SecurityKey=20261228190816&promotionId=&mvid=2200179303&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=f3f47d5009923b5024b069597c631b99&ddCalcu=9f93vbfa14b37a6dc5709059996203bb4520&sv=10004&ct=android
+CGTN西语,http://gslbmgsplive.miguvideo.com/envivo_v/2018/SD/cctv/xibanya/1000/index.m3u8?msisdn=df2bc31b49abe88206cbee4b0609804b&mdspid=&spid=699004&netType=0&sid=2200179337&pid=2028597139&timestamp=20261228190816&Channel_ID=0116_2600034600-99000-201600010010084&ProgramID=609006450&ParentNodeID=-99&assertID=2200179337&client_ip=61.233.47.138&SecurityKey=20261228190816&promotionId=&mvid=2200179337&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=1bf5a2800e3ebeb33e3fa7d5ba0220ab&ddCalcu=b1abv0fa25y2aa02a8b050de73aefb3eeb33&sv=10004&ct=android
+CGTN法语,http://gslbmgsplive.miguvideo.com/envivo_v/2018/SD/cctv/fayu/1000/index.m3u8?msisdn=25786a53436e4008999e8676d5eecc51&mdspid=&spid=699004&netType=0&sid=2200179324&pid=2028597139&timestamp=20261228190817&Channel_ID=0116_2600034600-99000-201600010010051&ProgramID=609006476&ParentNodeID=-99&assertID=2200179324&client_ip=222.87.138.18&SecurityKey=20261228190817&promotionId=&mvid=2200179324&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=346899ed329da9f0b734211e85d357c9&ddCalcu=93c4v76a58y39ad95e8de312192d4a397fb0&sv=10004&ct=android
+CGTN俄语,http://gslbmgsplive.miguvideo.com/envivo_v/2018/SD/cctv/eyu/1000/index.m3u8?msisdn=25786a53436e4008999e8676d5eecc51&mdspid=&spid=699004&netType=0&sid=2200179332&pid=2028597139&timestamp=20261228190818&Channel_ID=0116_2600034600-99000-201600010010097&ProgramID=609006446&ParentNodeID=-99&assertID=2200179332&client_ip=123.235.153.133&SecurityKey=20261228190818&promotionId=&mvid=2200179332&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=c8bea8ea11285b5f1f689bad7b5a4e77&ddCalcu=7c78veba4eyaaa58be7ad1a1b298856bf51f&sv=10004&ct=android
+老故事,http://gslbmgsplive.miguvideo.com/migu/kailu/cctvlaogushi/50/20231109/index.m3u8?msisdn=7116f8550d95f1f46ad6217545c5e681&mdspid=&spid=699004&netType=0&sid=5910022002&pid=2028597139&timestamp=20261228190818&Channel_ID=0116_2600034600-99000-201600010010034&ProgramID=884121956&ParentNodeID=-99&assertID=5910022002&client_ip=58.53.226.104&SecurityKey=20261228190818&promotionId=&mvid=5900006372&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=1900fa41686ccc6dde183b5976232620&ddCalcu=0129v60a20l3fa2a64719658b63c8c1ce6dd&sv=10004&ct=android
+发现之旅,http://gslbmgsplive.miguvideo.com/wd_r3/cnr/faxianzhilv/2000/index.m3u8?msisdn=6f905e083180f0ef482c29c1e6dd7100&mdspid=&spid=699004&netType=0&sid=5500212893&pid=2028597139&timestamp=20261228190819&Channel_ID=0116_2600034600-99000-201600010010080&ProgramID=624878970&ParentNodeID=-99&assertID=5500212893&client_ip=139.215.23.156&SecurityKey=20261228190819&promotionId=&mvid=5100001701&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=039e46968858754546a25bc28357f1de&ddCalcu=e0d3v19afel74a56398628c8b55827a56445&sv=10004&ct=android
+中学生,http://zb.33191.com/mgzby.php?id=708869532
+CGTN2,http://gslbmgsplive.miguvideo.com/envivo_x/2018/SD/cctvnews/1000/index.m3u8?msisdn=3ca3e04adfcfd87b12c9dc21bd39afe0&mdspid=&spid=699004&netType=0&sid=2202196407&pid=2028597139&timestamp=20261228190820&Channel_ID=0116_2600034600-99000-201600010010009&ProgramID=609017205&ParentNodeID=-99&assertID=2202196407&client_ip=139.196.97.61&SecurityKey=20261228190820&promotionId=&mvid=2202196407&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=0d34efa340a5c5b3f9fbf702f56aad87&ddCalcu=708dvd3aa4aaea6f5af324007af5bcf59bf3&sv=10004&ct=android
 
+📡卫视频道,#genre#
+东方卫视,http://gslbmgsplive.miguvideo.com/wd_r4/dfl/dongfangwshd/1200/index.m3u8?msisdn=b8a18972a71ace9059b1ac0fd266ae52&mdspid=&spid=600697&netType=0&sid=5910022185&pid=2028597139&timestamp=20261228190821&Channel_ID=0116_2600034600-99000-201600010010017&ProgramID=651632648&ParentNodeID=-99&assertID=5910022185&client_ip=171.10.161.10&SecurityKey=20261228190821&promotionId=&mvid=5100043384&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=eb38a33529084d2968a8bfcd47ed22e4&ddCalcu=4eebv23a28wdaae37345d2c9f0b884ad8269&sv=10004&ct=android
+江苏卫视,http://gslbmgsplive.miguvideo.com/wd_r2/cctv/jiangsuhd/1200/index.m3u8?msisdn=b8a18972a71ace9059b1ac0fd266ae52&mdspid=&spid=699067&netType=0&sid=5500199408&pid=2028597139&timestamp=20261228190822&Channel_ID=0116_2600034600-99000-201600010010066&ProgramID=623899368&ParentNodeID=-99&assertID=5500199408&client_ip=139.209.207.95&SecurityKey=20261228190822&promotionId=&mvid=5100156802&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=ba7bb75186fdc49a050b68f2bf75fa06&ddCalcu=6b0ava7afbb5ba77f5b128f68f6dbc04590a&sv=10004&ct=android
+广东卫视,http://gslbmgsplive.miguvideo.com/ws_w/2018/gdws/gdws2000/2000/index.m3u8?msisdn=df60ccdc1f2274ff2172729a24607065&mdspid=&spid=699054&netType=0&sid=2202428795&pid=2028597139&timestamp=20261228190822&Channel_ID=0116_2600034600-99000-201600010010005&ProgramID=608831231&ParentNodeID=-99&assertID=2202428795&client_ip=123.232.122.190&SecurityKey=20261228190822&promotionId=&mvid=2202428795&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=139e9338d24b32f94d50dbcfcec10f98&ddCalcu=8193vf9a0ea19ac3e3c8fdc2b4db0352df49&sv=10004&ct=android
+江西卫视,http://gslbmgsplive.miguvideo.com/migu/kailu/jxwshd/51/20190820/index.m3u8?msisdn=35585e245bd6d292eccff18f56f3d9af&mdspid=&spid=600633&netType=0&sid=5910021492&pid=2028597139&timestamp=20261228190823&Channel_ID=0116_2600034600-99000-201600010010027&ProgramID=783847495&ParentNodeID=-99&assertID=5910021492&client_ip=210.44.180.32&SecurityKey=20261228190823&promotionId=&mvid=5900004351&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=3a899e0e6af52225ca8122c7bd803ff2&ddCalcu=23favf8a39y09a8ed0be76ca2f251282a2c5&sv=10004&ct=android
+河南卫视,http://gslbmgsplive.miguvideo.com/wd-henanwssd-600/index.m3u8?msisdn=35585e245bd6d292eccff18f56f3d9af&mdspid=&spid=600633&netType=0&sid=5910021585&pid=2028597139&timestamp=20261228190824&Channel_ID=0116_2600034600-99000-201600010010031&ProgramID=790187291&ParentNodeID=-99&assertID=5910021585&client_ip=139.206.16.243&SecurityKey=20261228190824&promotionId=&mvid=5900005706&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=e843e72987f885ba522089b541f03f18&ddCalcu=8e18vf4a33a0eaf7124958b79f8808252b5a&sv=10004&ct=android
+陕西卫视,http://gslbmgsplive.miguvideo.com/migu/kailu/shan3xiws/51/20220809/index.m3u8?msisdn=a077e495f07979bfee9191ca9d56af2b&mdspid=&spid=600633&netType=0&sid=5910020475&pid=2028597139&timestamp=20261228190824&Channel_ID=0116_2600034600-99000-201600010010034&ProgramID=738910838&ParentNodeID=-99&assertID=5910020475&client_ip=116.13.41.111&SecurityKey=20261228190824&promotionId=&mvid=5900004331&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=30095348bb9fb1fac0ae1cd2e07464b6&ddCalcu=63b0v40a69k45a7304e82bdbc91feba10fca&sv=10004&ct=android
+大湾区卫视,http://gslbmgsplive.miguvideo.com/wd_r3/2018/nfmedia/nfws/1000/index.m3u8?msisdn=e77dc25ebd18f3c139ee7b200a2170e1&mdspid=&spid=699054&netType=0&sid=2200322852&pid=2028597139&timestamp=20261228190825&Channel_ID=0116_2600034600-99000-201600010010079&ProgramID=608917627&ParentNodeID=-99&assertID=2200322852&client_ip=121.76.225.221&SecurityKey=20261228190825&promotionId=&mvid=2200322852&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=a9e485546ff97cd852a156871b7a2081&ddCalcu=1a89v0ea24wa8a75b514768f6f5917ac2d58&sv=10004&ct=android
+湖北卫视,http://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/hubeiwshd/2000/index.m3u8?msisdn=e77dc25ebd18f3c139ee7b200a2170e1&mdspid=&spid=600633&netType=0&sid=5910022163&pid=2028597139&timestamp=20261228190826&Channel_ID=0116_2600034600-99000-201600010010016&ProgramID=947472496&ParentNodeID=-99&assertID=5910022163&client_ip=210.42.149.236&SecurityKey=20261228190826&promotionId=&mvid=5900004355&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=1e73908d7e6f5bbb663993f201aaf569&ddCalcu=916ev57af3ya9aa0180d27fe369f953b6b6b&sv=10004&ct=android
+吉林卫视,http://gslbmgsplive.miguvideo.com/envivo_v/2018/SD/jilin/1000/index.m3u8?msisdn=94168f4527fbb590fe7e93dea53aa8d0&mdspid=&spid=600633&netType=0&sid=5910022164&pid=2028597139&timestamp=20261228190827&Channel_ID=0116_2600034600-99000-201600010010007&ProgramID=947472500&ParentNodeID=-99&assertID=5910022164&client_ip=59.151.12.62&SecurityKey=20261228190827&promotionId=&mvid=5900004357&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=ae09222ef272934c4fa7a1f586b88186&ddCalcu=6a8ev10a89z82ab2628e5ff217a279a3f44c&sv=10004&ct=android
+青海卫视,http://gslbmgsplive.miguvideo.com/envivo_w/2018/SD/qinghai/1000/index.m3u8?msisdn=16582b4a192c17e997126fe8cc7c66b2&mdspid=&spid=600633&netType=0&sid=5910022166&pid=2028597139&timestamp=20261228190827&Channel_ID=0116_2600034600-99000-201600010010016&ProgramID=947472506&ParentNodeID=-99&assertID=5910022166&client_ip=139.209.214.61&SecurityKey=20261228190827&promotionId=&mvid=5900004353&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=0bb59f83b84e7bd0ecf08271fd633867&ddCalcu=706bv8ba35z39a6fd8f31b78248e07fbcde0&sv=10004&ct=android
+东南卫视,http://gslbmgsplive.miguvideo.com/migu/kailu/dongnanws/51/20230724/index.m3u8?msisdn=08f5632ef393b3858cd7486cd6ecf2e2&mdspid=&spid=600717&netType=0&sid=5910022182&pid=2028597139&timestamp=20261228190828&Channel_ID=0116_2600034600-99000-201600010010050&ProgramID=849116810&ParentNodeID=-99&assertID=5910022182&client_ip=123.235.213.107&SecurityKey=20261228190828&promotionId=&mvid=5900006229&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=b78f5c5653a28f4cfd8bcb6b6f759e30&ddCalcu=0b37ve8a9fk55a7cf566b563bac2b88fd4fc&sv=10004&ct=android
+海南卫视,http://gslbmgsplive.miguvideo.com/envivo_x/SD/lvyou/711/index.m3u8?msisdn=08f5632ef393b3858cd7486cd6ecf2e2&mdspid=&spid=600633&netType=0&sid=5910022165&pid=2028597139&timestamp=20261228190829&Channel_ID=0116_2600034600-99000-201600010010087&ProgramID=947472502&ParentNodeID=-99&assertID=5910022165&client_ip=210.27.86.168&SecurityKey=20261228190829&promotionId=&mvid=5900004359&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=a7ba75b32e32858d1a75e3f386cadc56&ddCalcu=6a57vcbadaza7ac56b8332fe33e25875a81d&sv=10004&ct=android
+海峡卫视,http://zb.33191.com/mgzby.php?id=849119120
+农林卫视,http://gslbmgsplive.miguvideo.com/migu/kailu/zgnlws/51/20250804/index.m3u8?msisdn=4c575e865ebf0971563933d89695eac6&mdspid=&spid=600572&netType=0&sid=5910022186&pid=2028597139&timestamp=20261228190830&Channel_ID=0116_2600034600-99000-201600010010022&ProgramID=956904896&ParentNodeID=-99&assertID=5910022186&client_ip=58.54.15.141&SecurityKey=20261228190830&promotionId=&mvid=5900006709&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=5f8c0a3fab40ff3e5f4baf63ca9df4fa&ddCalcu=a5ffv48afckd0a9aa3cf3a6bf4a0bf4ff35e&sv=10004&ct=android
+兵团卫视,http://gslbmgsplive.miguvideo.com/migu/kailu/btws/51/20250804/index.m3u8?msisdn=5d6c853b641d5e9480aed024b12c29be&mdspid=&spid=600697&netType=0&sid=5910022192&pid=2028597139&timestamp=20261228190830&Channel_ID=0116_2600034600-99000-201600010010090&ProgramID=956923145&ParentNodeID=-99&assertID=5910022192&client_ip=121.77.28.136&SecurityKey=20261228190830&promotionId=&mvid=5900006716&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=dce386de4e51e706f47692cbf52b8fd4&ddCalcu=4ddcvfea83db8a265dfeb4ce25916e7740f6&sv=10004&ct=android
 
-</head>
-<body>
+体育,#genre#
+四海钓鱼,http://gslbmgsplive.miguvideo.com/wd_r4/peoplecn/shdiaoyu/1200/index.m3u8?msisdn=ee9566fed499e27b73931c2c28804155&mdspid=&spid=600697&netType=0&sid=5910022184&pid=2028597139&timestamp=20261228190831&Channel_ID=0116_2600034600-99000-201600010010057&ProgramID=637444975&ParentNodeID=-99&assertID=5910022184&client_ip=118.124.149.17&SecurityKey=20261228190831&promotionId=&mvid=5100132656&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=f3c1ec1f9da15606446b325239930605&ddCalcu=5f03v6ca01l3ea9c913f295d2a31b5664046&sv=10004&ct=android
+武术世界,http://gslbmgsplive.miguvideo.com/migu/kailu/wssj/51/20250915/index.m3u8?msisdn=ee9566fed499e27b73931c2c28804155&mdspid=&spid=600697&netType=0&sid=5910022201&pid=2028597139&timestamp=20261228190832&Channel_ID=0116_2600034600-99000-201600010010020&ProgramID=958475359&ParentNodeID=-99&assertID=5910022201&client_ip=61.235.106.69&SecurityKey=20261228190832&promotionId=&mvid=5900006724&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=e03a9e26757d598f18b35fb92ae48828&ddCalcu=8e20v83a8ab49aeea22697b5f75d35b9881f&sv=10004&ct=android
+CCTV5+体育赛事,http://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv5plusnew/1200/index.m3u8?msisdn=392f7566857b61960472d9a02a37708a&mdspid=&spid=699004&netType=0&sid=5500516288&pid=2028597139&timestamp=20261228190832&Channel_ID=0116_2600034600-99000-201600010010099&ProgramID=641886773&ParentNodeID=-99&assertID=5500516288&client_ip=210.28.125.150&SecurityKey=20261228190832&promotionId=&mvid=5102048803&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=81f5c7c0d7d8d7421717b4dae5cd98c7&ddCalcu=78c1v8fa95xdcac75ce0add74db87d177412&sv=10004&ct=android
+赛事最经典,http://gslbmgsplive.miguvideo.com/migu/kailu/saishijingdian/51/20250514/index.m3u8?msisdn=53f9667cd8c87835782023ca11686b97&mdspid=&spid=699004&netType=0&sid=5500592947&pid=2028597139&timestamp=20261228190833&Channel_ID=0116_2600034600-99000-201600010010031&ProgramID=646596895&ParentNodeID=-99&assertID=5500592947&client_ip=210.25.251.222&SecurityKey=20261228190833&promotionId=&mvid=5101034296&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=be766ce26ee96adcfb9661b779882ded&ddCalcu=dbeevd7a26k86a8c9e7276be1e69669abdfc&sv=10004&ct=android
+CCTV5体育,http://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv5hdnew/1200/index.m3u8?msisdn=53f9667cd8c87835782023ca11686b97&mdspid=&spid=699004&netType=0&sid=5500516171&pid=2028597139&timestamp=20261228190834&Channel_ID=0116_2600034600-99000-201600010010078&ProgramID=641886683&ParentNodeID=-99&assertID=5500516171&client_ip=210.26.69.107&SecurityKey=20261228190834&promotionId=&mvid=5102048712&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=fd9ddb872edcda48121b4bca6a3c2dfe&ddCalcu=effdvd9a2dwcda3ba867a2cebd4cbd1a2418&sv=10004&ct=android
+24小时城市联赛轮播台,http://gslbmgsplive.miguvideo.com/migu/lunbo/ouzhoubei/51/20240603/index.m3u8?msisdn=f211917f35d10c0232213eae79a1f88e&mdspid=&spid=800033&netType=0&sid=5910022136&pid=2028597139&timestamp=20261228190834&Channel_ID=0116_2600034600-99000-201600010010034&ProgramID=915512915&ParentNodeID=-99&assertID=5910022136&client_ip=59.151.37.43&SecurityKey=20261228190834&promotionId=&mvid=5900006618&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=8adec70b9a629960083624743b83f1d8&ddCalcu=88dav1dafel3ca87b03b497a462269398600&sv=10004&ct=android
 
-    <div class="head">
-        <div class="container nav-box">
-            <div class="logo">
-                <a href="http://www.laoxuehost.com">
-                    <img src="static/picture/logo.png" alt="老薛主机">
-                </a>
-            </div>
-			<div class="mnav">
-				<span></span>
-				<span></span>
-				<span></span>
-			</div>
-            <div class="nav">
-                <ul>
-					<li><a href="javascript:;" class="dropdown" data-id="dropdown-host">虚拟主机<i class="fa fa-angle-down"></i></a></li>
-                    <li><a href="https://www.laoxuehost.com/domain">域名注册</a></li>
-					<li><a href="https://www.laoxuehost.com/vps">VPS主机</a></li>
-                    <li><a href="https://www.laoxuehost.com/servers">服务器</a></li>
-                    <li><a href="javascript:;" class="dropdown" data-id="dropdown-about">关于我们<i class="fa fa-angle-down"></i></a></li>
-                    <li class="c"></li>
-                </ul>
-            </div>
-            <div class="user">
-                <a href="https://my.laoxuehost.com" class="r"><span>会员</span>登录</a>
-                <a href="https://my.laoxuehost.com/register.php" class="l">注册</a>
-            </div>
-            <hr class="c">
-        </div>
-        <div class="c"></div>
-    </div>
-	
-    <div class="dropdown-box">
-        <div class="dropdown-nav dropdown-about">
-            <div class="container">
-				<ul>
-					<li><a class="aboutlink" href="https://www.laoxuehost.com/about"><span>关于我们</span></a></li>
-					<li><a class="bloglink" href="https://www.laoxuehost.com/category/blog"><span>官方博客</span></a></li>
-					<li><a class="datalink" href="https://www.laoxuehost.com/datacenter"><span>机房介绍</span></a></li>
-					<li><a class="speciallink" href="https://www.laoxuehost.com/special"><span>优惠促销</span></a></li>
-					<li><a class="affiliatelink" href="https://www.laoxuehost.com/agent"><span>代理加盟</span></a></li>
-					<li><a class="contactlink" href="https://www.laoxuehost.com/contact"><span>联系我们</span></a></li>
-				</ul>
-            </div>
-        </div>
-		
-        <div class="dropdown-nav dropdown-host">
-            <div class="container">
-				<ul>
-					<li><a class="hostlink" href="https://www.laoxuehost.com/hosting"><span>海外主机</span></a></li>
-					<li><a class="diylink" href="https://www.laoxuehost.com/diy-hosting"><span>弹性主机</span></a></li>
-					<li><a class="cnhostlink" href="https://www.laoxuehost.com/cnhost"><span>国内主机</span></a></li>
-					<li><a class="taokelink" href="https://www.laoxuehost.com/taoke"><span>淘客主机</span></a></li>
-					<li><a class="movielink" href="https://www.laoxuehost.com/movie"><span>影视主机</span></a></li>
-									</ul>
-            </div>
-        </div>
-		    </div>
-	
+影视,#genre#
+CCTV8电视剧,http://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/cctv8hd/2000/index.m3u8?msisdn=4a9eec88ca05788f4995be334ee2a299&mdspid=&spid=699004&netType=0&sid=5500212868&pid=2028597139&timestamp=20261228190835&Channel_ID=0116_2600034600-99000-201600010010025&ProgramID=624878356&ParentNodeID=-99&assertID=5500212868&client_ip=222.25.160.184&SecurityKey=20261228190835&promotionId=&mvid=5100001695&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=f4c0a12b56a7dc3037f6c6c9cffde296&ddCalcu=6f94v2cae0bdaaf1f2cb95c66ac76dfc7330&sv=10004&ct=android
+CCTV6电影,http://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/cctv6hd/2000/index.m3u8?msisdn=4a9eec88ca05788f4995be334ee2a299&mdspid=&spid=699004&netType=0&sid=5500212872&pid=2028597139&timestamp=20261228190836&Channel_ID=0116_2600034600-99000-201600010010059&ProgramID=624878396&ParentNodeID=-99&assertID=5500212872&client_ip=59.151.61.76&SecurityKey=20261228190836&promotionId=&mvid=5100001694&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=ef04ef81f1be28c114b791e3c456a0fb&ddCalcu=beffv00aa4b6ea5f48c13fe11b9e72b84c11&sv=10004&ct=android
+CHC动作电影,http://zb.33191.com/mgzby.php?id=644368714
+CCTV1综合,http://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv1hd/1200/index.m3u8?msisdn=3f0b0be773c52cb4a490259a6aac2de3&mdspid=&spid=699004&netType=0&sid=2201057821&pid=2028597139&timestamp=20261228190837&Channel_ID=0116_2600034600-99000-201600010010044&ProgramID=608807420&ParentNodeID=-99&assertID=2201057821&client_ip=58.52.149.158&SecurityKey=20261228190837&promotionId=&mvid=2201057821&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=fab46391c84328338ab9e3ca83e04249&ddCalcu=9f4av2ba44y06ae33981acc834e392b8a383&sv=10004&ct=android
+新片放映厅,http://gslbmgsplive.miguvideo.com/wd-virtuallive5100030975-150/index.m3u8?msisdn=3f0b0be773c52cb4a490259a6aac2de3&mdspid=&spid=800033&netType=0&sid=5500035175&pid=2028597139&timestamp=20261228190838&Channel_ID=0116_2600034600-99000-201600010010058&ProgramID=619495952&ParentNodeID=-99&assertID=5500035175&client_ip=116.13.83.145&SecurityKey=20261228190838&promotionId=&mvid=5100030975&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=5d2add791e4b8f67c3043094bc9c9862&ddCalcu=256dv82a9alcda9dc7b9419e043b480f36c7&sv=10004&ct=android
+江苏卫视,http://gslbmgsplive.miguvideo.com/wd_r2/cctv/jiangsuhd/1200/index.m3u8?msisdn=41b121d6a8e95bcadea9091ce7f31c4c&mdspid=&spid=699067&netType=0&sid=5500199408&pid=2028597139&timestamp=20261228190838&Channel_ID=0116_2600034600-99000-201600010010079&ProgramID=623899368&ParentNodeID=-99&assertID=5500199408&client_ip=222.95.221.203&SecurityKey=20261228190838&promotionId=&mvid=5100156802&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=bb91e92b3d1016c0ae2aeb8e47eab033&ddCalcu=3b3bv09ab1baeae9724be38db1e0a126eca0&sv=10004&ct=android
+东方卫视,http://gslbmgsplive.miguvideo.com/wd_r4/dfl/dongfangwshd/1200/index.m3u8?msisdn=6acedcbb5a327b83d8ddfeea94c92bf4&mdspid=&spid=600697&netType=0&sid=5910022185&pid=2028597139&timestamp=20261228190839&Channel_ID=0116_2600034600-99000-201600010010080&ProgramID=651632648&ParentNodeID=-99&assertID=5910022185&client_ip=171.11.109.200&SecurityKey=20261228190839&promotionId=&mvid=5100043384&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=9de562bb7866681f4e93ec82c944e5cb&ddCalcu=b9cdv5eae5w46a429bcb2788c6e63698e14f&sv=10004&ct=android
+CHC影迷电影,http://gslbmgsplive.miguvideo.com/migu/kailu/chcymdy/51/20250415/index.m3u8?msisdn=6acedcbb5a327b83d8ddfeea94c92bf4&mdspid=&spid=699004&netType=0&sid=5910022176&pid=2028597139&timestamp=20261228190840&Channel_ID=0116_2600034600-99000-201600010010073&ProgramID=952383261&ParentNodeID=-99&assertID=5910022176&client_ip=61.234.184.191&SecurityKey=20261228190840&promotionId=&mvid=5900006704&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=6a01c538f4d5462654e238cde055af06&ddCalcu=660avf0aa1a5ca5503e8dfc48d3524e64256&sv=10004&ct=android
+CHC家庭影院,http://zb.33191.com/mgzby.php?id=644368373
 
-<div class="fullSlide">
-    <div class="bd">
-        <ul>				
-				<li style="background: url(static/images/banner-agent-2-1.png);">
-				<a href="https://www.laoxuehost.com/agent/"></a>            </li>
-            <li style="background: url(static/images/haoping-1.jpg);">
-				<a href="https://www.laoxuehost.com/haopinghuodong201905/"></a>            </li>
-           
-        </ul>
-    </div>
-    <a class="prev" href="javascript:void(0)"><i class="fa fa-angle-left"></i></a>
-    <a class="next" href="javascript:void(0)"><i class="fa fa-angle-right"></i></a>
-</div>
+少儿,#genre#
+优漫卡通频道,http://gslbmgsplive.miguvideo.com/wd_r2/jstv/ymkt/600/index.m3u8?msisdn=990b03e95ab7d0021022371b048e304a&mdspid=&spid=699067&netType=0&sid=5500260553&pid=2028597139&timestamp=20261228190841&Channel_ID=0116_2600034600-99000-201600010010083&ProgramID=626064703&ParentNodeID=-99&assertID=5500260553&client_ip=171.14.218.14&SecurityKey=20261228190841&promotionId=&mvid=5100186455&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=43b4d3f2dabe8f9bd2517dda313195f8&ddCalcu=84f3v5ba94x1da331f32addadb7e185f29db&sv=10004&ct=android
+江苏教育,http://gslbmgsplive.miguvideo.com/wd_r2/jstv/jsjiaoyu/600/index.m3u8?msisdn=990b03e95ab7d0021022371b048e304a&mdspid=&spid=699067&netType=0&sid=5500287493&pid=2028597139&timestamp=20261228190842&Channel_ID=0116_2600034600-99000-201600010010011&ProgramID=628008321&ParentNodeID=-99&assertID=5500287493&client_ip=222.67.0.105&SecurityKey=20261228190842&promotionId=&mvid=5101012819&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=75f8956ba7e42e0346944351ba9a0e6e&ddCalcu=e765vefa08ba9a95a6bb1a573e44429e6043&sv=10004&ct=android
+CCTV14少儿,http://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/cctv14hd/2000/index.m3u8?msisdn=a07d66ad58f909a45fd3187e6d4f8cd8&mdspid=&spid=699004&netType=0&sid=5500212875&pid=2028597139&timestamp=20261228190842&Channel_ID=0116_2600034600-99000-201600010010056&ProgramID=624878440&ParentNodeID=-99&assertID=5500212875&client_ip=139.205.147.105&SecurityKey=20261228190842&promotionId=&mvid=5100001697&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=cef10d476bca2ac017bbb7dfa6a7c456&ddCalcu=6c5ev4fac1y70aad64a7f6db7cbab2ba7c10&sv=10004&ct=android
+嘉佳卡通,http://gslbmgsplive.miguvideo.com/wd_r1/2018/nfmedia/jjkt/1000/index.m3u8?msisdn=caaaa0ce35cf420d4561f01c93b19945&mdspid=&spid=699054&netType=0&sid=2206172388&pid=2028597139&timestamp=20261228190843&Channel_ID=0116_2600034600-99000-201600010010053&ProgramID=614952364&ParentNodeID=-99&assertID=2206172388&client_ip=210.38.177.71&SecurityKey=20261228190843&promotionId=&mvid=2206172388&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=29aa3648a77302b4f978ba1690c1938a&ddCalcu=a289v3aa9ab13ac604986a17a7b380729bf4&sv=10004&ct=android
 
-<script type="text/javascript">
-    jQuery(".fullSlide").slide({ 
-        mainCell:".bd ul", 
-        effect:"leftLoop", 
-        vis:"auto", 
-        autoPlay:true, 
-        autoPage:true,
-		interTime:5000,		
-        trigger:"click" 
-    });
-	var fullSlideli = jQuery(".fullSlide li");
-	var liwidth = fullSlideli.width();
-	liheight = liwidth*0.25;
-	fullSlideli.height(liheight);
-	fullSlideli.parent().height(liheight);
-</script>
+新闻,#genre#
+CCTV2财经,http://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv2hd/1500/index.m3u8?msisdn=caaaa0ce35cf420d4561f01c93b19945&mdspid=&spid=699004&netType=0&sid=5500346945&pid=2028597139&timestamp=20261228190844&Channel_ID=0116_2600034600-99000-201600010010030&ProgramID=631780532&ParentNodeID=-99&assertID=5500346945&client_ip=61.235.159.175&SecurityKey=20261228190844&promotionId=&mvid=5101064231&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=ec65b7c4a6e17abb8a26eb27ab4f979f&ddCalcu=fe9cv76a95zfba47bca47a26bee1672aab8b&sv=10004&ct=android
+CCTV4中文国际,http://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv4hd/1500/index.m3u8?msisdn=9e395f861daf200f29b841eae23f13be&mdspid=&spid=699004&netType=0&sid=5500346947&pid=2028597139&timestamp=20261228190844&Channel_ID=0116_2600034600-99000-201600010010033&ProgramID=631780421&ParentNodeID=-99&assertID=5500346947&client_ip=59.151.60.255&SecurityKey=20261228190844&promotionId=&mvid=5101064235&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=a105d7bef134d3ff85104d73a66b9262&ddCalcu=2a61v20a95ybda676bae3f71d3440d135f8f&sv=10004&ct=android
+CCTV1综合,http://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv1hd/1200/index.m3u8?msisdn=b053fd05bd9482001bc4825c080a7683&mdspid=&spid=699004&netType=0&sid=2201057821&pid=2028597139&timestamp=20261228190845&Channel_ID=0116_2600034600-99000-201600010010022&ProgramID=608807420&ParentNodeID=-99&assertID=2201057821&client_ip=36.62.106.50&SecurityKey=20261228190845&promotionId=&mvid=2201057821&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=419301e4b7fd7ed33f4cd8010dd5580b&ddCalcu=b401v89a53y50ad1de041b078fddc74efd33&sv=10004&ct=android
+CGTN法语,http://gslbmgsplive.miguvideo.com/envivo_v/2018/SD/cctv/fayu/1000/index.m3u8?msisdn=b053fd05bd9482001bc4825c080a7683&mdspid=&spid=699004&netType=0&sid=2200179324&pid=2028597139&timestamp=20261228190846&Channel_ID=0116_2600034600-99000-201600010010001&ProgramID=609006476&ParentNodeID=-99&assertID=2200179324&client_ip=182.84.15.110&SecurityKey=20261228190846&promotionId=&mvid=2200179324&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=8afe5b86517894e566f024d663b9f23c&ddCalcu=c83av2fafey95abb386665d1472809f46e65&sv=10004&ct=android
+CCTV13新闻,http://gslbmgsplive.miguvideo.com/envivo_x/2018/SD/cctv13/2000/index.m3u8?msisdn=ee34a192ac81b0be26a3da99b21c06e4&mdspid=&spid=699004&netType=0&sid=2202208864&pid=2028597139&timestamp=20261228190846&Channel_ID=0116_2600034600-99000-201600010010093&ProgramID=608807423&ParentNodeID=-99&assertID=2202208864&client_ip=121.77.17.103&SecurityKey=20261228190846&promotionId=&mvid=2202208864&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=cdcf2ec91e099a7967bac82f39bc1b17&ddCalcu=7c1dvbca1fyc2abe9c39f12e80c9a9ba7769&sv=10004&ct=android
+CGTN俄语,http://gslbmgsplive.miguvideo.com/envivo_v/2018/SD/cctv/eyu/1000/index.m3u8?msisdn=d48b4d52d6976de4a63493cb0b173b13&mdspid=&spid=699004&netType=0&sid=2200179332&pid=2028597139&timestamp=20261228190847&Channel_ID=0116_2600034600-99000-201600010010053&ProgramID=609006446&ParentNodeID=-99&assertID=2200179332&client_ip=58.60.189.201&SecurityKey=20261228190847&promotionId=&mvid=2200179332&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=9acc51dfc9beed99127a754a209c82a7&ddCalcu=79aav2ca8cyc5a910d2fac495b7eae7d2919&sv=10004&ct=android
+CGTN阿拉伯语,http://gslbmgsplive.miguvideo.com/envivo_v/SD/cctv/alabo/1000/index.m3u8?msisdn=d48b4d52d6976de4a63493cb0b173b13&mdspid=&spid=699004&netType=0&sid=2200179303&pid=2028597139&timestamp=20261228190848&Channel_ID=0116_2600034600-99000-201600010010005&ProgramID=609154345&ParentNodeID=-99&assertID=2200179303&client_ip=182.86.87.38&SecurityKey=20261228190848&promotionId=&mvid=2200179303&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=8b4ce9c877d9f28c6faf6da1a39b3627&ddCalcu=782bv64a3cbbea993ca817a7dd69ffa2f86c&sv=10004&ct=android
+上视新闻综合,http://gslbmgsplive.miguvideo.com/wd_r4/dfl/xinwenzonghehd/1200/index.m3u8?msisdn=72e4a35aa18dcaaffa6ea8131024eac0&mdspid=&spid=600697&netType=0&sid=5910022325&pid=2028597139&timestamp=20261228190848&Channel_ID=0116_2600034600-99000-201600010010088&ProgramID=651632657&ParentNodeID=-99&assertID=5910022325&client_ip=61.236.142.13&SecurityKey=20261228190848&promotionId=&mvid=5100001716&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=a08de767ebb88ec20dddd88caa2ebc90&ddCalcu=0a90vc8abdweea27a6a7ce8b8bd8d8dedc02&sv=10004&ct=android
+CGTN西班牙语,http://gslbmgsplive.miguvideo.com/envivo_v/2018/SD/cctv/xibanya/1000/index.m3u8?msisdn=10f3d2858c7b5401dd9b058c5f194957&mdspid=&spid=699004&netType=0&sid=2200179337&pid=2028597139&timestamp=20261228190849&Channel_ID=0116_2600034600-99000-201600010010088&ProgramID=609006450&ParentNodeID=-99&assertID=2200179337&client_ip=139.209.186.156&SecurityKey=20261228190849&promotionId=&mvid=2200179337&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=34300fd1e3fadeacc4d22f0f40b12b07&ddCalcu=7304vb3a20y10abf0d41fe03ff2a2dde4acc&sv=10004&ct=android
+淮安新闻综合,http://gslbmgsplive.miguvideo.com/wd_r2/jstv/haxinwenzonghe/600/index.m3u8?msisdn=10f3d2858c7b5401dd9b058c5f194957&mdspid=&spid=699067&netType=0&sid=5500469363&pid=2028597139&timestamp=20261228190850&Channel_ID=0116_2600034600-99000-201600010010037&ProgramID=639731826&ParentNodeID=-99&assertID=5500469363&client_ip=59.151.59.120&SecurityKey=20261228190850&promotionId=&mvid=5102012618&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=1c1515fe6879f34e1bd1f499605973aa&ddCalcu=a1acv31a75k91a550f6e969847f91fd3b41e&sv=10004&ct=android
+宿迁新闻综合,http://gslbmgsplive.miguvideo.com/wd_r2/jstv/sqxinwenzonghe/600/index.m3u8?msisdn=9e756db1d6980631889287bb9e35e627&mdspid=&spid=699067&netType=0&sid=5500469357&pid=2028597139&timestamp=20261228190850&Channel_ID=0116_2600034600-99000-201600010010037&ProgramID=639731832&ParentNodeID=-99&assertID=5500469357&client_ip=121.76.99.6&SecurityKey=20261228190850&promotionId=&mvid=5102012616&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=f372f27a59e6652db8139651e5d2b375&ddCalcu=5f73v37ab2k2fad257ea15596e96361582bd&sv=10004&ct=android
+徐州新闻综合,http://gslbmgsplive.miguvideo.com/wd_r2/jstv/xzxinwenzonghe/600/index.m3u8?msisdn=91405a0351bf0c2796e0eb52fbbbf455&mdspid=&spid=699067&netType=0&sid=5500469368&pid=2028597139&timestamp=20261228190851&Channel_ID=0116_2600034600-99000-201600010010018&ProgramID=639731747&ParentNodeID=-99&assertID=5500469368&client_ip=139.200.15.12&SecurityKey=20261228190851&promotionId=&mvid=5102012620&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=551a90ea0a5a6c3bd34fb96b1de32337&ddCalcu=7535v31a2ax39ae0de1ab06a95baf64c33db&sv=10004&ct=android
+盐城新闻综合,http://gslbmgsplive.miguvideo.com/migu/kailu/ycxwzh/51/20250604/index.m3u8?msisdn=91405a0351bf0c2796e0eb52fbbbf455&mdspid=&spid=699067&netType=0&sid=5500469360&pid=2028597139&timestamp=20261228190852&Channel_ID=0116_2600034600-99000-201600010010063&ProgramID=639731825&ParentNodeID=-99&assertID=5500469360&client_ip=58.41.244.70&SecurityKey=20261228190852&promotionId=&mvid=5102012617&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=a5f5489aa58abd8ac817252ccc5dbd31&ddCalcu=1a35vdfab5kd4a58c9caca25582a7b1d88ca&sv=10004&ct=android
+宜兴新闻综合,http://gslbmgsplive.miguvideo.com/migu/kailu/yxxwzh/51/20250604/index.m3u8?msisdn=c72c7a460d883eb78f1cf43def359a8f&mdspid=&spid=699067&netType=0&sid=5910022179&pid=2028597139&timestamp=20261228190852&Channel_ID=0116_2600034600-99000-201600010010016&ProgramID=955227996&ParentNodeID=-99&assertID=5910022179&client_ip=118.120.217.35&SecurityKey=20261228190852&promotionId=&mvid=5900006707&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=4aa0230e2ec927128002790d71a1f130&ddCalcu=043av1aaf0l12aa3107ed20e9c7922070182&sv=10004&ct=android
+南通新闻综合,http://gslbmgsplive.miguvideo.com/migu/kailu/ntxwzh/51/20250604/index.m3u8?msisdn=f445ed5dc5ed125062a4dd7fcf5c7293&mdspid=&spid=699067&netType=0&sid=5910022178&pid=2028597139&timestamp=20261228190853&Channel_ID=0116_2600034600-99000-201600010010019&ProgramID=955227985&ParentNodeID=-99&assertID=5910022178&client_ip=123.232.192.31&SecurityKey=20261228190853&promotionId=&mvid=5900006706&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=02793d52f8ebf46d20957a820d72dbab&ddCalcu=b0a2vb7ad9l23a7dd5022f88ae7b5f94062d&sv=10004&ct=android
+陕西新闻资讯频道,http://gslbmgsplive.miguvideo.com/migu/kailu/sxxwzx/51/20250804/index.m3u8?msisdn=f445ed5dc5ed125062a4dd7fcf5c7293&mdspid=&spid=600572&netType=0&sid=5910022187&pid=2028597139&timestamp=20261228190854&Channel_ID=0116_2600034600-99000-201600010010086&ProgramID=956909289&ParentNodeID=-99&assertID=5910022187&client_ip=59.151.30.194&SecurityKey=20261228190854&promotionId=&mvid=5900006710&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=06c28bd98b9cff6937c202cc84b9aede&ddCalcu=e0d6vecaa2a98abb4d89c8cb290c2fcf7639&sv=10004&ct=android
+溧水新闻综合,http://gslbmgsplive.miguvideo.com/migu/kailu/wxxwzh/51/20250604/index.m3u8?msisdn=da94bd9e3d1829f26b066d1fc2a3095d&mdspid=&spid=699067&netType=0&sid=5500469349&pid=2028597139&timestamp=20261228190854&Channel_ID=0116_2600034600-99000-201600010010034&ProgramID=639737327&ParentNodeID=-99&assertID=5500469349&client_ip=121.76.138.247&SecurityKey=20261228190854&promotionId=&mvid=5102012612&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=a6dd8279f88edde0348368a3967e8830&ddCalcu=0a36v8da8dbe8a7267993fa8886e3d8d4e30&sv=10004&ct=android
 
+教育,#genre#
+CETV1,http://gslbmgsplive.miguvideo.com/migu/kailu/cetv1/51/20240709/index.m3u8?msisdn=ad15bbbc94738804521f562a18d7629c&mdspid=&spid=699004&netType=0&sid=5910022150&pid=2028597139&timestamp=20261228190855&Channel_ID=0116_2600034600-99000-201600010010093&ProgramID=923287154&ParentNodeID=-99&assertID=5910022150&client_ip=121.77.227.165&SecurityKey=20261228190855&promotionId=&mvid=5900006636&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=7580ae566adb8e15eda309de7a3c63f2&ddCalcu=27f5v38a60dcaa3ea576e6da9d0b38aed1e5&sv=10004&ct=android
+CETV2,http://gslbmgsplive.miguvideo.com/migu/kailu/cetv2/51/20240709/index.m3u8?msisdn=ad15bbbc94738804521f562a18d7629c&mdspid=&spid=699004&netType=0&sid=5910022152&pid=2028597139&timestamp=20261228190856&Channel_ID=0116_2600034600-99000-201600010010005&ProgramID=923287211&ParentNodeID=-99&assertID=5910022152&client_ip=106.82.128.68&SecurityKey=20261228190856&promotionId=&mvid=5900006638&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=1b2ef16daee92e4a5849341f3851e2de&ddCalcu=e1dbv22aeea1fa51863dfa1e4e39924e845a&sv=10004&ct=android
+山东教育,http://gslbmgsplive.miguvideo.com/migu/kailu/sdjyws/51/20250915/index.m3u8?msisdn=c51607f357c7f9cb15d1a664c8156850&mdspid=&spid=600697&netType=0&sid=5910022199&pid=2028597139&timestamp=20261228190856&Channel_ID=0116_2600034600-99000-201600010010036&ProgramID=609154353&ParentNodeID=-99&assertID=5910022199&client_ip=118.118.101.142&SecurityKey=20261228190856&promotionId=&mvid=2200208305&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=6fa44a1203f81d6c64df208ee444e1a1&ddCalcu=16afv1aae4b44a4a41e2e0830f28f1dd466c&sv=10004&ct=android
+江苏教育,http://gslbmgsplive.miguvideo.com/wd_r2/jstv/jsjiaoyu/600/index.m3u8?msisdn=7c9b599ca5305431082de19e5c71cd4b&mdspid=&spid=699067&netType=0&sid=5500287493&pid=2028597139&timestamp=20261228190857&Channel_ID=0116_2600034600-99000-201600010010003&ProgramID=628008321&ParentNodeID=-99&assertID=5500287493&client_ip=116.13.58.216&SecurityKey=20261228190857&promotionId=&mvid=5101012819&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=2d44669dbb6b662b7a378f68b8d8a50b&ddCalcu=b20dv54aa4b86ad689bd8b6bf68b7636a27b&sv=10004&ct=android
+CETV4,http://gslbmgsplive.miguvideo.com/migu/kailu/cetv4/51/20240709/index.m3u8?msisdn=7c9b599ca5305431082de19e5c71cd4b&mdspid=&spid=699004&netType=0&sid=5910022154&pid=2028597139&timestamp=20261228190858&Channel_ID=0116_2600034600-99000-201600010010006&ProgramID=923287339&ParentNodeID=-99&assertID=5910022154&client_ip=121.76.81.202&SecurityKey=20261228190858&promotionId=&mvid=5900006640&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=a0976201f8f1614742eafaec73433f11&ddCalcu=1a10vf9a37b36a423071cfe8aff1a6e12447&sv=10004&ct=android
 
-<div class="notice">
-    <div class="container">
-        <div class="evaluate-loop">
-            <ul>
-                            <li>
-                    <div class="left">
-                        <p>过年期间购买的空间，也是我第一次建站。所以很小心，看了搜索了很久，综合了个方面的信息，觉得老薛主机很不错。不仅价格便宜，而且速度也不错。</p>
-                    </div>
-                    <div class="right">
-                        <span class="name">Qiang Wang</span>
-                        <span class="url"></span>
-                    </div>
-                    <hr class="c">
-                </li>
-                            <li>
-                    <div class="left">
-                        <p>贵公司的空间很稳定，服务很好，感谢贵司，我会一直支持，在这祝贵司2017做的更好，生意兴隆！</p>
-                    </div>
-                    <div class="right">
-                        <span class="name">世耀</span>
-                        <span class="url"></span>
-                    </div>
-                    <hr class="c">
-                </li>
-             
-            </ul>
-            <a class="prev" href="javascript:void(0)"><i class="fa fa-angle-left"></i></a>
-            <a class="next" href="javascript:void(0)"><i class="fa fa-angle-right"></i></a>
-        </div>
-    </div>
-</div>
-<script type="text/javascript">
-    jQuery(".notice").slide({ 
-        mainCell:".evaluate-loop ul", 
-        effect:"leftLoop", 
-        vis:"auto", 
-        autoPlay:false, 
-        autoPage:true, 
-        trigger:"click" 
-    });
-</script>
+纪实,#genre#
+CCTV9纪录,http://gslbmgsplive.miguvideo.com/migu/kailu/20200324/cctv9hd/51/index.m3u8?msisdn=a2ffaa4890a6694d6b6ecf0efe5d0f21&mdspid=&spid=699004&netType=0&sid=5501083624&pid=2028597139&timestamp=20261228190858&Channel_ID=0116_2600034600-99000-201600010010046&ProgramID=673168140&ParentNodeID=-99&assertID=5501083624&client_ip=171.8.170.4&SecurityKey=20261228190858&promotionId=&mvid=5102910384&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=610837af3dd859d3800eb5e1fff86a06&ddCalcu=6601va0a68d83af7faff13ed5db8e5090d83&sv=10004&ct=android
+CCTV2财经,http://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv2hd/1500/index.m3u8?msisdn=5174b0cd5d36c63576cc1737f6a386af&mdspid=&spid=699004&netType=0&sid=5500346945&pid=2028597139&timestamp=20261228190859&Channel_ID=0116_2600034600-99000-201600010010051&ProgramID=631780532&ParentNodeID=-99&assertID=5500346945&client_ip=210.44.219.227&SecurityKey=20261228190859&promotionId=&mvid=5101064231&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=4b66684444739c98572972d27bac0cc2&ddCalcu=24cbvc6a06zc6aa8b47424d42773992c7958&sv=10004&ct=android
+CCTV1综合,http://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv1hd/1200/index.m3u8?msisdn=5174b0cd5d36c63576cc1737f6a386af&mdspid=&spid=699004&netType=0&sid=2201057821&pid=2028597139&timestamp=20261228190900&Channel_ID=0116_2600034600-99000-201600010010002&ProgramID=608807420&ParentNodeID=-99&assertID=2201057821&client_ip=123.234.150.6&SecurityKey=20261228190900&promotionId=&mvid=2201057821&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=ec999b727bf2d9832fce5378fe5bcb00&ddCalcu=0e0cvb9ac9yb9a5be7f2877b3f52edc9f823&sv=10004&ct=android
+环球旅游,http://gslbmgsplive.miguvideo.com/migu/kailu/hqly/51/20250915/index.m3u8?msisdn=ff6cc12b551319abb253be58b3f36a05&mdspid=&spid=600697&netType=0&sid=5910022200&pid=2028597139&timestamp=20261228190900&Channel_ID=0116_2600034600-99000-201600010010013&ProgramID=958475356&ParentNodeID=-99&assertID=5910022200&client_ip=118.121.66.36&SecurityKey=20261228190900&promotionId=&mvid=5900006723&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=ded9fc6b1ae68b17eb3ac0ad2c6ad59b&ddCalcu=bd9ev5dad9bafa6cc62bd1aa0ec6a83bb1e7&sv=10004&ct=android
+CCTV10科教,http://gslbmgsplive.miguvideo.com/wd_r2/2018/ocn/cctv10hd/2000/index.m3u8?msisdn=25df5bb2d20cb815f93f9c6e8cef1ba5&mdspid=&spid=699004&netType=0&sid=5500212874&pid=2028597139&timestamp=20261228190901&Channel_ID=0116_2600034600-99000-201600010010084&ProgramID=624878405&ParentNodeID=-99&assertID=5500212874&client_ip=139.207.140.20&SecurityKey=20261228190901&promotionId=&mvid=5100001696&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=da0d56acd4fd6d3d115f1e700b8fa02e&ddCalcu=ed2av00aadyf5a86ba0c0d74ef1df65d131d&sv=10004&ct=android
+南京教科频道,http://gslbmgsplive.miguvideo.com/migu/kailu/nanjingkj/50/20230719/index.m3u8?msisdn=25df5bb2d20cb815f93f9c6e8cef1ba5&mdspid=&spid=699067&netType=0&sid=5910021865&pid=2028597139&timestamp=20261228190902&Channel_ID=0116_2600034600-99000-201600010010037&ProgramID=838153729&ParentNodeID=-99&assertID=5910021865&client_ip=210.34.151.103&SecurityKey=20261228190902&promotionId=&mvid=5900006205&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=b68af7bf1347b511b4e770ccc05fc0a5&ddCalcu=5ba6v08acaxffa570bcfc1c304777be541b1&sv=10004&ct=android
+CCTV7国防军事,http://gslbmgsplive.miguvideo.com/migu/kailu/20200324/cctv7hd/51/index.m3u8?msisdn=47b969b71b0af5674bbcc8b974487bb2&mdspid=&spid=699004&netType=0&sid=5501083622&pid=2028597139&timestamp=20261228190902&Channel_ID=0116_2600034600-99000-201600010010077&ProgramID=673168121&ParentNodeID=-99&assertID=5501083622&client_ip=182.88.190.33&SecurityKey=20261228190902&promotionId=&mvid=5102910278&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=b0f2807480f688197309414219d9f655&ddCalcu=5b50v6faf2d98ad0971428401f4698083179&sv=10004&ct=android
+新动力量创一流,http://gslbmgsplive.miguvideo.com/migu/virtuallive2/5900002409/51/20210706/index.m3u8?msisdn=22622d9be6a2eb8125c54618620fc4d3&mdspid=&spid=800033&netType=0&sid=5910019523&pid=2028597139&timestamp=20261228190903&Channel_ID=0116_2600034600-99000-201600010010065&ProgramID=713589837&ParentNodeID=-99&assertID=5910019523&client_ip=139.207.167.19&SecurityKey=20261228190903&promotionId=&mvid=5900002419&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=2319c1cf9a85f13db60b1c5acad4d91c&ddCalcu=c213v91ad9k4cad1accfa95ac815bf0163bd&sv=10004&ct=android
+CCTV4中文国际,http://gslbmgsplive.miguvideo.com/wd_r2/cctv/cctv4hd/1500/index.m3u8?msisdn=22622d9be6a2eb8125c54618620fc4d3&mdspid=&spid=699004&netType=0&sid=5500346947&pid=2028597139&timestamp=20261228190904&Channel_ID=0116_2600034600-99000-201600010010065&ProgramID=631780421&ParentNodeID=-99&assertID=5500346947&client_ip=106.94.237.218&SecurityKey=20261228190904&promotionId=&mvid=5101064235&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=9457ca10392f7260606bdedc53a82ef3&ddCalcu=39f4ve5a27y8caaa3150c3d9e2dfb7620660&sv=10004&ct=android
 
+地方台,#genre#
+上海东方影视,http://gslbmgsplive.miguvideo.com/wd_r4/dfl/dianshijuhd/1200/index.m3u8?msisdn=999ea1e2ba7c6f2d8072c7d7014ab335&mdspid=&spid=699212&netType=0&sid=5500002274&pid=2028597139&timestamp=20261228190904&Channel_ID=0116_2600034600-99000-201600010010006&ProgramID=617290047&ParentNodeID=-99&assertID=5500002274&client_ip=182.81.164.155&SecurityKey=20261228190904&promotionId=&mvid=5100001715&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=70cf607ecc330efa5315c9476a75fc49&ddCalcu=9740vccaffc56a70a76e7c4c93c3501e3f5a&sv=10004&ct=android
+上海第一财经,http://gslbmgsplive.miguvideo.com/wd_r1/2018/bestv/dycj/1000/index.m3u8?msisdn=544e5758f3c390dc28e0aca5bf5191b6&mdspid=&spid=699212&netType=0&sid=2201008312&pid=2028597139&timestamp=20261228190905&Channel_ID=0116_2600034600-99000-201600010010059&ProgramID=608780988&ParentNodeID=-99&assertID=2201008312&client_ip=222.36.123.182&SecurityKey=20261228190905&promotionId=&mvid=2201008312&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=a12d5dfc1dd33050613ea762863a8bb9&ddCalcu=9ab1vb2a8dla5a3d6f8c216d7da3e3301560&sv=10004&ct=android
+江苏城市,http://gslbmgsplive.miguvideo.com/wd_r2/jstv/jschengshi/600/index.m3u8?msisdn=544e5758f3c390dc28e0aca5bf5191b6&mdspid=&spid=699067&netType=0&sid=5500260508&pid=2028597139&timestamp=20261228190906&Channel_ID=0116_2600034600-99000-201600010010060&ProgramID=626064714&ParentNodeID=-99&assertID=5500260508&client_ip=139.206.197.9&SecurityKey=20261228190906&promotionId=&mvid=5100186409&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=7a70c75f34a428b9272a335a47133dcf&ddCalcu=f7cavd7a30x3ca17754fa3543a34a2287b29&sv=10004&ct=android
+江苏综艺,http://gslbmgsplive.miguvideo.com/wd_r2/jstv/jszongyi/600/index.m3u8?msisdn=96f1707ddddf72dc20ccf3aaea849e9e&mdspid=&spid=699067&netType=0&sid=5500260513&pid=2028597139&timestamp=20261228190906&Channel_ID=0116_2600034600-99000-201600010010012&ProgramID=626065193&ParentNodeID=-99&assertID=5500260513&client_ip=171.10.52.222&SecurityKey=20261228190906&promotionId=&mvid=5100186420&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=a7eecd06557fc1d70b4e62f58a9c9232&ddCalcu=2a37v2ea9edcca9da08655f5276fec41bd07&sv=10004&ct=android
+江苏影视,http://gslbmgsplive.miguvideo.com/wd_r2/jstv/jsyingshi/600/index.m3u8?msisdn=0ff1fd3190fcd55ed5c4dc94daa96813&mdspid=&spid=699067&netType=0&sid=5500260517&pid=2028597139&timestamp=20261228190907&Channel_ID=0116_2600034600-99000-201600010010013&ProgramID=626064697&ParentNodeID=-99&assertID=5500260517&client_ip=61.234.128.221&SecurityKey=20261228190907&promotionId=&mvid=5100186424&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=479668bf1f899d9bbc2b9aa2921adc4f&ddCalcu=f447vc9ad6wa6a182b9f21afa899b92dc9bb&sv=10004&ct=android
+江苏公共新闻,http://gslbmgsplive.miguvideo.com/wd_r2/jstv/jsgonggong/600/index.m3u8?msisdn=0ff1fd3190fcd55ed5c4dc94daa96813&mdspid=&spid=699067&netType=0&sid=5500260520&pid=2028597139&timestamp=20261228190908&Channel_ID=0116_2600034600-99000-201600010010081&ProgramID=626064693&ParentNodeID=-99&assertID=5500260520&client_ip=139.215.95.1&SecurityKey=20261228190908&promotionId=&mvid=5100186429&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=67b4feae53a34f7462837481662d20c0&ddCalcu=06c7v0ba24wdfa2e6a6e15834a73348f2764&sv=10004&ct=android
+江苏国际,http://gslbmgsplive.miguvideo.com/wd_r2/jstv/jsguoji/600/index.m3u8?msisdn=158f6306c9fdd67b08ae699e82e5c765&mdspid=&spid=699067&netType=0&sid=5500260577&pid=2028597139&timestamp=20261228190908&Channel_ID=0116_2600034600-99000-201600010010074&ProgramID=626064674&ParentNodeID=-99&assertID=5500260577&client_ip=139.215.28.97&SecurityKey=20261228190908&promotionId=&mvid=5100186482&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=f1d27776e43aeb06c6b7edbc4fbe041c&ddCalcu=cf11v4da02we7ab7f746ceb4d3ea7ebb60c6&sv=10004&ct=android
+江苏体育休闲,http://gslbmgsplive.miguvideo.com/wd_r2/jstv/jstiyu/600/index.m3u8?msisdn=972b9ef60a563539ab973aa62e161b87&mdspid=&spid=699067&netType=0&sid=5500260554&pid=2028597139&timestamp=20261228190909&Channel_ID=0116_2600034600-99000-201600010010024&ProgramID=626064707&ParentNodeID=-99&assertID=5500260554&client_ip=36.62.242.249&SecurityKey=20261228190909&promotionId=&mvid=5100186459&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=fc2dc3080d460ee3fee0fad9289d7d32&ddCalcu=2f3cvd2a7dxdca93802890dda4f600eeeef3&sv=10004&ct=android
+南京新闻综合,http://gslbmgsplive.miguvideo.com/migu/kailu/nanjingxwzh/50/20230719/index.m3u8?msisdn=972b9ef60a563539ab973aa62e161b87&mdspid=&spid=699067&netType=0&sid=5910021863&pid=2028597139&timestamp=20261228190910&Channel_ID=0116_2600034600-99000-201600010010065&ProgramID=838109047&ParentNodeID=-99&assertID=5910021863&client_ip=59.151.57.207&SecurityKey=20261228190910&promotionId=&mvid=5900006203&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=d379043192560fb3b8fb4b11ba22077a&ddCalcu=ad73v77a09c20a24a3b11912b546b0ff8bb3&sv=10004&ct=android
+南京十八,http://gslbmgsplive.miguvideo.com/migu/kailu/nanjingsb/50/20230719/index.m3u8?msisdn=58eb0cd807a71c3adae0f1709653a864&mdspid=&spid=699067&netType=0&sid=5910021864&pid=2028597139&timestamp=20261228190910&Channel_ID=0116_2600034600-99000-201600010010066&ProgramID=838151753&ParentNodeID=-99&assertID=5910021864&client_ip=60.195.151.8&SecurityKey=20261228190910&promotionId=&mvid=5900006207&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=c4c8968b2c3aa7625660b60c43cb7f58&ddCalcu=8c54vfca78xb9ac6384bc20c63ba0a676652&sv=10004&ct=android
+连云港新闻综合,http://gslbmgsplive.miguvideo.com/wd_r2/jstv/lygxinwenzonghe/600/index.m3u8?msisdn=b11a7559ba9847173c4b5e823153e72f&mdspid=&spid=699067&netType=0&sid=5500469369&pid=2028597139&timestamp=20261228190911&Channel_ID=0116_2600034600-99000-201600010010016&ProgramID=639731715&ParentNodeID=-99&assertID=5500469369&client_ip=59.151.77.237&SecurityKey=20261228190911&promotionId=&mvid=5102012621&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=2e157c8713a3ced1e4027cee3751a402&ddCalcu=220ev41aa5x17a5c7837e1e3ca732c0e4de1&sv=10004&ct=android
+苏州新闻综合,http://gslbmgsplive.miguvideo.com/migu/kailu/szxwzh/51/20250604/index.m3u8?msisdn=b11a7559ba9847173c4b5e823153e72f&mdspid=&spid=600697&netType=0&sid=5910022410&pid=2028597139&timestamp=20261228190912&Channel_ID=0116_2600034600-99000-201600010010034&ProgramID=639731952&ParentNodeID=-99&assertID=5910022410&client_ip=139.212.140.161&SecurityKey=20261228190912&promotionId=&mvid=5102012610&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=8634dbdff739c2059870104a6c191d65&ddCalcu=5866vd3a14l9da1bcd6faf4703190c728095&sv=10004&ct=android
+泰州新闻综合,http://gslbmgsplive.miguvideo.com/wd_r2/jstv/tzxinwenzonghe/600/index.m3u8?msisdn=15c8f5877ca62be145815042e182c3c1&mdspid=&spid=699067&netType=0&sid=5500469354&pid=2028597139&timestamp=20261228190912&Channel_ID=0116_2600034600-99000-201600010010027&ProgramID=639731818&ParentNodeID=-99&assertID=5500469354&client_ip=118.120.19.135&SecurityKey=20261228190912&promotionId=&mvid=5102012615&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=3fe8e784502ad06180a52a054d95a127&ddCalcu=732fv1eaa8k5ea97d8445500a22a5da00681&sv=10004&ct=android
+广东影视,http://gslbmgsplive.miguvideo.com/wd_r1/2018/nfmedia/nfys/1000/index.m3u8?msisdn=bb8e9741a119fdff3ca4f59949b75e51&mdspid=&spid=699054&netType=0&sid=2206173738&pid=2028597139&timestamp=20261228190913&Channel_ID=0116_2600034600-99000-201600010010008&ProgramID=614961829&ParentNodeID=-99&assertID=2206173738&client_ip=106.90.178.237&SecurityKey=20261228190913&promotionId=&mvid=2206173738&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=e8618ef1fbe088be86d649214ff24136&ddCalcu=6e38v16a41k28afeff411f2b9e4068d86b8e&sv=10004&ct=android
+盐城新闻,http://gslbmgsplive.miguvideo.com/migu/kailu/ycxwzh/51/20250604/index.m3u8?msisdn=bb8e9741a119fdff3ca4f59949b75e51&mdspid=&spid=699067&netType=0&sid=5500469360&pid=2028597139&timestamp=20261228190914&Channel_ID=0116_2600034600-99000-201600010010057&ProgramID=639731825&ParentNodeID=-99&assertID=5500469360&client_ip=171.14.246.29&SecurityKey=20261228190914&promotionId=&mvid=5102012617&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=adaa87cfe2876d9e99e9b94e892235bb&ddCalcu=babdv5aa3ak28a279c8fee4298b796ed999e&sv=10004&ct=android
+南通新闻,http://gslbmgsplive.miguvideo.com/migu/kailu/ntxwzh/51/20250604/index.m3u8?msisdn=6b7da2d83232695a68db2e3df3d2bb8c&mdspid=&spid=699067&netType=0&sid=5910022178&pid=2028597139&timestamp=20261228190914&Channel_ID=0116_2600034600-99000-201600010010071&ProgramID=955227985&ParentNodeID=-99&assertID=5910022178&client_ip=60.194.171.34&SecurityKey=20261228190914&promotionId=&mvid=5900006706&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=5130f694138bebf55085273cc142480d&ddCalcu=d501v83a40l2fa4619c4c133782b5e8b0f55&sv=10004&ct=android
+宜兴新闻,http://gslbmgsplive.miguvideo.com/migu/kailu/yxxwzh/51/20250604/index.m3u8?msisdn=f431555b4c8b2acc502b0da8aacc3d0e&mdspid=&spid=699067&netType=0&sid=5910022179&pid=2028597139&timestamp=20261228190915&Channel_ID=0116_2600034600-99000-201600010010004&ProgramID=955227996&ParentNodeID=-99&assertID=5910022179&client_ip=222.69.113.209&SecurityKey=20261228190915&promotionId=&mvid=5900006707&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=23dfc21e8056609d48ae0d5cb7fbeda1&ddCalcu=12a3vddaeflbcaf271bec850d506e6a0894d&sv=10004&ct=android
+溧水新闻,http://gslbmgsplive.miguvideo.com/migu/kailu/wxxwzh/51/20250604/index.m3u8?msisdn=f431555b4c8b2acc502b0da8aacc3d0e&mdspid=&spid=699067&netType=0&sid=5500469349&pid=2028597139&timestamp=20261228190916&Channel_ID=0116_2600034600-99000-201600010010076&ProgramID=639737327&ParentNodeID=-99&assertID=5500469349&client_ip=171.14.189.62&SecurityKey=20261228190916&promotionId=&mvid=5102012612&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=79f03271bba0627842f2d7d98df0949c&ddCalcu=c799v4fa90b03af2d7819bdb7ad026f22748&sv=10004&ct=android
+陕西秦腔频道,http://gslbmgsplive.miguvideo.com/migu/kailu/sxqqpd/51/20250804/index.m3u8?msisdn=017e1f042b54e68384f8a5fd30837ea9&mdspid=&spid=600572&netType=0&sid=5910022188&pid=2028597139&timestamp=20261228190916&Channel_ID=0116_2600034600-99000-201600010010009&ProgramID=956909303&ParentNodeID=-99&assertID=5910022188&client_ip=139.197.31.112&SecurityKey=20261228190916&promotionId=&mvid=5900006711&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=1d9bcc273f949345970a1fab09d42b58&ddCalcu=815dvb9a2bb4cadc9207b3aff914a9037495&sv=10004&ct=android
+财富天下,http://gslbmgsplive.miguvideo.com/migu/kailu/cftx/51/20250804/index.m3u8?msisdn=baaf35ba3fb62f4e2576c24f595e1eb4&mdspid=&spid=600697&netType=0&sid=5910022193&pid=2028597139&timestamp=20261228190917&Channel_ID=0116_2600034600-99000-201600010010033&ProgramID=956923159&ParentNodeID=-99&assertID=5910022193&client_ip=171.13.23.95&SecurityKey=20261228190917&promotionId=&mvid=5900006715&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=192c80bf4043337419698f7168094e4d&ddCalcu=d149ve2a4cd98a008b6f1470f48393639714&sv=10004&ct=android
+中国天气,http://zb.33191.com/mgzby.php?id=959986621
+城市联赛轮播台,http://gslbmgsplive.miguvideo.com/migu/lunbo/ouzhoubei/51/20240603/index.m3u8?msisdn=f1c3a3e7adcbba2c101f21e7f7d90be8&mdspid=&spid=800033&netType=0&sid=5910022136&pid=2028597139&timestamp=20261228190918&Channel_ID=0116_2600034600-99000-201600010010049&ProgramID=915512915&ParentNodeID=-99&assertID=5910022136&client_ip=36.62.216.93&SecurityKey=20261228190918&promotionId=&mvid=5900006618&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=b50d66eb5b28b1fff5af173e0518ed71&ddCalcu=1b75vd0aedl86a165e0be53b7218fba15fff&sv=10004&ct=android
+24小时体育台,http://gslbmgsplive.miguvideo.com/wd_r2/virtuallive/tysy201903/75/index.m3u8?msisdn=e7fd86961ceb1dfd14b2ef3efd905824&mdspid=&spid=800033&netType=0&sid=5500751211&pid=2028597139&timestamp=20261228190919&Channel_ID=0116_2600034600-99000-201600010010023&ProgramID=654102378&ParentNodeID=-99&assertID=5500751211&client_ip=123.233.238.253&SecurityKey=20261228190919&promotionId=&mvid=5102223687&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=40391c5055e7ed9b2b07b8268d12602f&ddCalcu=f420v03a69b21a1cd58065258eb77e0db92b&sv=10004&ct=android
+高能悬疑,http://zb.33191.com/mgzby.php?id=625133682
+抗战经典影片,http://gslbmgsplive.miguvideo.com/wd-virtuallive5100002089-150/index.m3u8?msisdn=ce701fec7377eebd44183bb49c53547e&mdspid=&spid=800033&netType=0&sid=5500002717&pid=2028597139&timestamp=20261228190921&Channel_ID=0116_2600034600-99000-201600010010026&ProgramID=617432318&ParentNodeID=-99&assertID=5500002717&client_ip=106.88.21.135&SecurityKey=20261228190921&promotionId=&mvid=5100002089&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=6cb2c45eb2fd0455c676e6ab970b2866&ddCalcu=666cv8ba22bbca04759ebba26fed607465c5&sv=10004&ct=android
+熊猫频道1,http://gslbmgsplive.miguvideo.com/envivo_x/2018/SD/xiongmao01/1000/index.m3u8?msisdn=309c6ec165a84911de228a87797ff139&mdspid=&spid=699004&netType=0&sid=2200200699&pid=2028597139&timestamp=20261228190921&Channel_ID=0116_2600034600-99000-201600010010050&ProgramID=608933610&ParentNodeID=-99&assertID=2200200699&client_ip=106.94.116.9&SecurityKey=20261228190921&promotionId=&mvid=2200200699&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=7dbae2ea5ec4ba4bd2160c6b17993128&ddCalcu=872dv1ba3aw9ea927e1ab56ecc046b1a24db&sv=10004&ct=android
+熊猫频道2,http://gslbmgsplive.miguvideo.com/envivo_x/2018/SD/xiongmao02/1000/index.m3u8?msisdn=4654650c686ee1363caa83b4e92c090f&mdspid=&spid=699004&netType=0&sid=2200200717&pid=2028597139&timestamp=20261228190922&Channel_ID=0116_2600034600-99000-201600010010027&ProgramID=608933640&ParentNodeID=-99&assertID=2200200717&client_ip=61.233.57.35&SecurityKey=20261228190922&promotionId=&mvid=2200200717&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=4a96cd4c556281ffed327542ccee6155&ddCalcu=545av19a66wecaedc4cc254556722831dfef&sv=10004&ct=android
+熊猫频道3,http://gslbmgsplive.miguvideo.com/envivo_x/2018/SD/xiongmao03/1000/index.m3u8?msisdn=4654650c686ee1363caa83b4e92c090f&mdspid=&spid=699004&netType=0&sid=2200200738&pid=2028597139&timestamp=20261228190923&Channel_ID=0116_2600034600-99000-201600010010030&ProgramID=608934619&ParentNodeID=-99&assertID=2200200738&client_ip=60.195.6.143&SecurityKey=20261228190923&promotionId=&mvid=2200200738&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=059290a5b0e0288babac24196f507731&ddCalcu=1035v79a72w09a50fa659b104e20c2a8b8ab&sv=10004&ct=android
+熊猫频道4,http://gslbmgsplive.miguvideo.com/envivo_x/2018/SD/xiongmao04/1000/index.m3u8?msisdn=8e5fd19279510a0debbdfe13b75fcc95&mdspid=&spid=699004&netType=0&sid=2200200771&pid=2028597139&timestamp=20261228190923&Channel_ID=0116_2600034600-99000-201600010010051&ProgramID=608934721&ParentNodeID=-99&assertID=2200200771&client_ip=139.203.130.88&SecurityKey=20261228190923&promotionId=&mvid=2200200771&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=55da4c6bbd0efb10e6e66dc46bf62429&ddCalcu=9525v4da2ax64afcb66b4bcdd06e6feb61e0&sv=10004&ct=android
+熊猫频道5,http://gslbmgsplive.miguvideo.com/envivo_x/2018/SD/xiongmao05/1000/index.m3u8?msisdn=e9c49d382540eeef192be4e4f52f0d44&mdspid=&spid=699004&netType=0&sid=2200200791&pid=2028597139&timestamp=20261228190924&Channel_ID=0116_2600034600-99000-201600010010021&ProgramID=608935104&ParentNodeID=-99&assertID=2200200791&client_ip=60.195.108.78&SecurityKey=20261228190924&promotionId=&mvid=2200200791&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=b3f0c010916627037c652e6d5c62d40d&ddCalcu=db03v4fad0d2ca60c150d961e6265267c073&sv=10004&ct=android
+熊猫频道6,http://gslbmgsplive.miguvideo.com/envivo_x/2018/SD/xiongmao06/1000/index.m3u8?msisdn=e9c49d382540eeef192be4e4f52f0d44&mdspid=&spid=699004&netType=0&sid=2200200817&pid=2028597139&timestamp=20261228190925&Channel_ID=0116_2600034600-99000-201600010010040&ProgramID=608935797&ParentNodeID=-99&assertID=2200200817&client_ip=139.202.173.129&SecurityKey=20261228190925&promotionId=&mvid=2200200817&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=fc3ce5243454d9d44c84e47e5df73a5d&ddCalcu=df5cva3a3cx7eaf5d254e37445e44d89cd44&sv=10004&ct=android
+熊猫频道7,http://gslbmgsplive.miguvideo.com/envivo_x/2018/SD/xiongmao07/1000/index.m3u8?msisdn=1949fde0b561bf5b421b438e541da7f6&mdspid=&spid=699004&netType=0&sid=2200192831&pid=2028597139&timestamp=20261228190925&Channel_ID=0116_2600034600-99000-201600010010039&ProgramID=609169286&ParentNodeID=-99&assertID=2200192831&client_ip=36.56.16.135&SecurityKey=20261228190925&promotionId=&mvid=2200192831&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=da4e86ea12e9f5aedd4d897d80ddc3c0&ddCalcu=0dcav34acead8ad60e8ad1729e89df45dade&sv=10004&ct=android
+熊猫频道8,http://gslbmgsplive.miguvideo.com/envivo_x/2018/SD/xiongmao08/1000/index.m3u8?msisdn=aa5c62a08d887c34ba60dbad60d05703&mdspid=&spid=699004&netType=0&sid=2200192881&pid=2028597139&timestamp=20261228190926&Channel_ID=0116_2600034600-99000-201600010010051&ProgramID=609169287&ParentNodeID=-99&assertID=2200192881&client_ip=222.42.158.95&SecurityKey=20261228190926&promotionId=&mvid=2200192881&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=9a416d5bb99bca737b8a03a500c9d30b&ddCalcu=b90av34ad1a96acd050b5ba9390bac8ab773&sv=10004&ct=android
+熊猫频道9,http://gslbmgsplive.miguvideo.com/envivo_x/2018/SD/xiongmao09/1000/index.m3u8?msisdn=aa5c62a08d887c34ba60dbad60d05703&mdspid=&spid=699004&netType=0&sid=2200192899&pid=2028597139&timestamp=20261228190927&Channel_ID=0116_2600034600-99000-201600010010026&ProgramID=609169226&ParentNodeID=-99&assertID=2200192899&client_ip=106.90.15.161&SecurityKey=20261228190927&promotionId=&mvid=2200192899&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=adf57ce45047115b60e02c1569655309&ddCalcu=9a0dv3fa55a57a6c9e645510c42701e1056b&sv=10004&ct=android
+熊猫频道10,http://gslbmgsplive.miguvideo.com/envivo_x/2018/SD/xiongmao10/1000/index.m3u8?msisdn=d00aa0e674cff5cf32b1c18b8cee7bea&mdspid=&spid=699004&netType=0&sid=2200192937&pid=2028597139&timestamp=20261228190928&Channel_ID=0116_2600034600-99000-201600010010093&ProgramID=609169285&ParentNodeID=-99&assertID=2200192937&client_ip=182.86.173.235&SecurityKey=20261228190928&promotionId=&mvid=2200192937&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=a3cf41530ca88dd8ecf8dec80df00607&ddCalcu=7a03v6ca0fa04af1d50380ccead888fdcde8&sv=10004&ct=android
 
-<div class="index-host">
-	<div class="container">
-		<div class="title-top">
-			<h2>热销主机套餐推荐</h2>
-			<h3>这里仅列出最受用户欢迎的四个主机套餐，您可以点击下面的按钮查看所有套餐</h3>
-			<div class="button">
-				<a class="btn" href="https://www.laoxuehost.com/hosting">查看所有虚拟主机</a>
-				<a class="btn btn-green" href="http://wpa.b.qq.com/cgi/wpa.php?ln=1&key=XzkzODA0ODQyN180NTkwMjdfNDAwMDAwMjQwNF8yXw" target="_blank">联系客服自定义套餐</a>
-				<div class="c"></div>
-			</div>
-		</div>
-		<div class="item item-1">
-			<div class="pricing-col">
-				<i class="fa fa-server"></i>
-				<h3>淘客1号<span style="font-size:14px;">(国内)</span></h3>
-				<p>1GB空间<br />10GB月流量<br />可建1个网站</p>
-				<div class="pricing">
-					<h4><strong><span>108元/年</span></strong></h4>
-				</div>
-				<a href="https://my.laoxuehost.com/cart.php?a=add&pid=200&billingcycle=annually" class="btn btn-green btn-block">立即购买</a>
-			</div>
-		</div>
-		<div class="item item-2">
-			<div class="pricing-col">
-				<i class="fa fa-server"></i>
-				<h3>淘客2号<span style="font-size:14px;">(香港)</span></h3>
-				<p>2GB空间<br />30GB月流量<br />可建10个网站</p>
-				<div class="pricing">
-					<h4><strong><span>238元/年</span></strong></h4>
-				</div>
-				<a href="https://my.laoxuehost.com/cart.php?a=add&pid=80&billingcycle=annually" class="btn btn-green btn-block">立即购买</a>
-			</div>
-		</div>
-		<div class="item item-3">
-			<div class="pricing-col">
-				<i class="fa fa-server"></i>
-				<h3>影视1号<span style="font-size:14px;">(国内)</span></h3>
-				<p>1GB空间<br />20GB月流量<br />可建1个网站</p>
-				<div class="pricing">
-					<h4><strong><span>108元/年</span></strong></h4>
-				</div>
-				<a href="https://my.laoxuehost.com/cart.php?a=add&pid=218&billingcycle=annually" class="btn btn-green btn-block">立即购买</a>
-			</div>
-		</div>
-		<div class="item item-4">
-			<div class="pricing-col">
-				<i class="fa fa-server"></i>
-				<h3>影视2号<span style="font-size:14px;">(香港)</span></h3>
-				<p>2GB空间<br />50GB月流量<br />可建10个网站</p>
-				<div class="pricing">
-					<h4><strong><span>238元/年</span></strong></h4>
-				</div>
-				<a href="https://my.laoxuehost.com/cart.php?a=add&pid=222&billingcycle=annually" class="btn btn-green btn-block">立即购买</a>
-			</div>
-		</div>
-		<div class="c"></div>
-		<br /><br />
-		<div class="item item-1">
-			<div class="pricing-col">
-				<i class="fa fa-server"></i>
-				<h3>郑州2号</h3>
-				<p>1GB空间<br />40GB月流量<br />可建10个网站</p>
-				<div class="pricing">
-					<h4><strong><span>158元/年</span></strong></h4>
-				</div>
-				<a href="https://my.laoxuehost.com/cart.php?a=add&pid=204&billingcycle=annually" class="btn btn-green btn-block">立即购买</a>
-			</div>
-		</div>	<div class="item item-3">
-			<div class="pricing-col">
-				<i class="fa fa-server"></i>
-				<h3>美国1号</h3>
-				<p>300MB空间<br />15GB月流量<br />可建1个网站</p>
-				<div class="pricing">
-					<h4><strong><span>45元/年</span></strong></h4>
-				</div>
-				<a href="https://my.laoxuehost.com/cart.php?a=add&pid=85&billingcycle=annually" class="btn btn-green btn-block">立即购买</a>
-			</div>
-		</div>
-		<div class="item item-4">
-			<div class="pricing-col">
-				<i class="fa fa-server"></i>
-				<h3>太阳3号</h3>
-				<p>2GB空间<br />200GB月流量<br />不限制建站数</p>
-				<div class="pricing">
-					<h4><strong><span>288元/年</span></strong></h4>
-				</div>
-				<a href="https://my.laoxuehost.com/cart.php?a=add&pid=93&billingcycle=annually" class="btn btn-green btn-block">立即购买</a>
-			</div>
-		</div>
-		<div class="item item-2">
-			<div class="pricing-col">
-				<i class="fa fa-server"></i>
-				<h3>香港3号</h3>
-				<p>2GB空间<br />80GB月流量<br />不限制建站数</p>
-				<div class="pricing">
-					<h4><strong><span>288元/年</span></strong></h4>
-				</div>
-				<a href="https://my.laoxuehost.com/cart.php?a=add&pid=97&billingcycle=annually" class="btn btn-green btn-block">立即购买</a>
-			</div>
-		</div>
-		<div class="c"></div>
-		
-	</div>
-</div>
-
-
-<div class="why-box">
-    <div class="container">
-        <h2>为什么选择我们？</h2>
-        <p>10年品质保证，10万站长的选择，市场份额持续增长
-		<br />高性价比，主机低至48元每年；免备案，购买可直接开通使用，高效快捷
-		<br />连续3年荣获主机点评网“十佳口碑主机商”，美国1号荣获“2012年度最佳虚拟主机”
-		</p>
-        <span>全球多地优质机房</span>
-        <span>免费网站搬家服务</span>
-        <span>免费程序安装服务</span>
-        <span>免费无限SSL证书</span>
-    </div> 
-</div>
-
-<div class="index-product">
-    
-    <div class="container">
-        
-        <div class="item item-1">
-            <h2 class="title">虚拟主机</h2>
-            <div class="icon-vhost"></div>
-            <p>简单易用的控制面板<br>快速无忧的网站搬家<br>诚信可靠的客户服务<br><strong>最低48元/年起</strong></p>
-            <div class="btn-explore">
-                <a href="https://www.laoxuehost.com/hosting">查看所有虚拟主机</a>
-            </div>
-        </div>
-        <div class="item item-2">
-            <h2 class="title">VPS云主机</h2>
-            <div class="icon-vps"></div>
-            <p>Xenserver全虚拟化技术<br>香港和洛杉矶顶级数据中心<br>线路针对大陆进行特别优化<br><strong>最低58元/月起</strong></p>
-            <div class="btn-explore">
-                <a href="https://www.laoxuehost.com/vps">查看所有VPS</a>
-            </div>
-        </div>
-        <div class="item item-3">
-            <h2 class="title">独立服务器</h2>
-            <div class="icon-server"></div>
-            <p>高速稳定的数据中心任您挑选<br>免费无限次数重装系统<br>7*24小时不间断机房现场服务<br><strong>最低100元/月起</strong></p>
-            <div class="btn-explore">
-                <a href="https://www.laoxuehost.com/servers">查看所有服务器</a>
-            </div>
-        </div>
-        <div class="c"></div>
-    </div>
-    <div class="c"></div>
-</div>
-
-<div class="promobox">
-    <div class="container">
-        <h3>
-            cPanel中文控制面板 + 大陆直连线路 + 免备案 + 高端服务器配置
-			<br />免费网站搬家 + 免费程序安装 + 免费无限SSL证书
-			<br />在线销售咨询 + 金牌售后服务
-        </h3>
-    </div>
-</div>
-
-<div class="domain-reg">
-    <div class="container">
-        <div class="input-box">
-            <form action="https://my.laoxuehost.com/cart.php/cart.php?a=add&domain=register" method="POST">
-                <h3>域名注册，从这里开始</h3>
-                <input type="text" name="sld" placeholder="输入想要查询的域名">
-                <a href="javascript:;" class="hz-btn"><div class="info"><span>￥60</span>.com</div><i class="fa fa-sort-down"></i></a>
-                <button type="submit">搜索<span>域名</span></button>
-                <input type="hidden" name="tld" id="tld" value=".com">
-                <ul class="tlds">
-                                    <li data-tld="com"><span>￥60</span>com</li>
-                                    <li data-tld="net"><span>￥60</span>net</li>
-                 
-                </ul>
-
-
-            </form>
-            
-        </div>
-    </div>
-</div>
-
-<div class="index-agent">
-	<div class="container">
-		<div class="dsc">
-			<p>想以更优惠的价格购买老薛主机产品？</p>
-			<p>马上加入老薛主机代理，和我们一起赚钱</p>
-		</div>
-		<div class="btn-explore">
-			<a href="http://www.laoxuehost.com/agent/" class="btn" target="_blank">成为代理</a>
-		</div>
-		<div class="c"></div>
-	</div>
-</div>
-
-<div class="typical">
-    <div class="container">
-        <h2>典型客户</h2>
-            <a href="http://www.youhuiquan.news/" target="_blank"><img src="static/picture/huochangliang-1.png"></a>
-            <a href="http://music4x.com/" target="_blank"><img src="static/picture/laoluologo.png"></a>
-            <a href="http://www.zeove.com/" target="_blank"><img src="static/picture/zeove.png"></a>
-            <a href="http://www.huaovo.cn/" target="_blank"><img src="static/picture/huaovo.png"></a>
-            <a href="http://www.co120.com/" target="_blank"><img src="static/picture/xiaofu.jpg"></a>
-            <a href="http://sciencesoft.cn/" target="_blank"><img src="static/picture/thumbnail.png"></a>
-            <a href="http://www.laow.wang/" target="_blank"><img src="static/picture/laow.png"></a>
-            <a href="https://tanghuoji.com/" target="_blank"><img src="static/picture/tanghuoji.png"></a>
-            <a href="https://www.qq3m.cn/" target="_blank"><img src="static/picture/logopic.png"></a>
-        </div>
-</div>
-
-<div class="footer">
-    <div class="container">
-        <div class="about">
-            <h3>老薛主机</h3>
-			<ul>
-            <li>
-                <a href="/" style="padding:0;"><img src="static/picture/logo2.png" alt="老薛主机" width="193" height="51" /></a>
-            </li>
-            <li><p>老薛主机，成立于2008月10月，专注于提供高性价比的海外空间托管服务和域名注册服务！</p>
-				
-			<img src="static/picture/laoxuehostauthlogo.png" border="0"></li>
-			</ul>
-        </div>
-        <div class="blog">
-            <h3>博客文章</h3>
-			
-			<ul>
-                        <li><a href="http://www.laoxuehost.com/2019shuang11/"><i class="fa fa-newspaper-o"></i>双11狂欢主机买一年送一年</a></li>
-                        <li><a href="http://www.laoxuehost.com/zhanqunfuwuqi/"><i class="fa fa-newspaper-o"></i>香港站群服务器上线，200多个IP更有利于SEO</a></li>
-                        <li><a href="http://www.laoxuehost.com/hkvpsaddbtcpanel/"><i class="fa fa-newspaper-o"></i>香港VPS新增预装宝塔面板功能，开箱即可使用</a></li>
-            			
-			</ul>
-        </div>
-        <div class="follow">
-            <h3>关注我们</h3>
-			<ul>
-            <li><img src="static/picture/weixinma.jpg" alt="二维码"></li>
-            <li>扫描二维码关注我们</li>
-			
-			</ul>
-        </div>
-        <div class="contact">
-            <h3>联系我们</h3>
-			<ul>
-            <li><i class="fa fa-map-marker"></i> 香港上环文咸东街97号永达商业大厦3楼</li>
-            <li><i class="fa fa-phone"></i> 4000002404（销售咨询热线）</li>
-            <li><i class="fa fa-tty"></i> +852-31779288（香港总机）</li>
-            <li><i class="fa fa-envelope-o"></i> <a href="mailto:sales@laoxuehost.com">sales@laoxuehost.com</a></li>
-            			<li>
-                <i class="fa fa-qq"></i> 企业QQ：<a href="http://wpa.b.qq.com/cgi/wpa.php?ln=1&amp;key=XzkzODA0ODQyN180NTkwMjdfNDAwMDAwMjQwNF8yXw" target="_blank"><img src="static/picture/a01.png" alt=""></a>
-            </li>
-			</ul>
-        </div>
-        <hr class="c">
-    
-        <div class="f-ico">
-            <a key ="5704d2efefbfb07456a0ab69" logo_size="124x47"  logo_type="realname"  href="http://www.anquan.org" >
-                <script src="static/js/aq_auth.js"></script>
-            </a>
-            <img src="static/picture/footer_ali.png"></a>
-            <img src="static/picture/footer_trust.png" border="0">
-            <a href="http://www.etuan.com/" target="_blank">
-                <img src="static/picture/footer_a1.png">
-            </a>
-        </div>
-
-    </div>
-</div>
-<div class="footer-b">
-    <div class="container">
-        <div class="l">
-            <a href="http://weibo.com/laoxuehost" target="_blank"><i class="fa fa-weibo"></i> 新浪</a>
-            <a href="http://t.qq.com/laoxue-host" target="_blank"><i class="fa fa-tencent-weibo"></i> 腾讯</a>
-            <a href="http://twitter.com/laoxuehost" target="_blank"><i class="fa fa-twitter"></i> Twitter</a>
-            <a href="http://www.laoxuehost.com/feed/"><i class="fa fa-rss"></i> RSS</a>
-        </div>
-        <div class="r">
-             © Copyright 2008 - 2019 铭佑科技(北京)有限公司 
-			 <div id="footer-page"><a href="/tos">服务协议</a>/<a href="/aup">使用限制</a>/<a href="/pp">隐私保护</a></div>
-        </div>
-        <hr class="c">
-    </div>
-</div>
-
-<div id="kefu">
-	<div id="kefutitle">QQ在线客服</div>
-	<div id="qqlist">
-		<!--<h3 class="tel">服务热线</h3>
-		<ul class="tel">
-			<li>
-				<p>4000002404</p>
-			</li>
-		</ul>
-	-->
-		<h3>QQ客服</h3>
-		<ul>
-			<li>
-				<a href="http://wpa.b.qq.com/cgi/wpa.php?ln=1&key=XzkzODA0ODQyN180NTkwMjdfNDAwMDAwMjQwNF8yXw" target="_blank">
-					<img border="0" src="static/picture/button_old_41.gif" alt="点击咨询" /> 售前客服
-				</a>
-			</li>
-			<li>
-				<a href="http://wpa.b.qq.com/cgi/wpa.php?ln=1&key=XzkzODA0ODQyN180NTkwMjdfNDAwMDAwMjQwNF8yXw" target="_blank">
-					<img border="0" src="static/picture/button_old_41.gif" alt="点击咨询" /> 售后服务
-				</a>
-			</li>
-		</ul>
-		<ul>
-			
-			<li style="height:auto;line-height:1.5;font-size:12px;">如果上面按钮无法点击，请通过【找服务】搜索账号4000002404
-</li>
-		</ul>
-		<ul>
-			<li>
-				<a href="http://wpa.qq.com/msgrd?v=3&amp;uin=2851298888&amp;site=qq&amp;menu=yes" target="_blank">
-					<img border="0" src="static/picture/92c1df9bd8f447b186969f14f3f9794a.gif" alt="点击咨询" /> 代理加盟
-				</a>
-			</li>
-            <li>
-				<a href="http://wpa.qq.com/msgrd?v=3&amp;uin=2851298881&amp;site=qq&amp;menu=yes" target="_blank">
-					<img border="0" src="static/picture/2e6f46e939194e72ac8bced9350761f3.gif" alt="点击咨询" /> 商务合作
-				</a>
-			</li>
-			<li>
-				<a href="http://wpa.qq.com/msgrd?v=3&amp;uin=2851298881&amp;site=qq&amp;menu=yes" target="_blank">
-					<img border="0" src="static/picture/2e6f46e939194e72ac8bced9350761f3.gif" alt="点击咨询" /> 投诉建议
-				</a>
-			</li>
-		</ul>
-		
-		<div id="gongdanlink"><a href="https://my.laoxuehost.com/submitticket.php" target="_blank"><i class="fa fa-comments"></i>提交工单</a></div>
-		<div id="helplink"><a href="http://help.laoxuehost.com/" target="_blank"><i class="fa fa-question-circle"></i>帮助中心</a></div>
-	</div>
-</div>
-<script type="text/javascript">
-	$(document).ready(function(){
-		var elm_kefu = $('#kefu');
-		var elm_title = $('#kefutitle');
-		var is_open = false;
-		elm_title.click(function(){
-			if(is_open) {
-				elm_title.css('background-position', '0px');
-				elm_kefu.animate({right:'-152px',height:'160px'}, 500);
-				is_open = false;
-			} else {
-				elm_title.css('background-position', '-40px');
-				elm_kefu.animate({right:'10px',height:'373px'}, 500);
-				is_open = true;
-			}
-		});
-	});
-</script>
-
-<script type='text/javascript' src='static/js/wp-embed.min.js'></script>
-</body>
-</html>
-<!-- Dynamic page generated in 2.151 seconds. -->
-<!-- Cached page generated by WP-Super-Cache on 2019-11-11 15:04:39 -->
-
-<!-- Compression = gzip -->

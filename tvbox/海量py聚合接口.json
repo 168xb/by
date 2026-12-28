@@ -1751,7 +1751,7 @@
     },
     {
       "key": "py_星辰4k",
-      "name": "🦅星辰4k|[1080p]",
+      "name": "🦅星辰4k|[1080P]",
       "type": 3,
       "api": "https://github.880824.xyz/https://raw.githubusercontent.com/energy65/yl-zy/main/星辰4k.py",
       "searchable": 1,
@@ -2012,7 +2012,7 @@
     },
     {
       "key": "荐片",
-      "name": "荐片.py",
+      "name": "荐片.py[1080P]",
       "type": 3,
       "api": "https://github.880824.xyz/https://raw.githubusercontent.com/energy65/yl-zy/main/荐片.py",
       "searchable": 1,
@@ -3074,7 +3074,7 @@
     },
     {
       "key": "飞快TV.py",
-      "name": "👌飞快TV|[1080p]",
+      "name": "👌飞快TV|[1080P]",
       "type": 3,
       "api": "https://github.880824.xyz/https://raw.githubusercontent.com/energy65/yl-zy/main/飞快TV.py",
       "searchable": 1,
@@ -3185,6 +3185,15 @@
       "name": "Emby",
       "type": 3,
       "api": "https://meow.668yun.top/api/s/l43GNls2iZsvr6em51X5xr66DTRrhdZJ/Emby4K.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "健身bili",
+      "name": "健身┃[教育学习]",
+      "type": 3,
+      "api": "https://github.880824.xyz/https://raw.githubusercontent.com/energy65/yl-zy/main/健身.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
