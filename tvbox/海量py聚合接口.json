@@ -2410,7 +2410,7 @@
       "key": "影",
       "name": "影",
       "type": 3,
-      "api": "https://meow.668yun.top/api/s/NR4CtxMmpYPj4nf1KkkhpDYaH0hX5nC3/影探4K.py",
+      "api": "https://meow.668yun.top/api/s/PsiRUxXiULlCxTgXqicRIvzZV21bayx1/影探.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -3194,6 +3194,33 @@
       "name": "健身┃[教育学习]",
       "type": 3,
       "api": "https://ghproxy.imciel.com/https://raw.githubusercontent.com/energy65/yl-zy/main/健身.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "4k专区.py",
+      "name": "👌4k专区┃[4k]",
+      "type": 3,
+      "api": "https://ghproxy.imciel.com/https://raw.githubusercontent.com/energy65/yl-zy/main/4k专区.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "110_秒看4K.py.py",
+      "name": "👌秒看4K┃[4k]",
+      "type": 3,
+      "api": "https://ghproxy.imciel.com/https://raw.githubusercontent.com/energy65/yl-zy/main/110_秒看4K.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "111_聚合4K.py",
+      "name": "👌聚合4K[4k]",
+      "type": 3,
+      "api": "https://ghproxy.imciel.com/https://raw.githubusercontent.com/energy65/yl-zy/main/111_聚合4K.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
