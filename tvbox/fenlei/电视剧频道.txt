@@ -9,7 +9,7 @@ CCTV怀旧剧场,http://106.5.101.198:4022/udp/239.252.219.90:5140
 CCTV怀旧剧场,http://106.57.0.82:55555/rtp/239.200.200.85:8032
 CCTV怀旧剧场,http://106.59.3.189:55555/rtp/239.200.200.85:8032
 CCTV怀旧剧场,http://107.150.60.122/live/hjjc.m3u8
-CCTV怀旧剧场,http://110.178.145.152:8188/udp/239.1.1.95:8095
+CCTV怀旧剧场,http://110.178.145.4:8188/udp/239.1.1.95:8095
 CCTV怀旧剧场,http://110.42.52.180:6688/live/live.php?token=D4Ny3ZeP&id=cctvhjjcpd&zy.m3u8@0@1@@token@user_agent@CCTV怀旧剧场
 CCTV怀旧剧场,http://110.42.52.180:6688/live/live.php?token=yyabU8vdlG67&id=cctvhjjcpd&zy.m3u8@0@1@@token@user_agent@CCTV怀旧剧场
 CCTV怀旧剧场,http://111.122.65.130:4000/rtp/238.255.2.33:5999
@@ -21,7 +21,9 @@ CCTV怀旧剧场,http://117.8.142.103:8834/rtp/225.1.2.173:5002
 CCTV怀旧剧场,http://117.8.142.28:8834/rtp/225.1.2.173:5002
 CCTV怀旧剧场,http://117.9.44.54:8188/rtp/225.1.2.173:5002
 CCTV怀旧剧场,http://117.9.45.2:4022/rtp/225.1.2.173:5002
+CCTV怀旧剧场,http://120.0.59.74:8188/rtp/239.253.93.252:6430
 CCTV怀旧剧场,http://120.76.248.139/live/bfgd/4200000224.m3u8
+CCTV怀旧剧场,http://121.19.134.200:808/tsfile/live/1035_1.m3u8?key=txiptv&playlive=1&authid=0$河北联通酒店
 CCTV怀旧剧场,http://121.29.90.151:7077/rtp/239.253.93.252:6430
 CCTV怀旧剧场,http://122.189.103.42:8010/rtp/228.0.0.237:6108
 CCTV怀旧剧场,http://124.112.189.4:4022/rtp/238.1.79.61:4624
@@ -31,25 +33,27 @@ CCTV怀旧剧场,http://173.208.212.130:8181/720p/hjjc.m3u8
 CCTV怀旧剧场,http://175.164.191.239:8188/rtp/232.0.0.38:1234
 CCTV怀旧剧场,http://180.154.73.187:58888/rtp/233.18.204.182:5140
 CCTV怀旧剧场,http://180.165.22.192:4022/rtp/233.18.204.182:5140
-CCTV怀旧剧场,http://180.165.43.100:4022/rtp/233.18.204.182:5140
 CCTV怀旧剧场,http://180.165.56.206:4022/rtp/233.18.204.182:5140
 CCTV怀旧剧场,http://180.165.58.191:4022/rtp/233.18.204.182:5140
+CCTV怀旧剧场,http://183.165.36.253:4022/rtp/238.1.79.61:4624
 CCTV怀旧剧场,http://202.99.136.208:8188/rtp/239.253.93.252:6430
 CCTV怀旧剧场,http://207.56.13.146:81/cdnlive/hjjc.m3u8
+CCTV怀旧剧场,http://218.1.223.103:4022/rtp/233.18.204.182:5140
 CCTV怀旧剧场,http://221.7.49.226:50085/tsfile/live/0017_6.m3u8?key=txiptv&playlive=1&authid=0
-CCTV怀旧剧场,http://223.10.164.163:8459/udp/239.1.1.95:8095
+CCTV怀旧剧场,http://223.10.161.23:8459/udp/239.1.1.95:8095
 CCTV怀旧剧场,http://223.8.181.226:8066/udp/239.1.1.95:8095
 CCTV怀旧剧场,http://36.106.104.2:8118/rtp/239.5.1.122:5000
 CCTV怀旧剧场,http://38.75.136.137:98/gslb/dsdqbv/hjjc.m3u8?auth=test20251009
 CCTV怀旧剧场,http://39.135.126.62/hwottcdn1.ln.chinamobile.com/PLTV/11/224/3221227733/index.m3u8
+CCTV怀旧剧场,http://60.17.43.39:8089/rtp/232.0.0.38:1234
 CCTV怀旧剧场,http://60.30.67.44:8834/rtp/225.1.2.173:5002
 CCTV怀旧剧场,http://60.30.67.45:8834/rtp/225.1.2.173:5002
-CCTV怀旧剧场,http://60.4.28.142:4000/rtp/239.253.93.252:6430
 CCTV怀旧剧场,http://60.4.28.38:8077/rtp/239.253.93.252:6430
 CCTV怀旧剧场,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hjjc
 CCTV怀旧剧场,http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000002495/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 CCTV怀旧剧场,http://bztv.tvbus.cc:8081/cdnlive/hjjc.m3u8
 CCTV怀旧剧场,http://dassby.qqff.top:99/live/怀旧剧场/index.m3u8
+CCTV怀旧剧场,http://rihou.cc:555/tv/CCTV怀旧剧场
 CCTV怀旧剧场,http://t8622699o8.vicp.fun:60024/tptv/G_NVXINGSS-CQ.m3u8
 CCTV怀旧剧场,http://tsl.9kds.com:7088/rtp/239.253.93.252:6430
 CCTV怀旧剧场,https://iptv.raind.fun/relay/ysp-cctvhjjc.m3u8
@@ -70,7 +74,7 @@ CCTV第一剧场,http://106.5.101.198:4022/udp/239.252.219.86:5140
 CCTV第一剧场,http://106.57.0.82:55555/rtp/239.200.200.82:8004
 CCTV第一剧场,http://106.59.3.189:55555/rtp/239.200.200.82:8004
 CCTV第一剧场,http://107.150.60.122/live/dyjc.m3u8
-CCTV第一剧场,http://110.178.145.152:8188/udp/239.1.1.94:8094
+CCTV第一剧场,http://110.178.145.4:8188/udp/239.1.1.94:8094
 CCTV第一剧场,http://110.42.52.180:6688/live/live.php?token=D4Ny3ZeP&id=cctvdyjcpd&zy.m3u8@0@1@@token@user_agent@CCTV第一剧场
 CCTV第一剧场,http://110.42.52.180:6688/live/live.php?token=yyabU8vdlG67&id=cctvdyjcpd&zy.m3u8@0@1@@token@user_agent@CCTV第一剧场
 CCTV第一剧场,http://111.122.65.130:4000/rtp/238.255.2.25:5999
@@ -82,6 +86,8 @@ CCTV第一剧场,http://117.8.142.103:8834/rtp/225.1.2.175:5002
 CCTV第一剧场,http://117.8.142.28:8834/rtp/225.1.2.175:5002
 CCTV第一剧场,http://117.9.44.54:8188/rtp/225.1.2.175:5002
 CCTV第一剧场,http://117.9.45.2:4022/rtp/225.1.2.175:5002
+CCTV第一剧场,http://120.0.59.74:8188/rtp/239.253.93.138:6428
+CCTV第一剧场,http://121.19.134.200:808/tsfile/live/1033_1.m3u8?key=txiptv&playlive=1&authid=0$河北联通酒店
 CCTV第一剧场,http://121.29.90.151:7077/rtp/239.253.93.138:6428
 CCTV第一剧场,http://122.189.103.42:8010/rtp/228.0.0.235:6108
 CCTV第一剧场,http://124.112.189.4:4022/rtp/238.1.79.63:4640
@@ -90,27 +96,30 @@ CCTV第一剧场,http://173.208.212.130:8181/720p/dyjc.m3u8
 CCTV第一剧场,http://175.164.191.239:8188/rtp/232.0.0.29:1234
 CCTV第一剧场,http://180.154.73.187:58888/rtp/233.18.204.184:5140
 CCTV第一剧场,http://180.165.22.192:4022/rtp/233.18.204.184:5140
-CCTV第一剧场,http://180.165.43.100:4022/rtp/233.18.204.184:5140
 CCTV第一剧场,http://180.165.56.206:4022/rtp/233.18.204.184:5140
 CCTV第一剧场,http://180.165.58.191:4022/rtp/233.18.204.184:5140
+CCTV第一剧场,http://183.165.36.253:4022/rtp/238.1.79.63:4640
 CCTV第一剧场,http://192.151.150.154/live/dyjc.m3u8
 CCTV第一剧场,http://202.99.136.208:8188/rtp/239.253.93.138:6428
 CCTV第一剧场,http://207.56.13.146:81/cdnlive/dyjc.m3u8
+CCTV第一剧场,http://218.1.223.103:4022/rtp/233.18.204.184:5140
 CCTV第一剧场,http://221.7.49.226:50085/tsfile/live/0018_4.m3u8?key=txiptv&playlive=1&authid=0
-CCTV第一剧场,http://223.10.164.163:8459/udp/239.1.1.94:8094
+CCTV第一剧场,http://223.10.161.23:8459/udp/239.1.1.94:8094
 CCTV第一剧场,http://223.8.181.226:8066/udp/239.1.1.94:8094
 CCTV第一剧场,http://36.106.104.2:8118/rtp/239.5.1.121:5000
 CCTV第一剧场,http://38.75.136.137:98/gslb/dsdqbv/dyjc.m3u8?auth=test20251009
 CCTV第一剧场,http://39.135.126.62/hwottcdn1.ln.chinamobile.com/PLTV/11/224/3221227730/index.m3u8
+CCTV第一剧场,http://60.17.43.39:8089/rtp/232.0.0.29:1234
 CCTV第一剧场,http://60.30.67.44:8834/rtp/225.1.2.175:5002
 CCTV第一剧场,http://60.30.67.45:8834/rtp/225.1.2.175:5002
-CCTV第一剧场,http://60.4.28.142:4000/rtp/239.253.93.138:6428
 CCTV第一剧场,http://60.4.28.38:8077/rtp/239.253.93.138:6428
 CCTV第一剧场,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dyjc
 CCTV第一剧场,http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000002498/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 CCTV第一剧场,http://bztv.tvbus.cc:8081/cdnlive/dyjc.m3u8
 CCTV第一剧场,http://dassby.qqff.top:99/live/第一剧场/index.m3u8
+CCTV第一剧场,http://rihou.cc:555/tv/CCTV第一剧场
 CCTV第一剧场,http://tsl.9kds.com:7088/rtp/239.253.93.138:6428
+CCTV第一剧场,http://www.lizhinas.top:1009/rtp/239.252.219.86:5140
 CCTV第一剧场,https://iptv.raind.fun/relay/ysp-cctvdyjc.m3u8
 CCTV第一剧场,https://live.264788.xyz/channel/diyijuchang?streamid=d81e188b59ece96b7e8f1ce34aea3ef8&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 CCTV第一剧场,https://live.264788.xyz/channel/diyijuchang?streamid=e9b0fb1ca135a4aeae12944494883794&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
@@ -128,7 +137,7 @@ CCTV风云剧场,http://104.152.209.49:8181/720p/fyjc.m3u8
 CCTV风云剧场,http://106.5.101.198:4022/udp/239.252.219.89:5140
 CCTV风云剧场,http://106.57.0.82:55555/rtp/239.200.200.84:8016
 CCTV风云剧场,http://106.59.3.189:55555/rtp/239.200.200.84:8016
-CCTV风云剧场,http://110.178.145.152:8188/udp/239.1.1.93:8093
+CCTV风云剧场,http://110.178.145.4:8188/udp/239.1.1.93:8093
 CCTV风云剧场,http://110.42.52.180:6688/live/live.php?token=D4Ny3ZeP&id=cctvfyjcpd&zy.m3u8@0@1@@token@user_agent@CCTV风云剧场
 CCTV风云剧场,http://110.42.52.180:6688/live/live.php?token=yyabU8vdlG67&id=cctvfyjcpd&zy.m3u8@0@1@@token@user_agent@CCTV风云剧场
 CCTV风云剧场,http://111.122.65.130:4000/rtp/238.255.2.28:5999
@@ -139,6 +148,8 @@ CCTV风云剧场,http://117.8.142.103:8834/rtp/225.1.2.174:5002
 CCTV风云剧场,http://117.8.142.28:8834/rtp/225.1.2.174:5002
 CCTV风云剧场,http://117.9.44.54:8188/rtp/225.1.2.174:5002
 CCTV风云剧场,http://117.9.45.2:4022/rtp/225.1.2.174:5002
+CCTV风云剧场,http://120.0.59.74:8188/rtp/239.253.93.251:6429
+CCTV风云剧场,http://121.19.134.200:808/tsfile/live/1034_1.m3u8?key=txiptv&playlive=1&authid=0$河北联通酒店
 CCTV风云剧场,http://121.29.90.151:7077/rtp/239.253.93.251:6429
 CCTV风云剧场,http://124.112.189.4:4022/rtp/238.1.79.62:4632
 CCTV风云剧场,http://124.235.218.154:8800/rtp/239.37.0.114:5540
@@ -146,26 +157,30 @@ CCTV风云剧场,http://173.208.212.130:8181/720p/fyjc.m3u8
 CCTV风云剧场,http://175.164.191.239:8188/rtp/232.0.0.45:1234
 CCTV风云剧场,http://180.154.73.187:58888/rtp/233.18.204.183:5140
 CCTV风云剧场,http://180.165.22.192:4022/rtp/233.18.204.183:5140
-CCTV风云剧场,http://180.165.43.100:4022/rtp/233.18.204.183:5140
 CCTV风云剧场,http://180.165.56.206:4022/rtp/233.18.204.183:5140
 CCTV风云剧场,http://180.165.58.191:4022/rtp/233.18.204.183:5140
+CCTV风云剧场,http://183.165.36.253:4022/rtp/238.1.79.62:4632
 CCTV风云剧场,http://192.151.150.154/live/fyjc.m3u8
+CCTV风云剧场,http://198.204.228.26/live/fyjc.m3u8
 CCTV风云剧场,http://202.99.136.208:8188/rtp/239.253.93.251:6429
 CCTV风云剧场,http://207.56.13.146:81/cdnlive/fyjc.m3u8
+CCTV风云剧场,http://218.1.223.103:4022/rtp/233.18.204.183:5140
 CCTV风云剧场,http://221.7.49.226:50085/tsfile/live/0017_7.m3u8?key=txiptv&playlive=1&authid=0
-CCTV风云剧场,http://223.10.164.163:8459/udp/239.1.1.93:8093
+CCTV风云剧场,http://223.10.161.23:8459/udp/239.1.1.93:8093
 CCTV风云剧场,http://223.8.181.226:8066/udp/239.1.1.93:8093
 CCTV风云剧场,http://36.106.104.2:8118/rtp/239.5.1.123:5000
 CCTV风云剧场,http://39.135.126.62/hwottcdn1.ln.chinamobile.com/PLTV/11/224/3221227736/index.m3u8
+CCTV风云剧场,http://60.17.43.39:8089/rtp/232.0.0.45:1234
 CCTV风云剧场,http://60.30.67.44:8834/rtp/225.1.2.174:5002
 CCTV风云剧场,http://60.30.67.45:8834/rtp/225.1.2.174:5002
-CCTV风云剧场,http://60.4.28.142:4000/rtp/239.253.93.251:6429
 CCTV风云剧场,http://60.4.28.38:8077/rtp/239.253.93.251:6429
 CCTV风云剧场,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=fyjc
 CCTV风云剧场,http://[2409:8087:7000:20:1000::22]:6060/yinhe/2/ch00000090990000002505/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 CCTV风云剧场,http://bztv.tvbus.cc:8081/cdnlive/fyjc.m3u8
 CCTV风云剧场,http://dassby.qqff.top:99/live/风云剧场/index.m3u8
+CCTV风云剧场,http://rihou.cc:555/tv/CCTV风云剧场
 CCTV风云剧场,http://tsl.9kds.com:7088/rtp/239.253.93.251:6429
+CCTV风云剧场,http://www.lizhinas.top:1009/rtp/239.252.219.89:5140
 CCTV风云剧场,https://iptv.raind.fun/relay/ysp-cctvfyjc.m3u8
 CCTV风云剧场-,http://60.10.139.113:8801/hls/66/index.m3u8
 CCTV风云剧场|飞扬直播,http://38.75.136.137:98/gslb/dsdqpub/fyjc.m3u8?auth=testpub
@@ -184,7 +199,8 @@ HK| TVBS ASIA,http://mag.trexlive.me:80/play/live.php?extension=ts&mac=00:1B:79:
 HK| TVBS ASIA,http://mag.trexlive.me:80/play/live.php?extension=ts&mac=00:1B:79:F8:48:30&stream=153507
 IPTV8电视剧,http://106.5.101.198:4022/rtp/239.252.220.143:5140
 IPTV8电视剧,http://123.179.60.234:4022/rtp/239.29.1.21:5001
-IPTV8电视剧,http://14.109.225.8:4022/rtp/235.254.198.16:1340
+IPTV8电视剧,http://14.109.224.87:8181/rtp/235.254.198.16:1340
+IPTV8电视剧,http://14.109.225.170:8181/rtp/235.254.198.16:1340
 IPTV8电视剧,http://222.86.13.51:9999/rtp/235.254.198.16:1340
 IPTV 淘剧场,http://123.112.208.143:4022/rtp/239.3.1.95:8001
 IPTV 淘剧场,http://bj-zb-lt.sohu.blog:4000/rtp/239.3.1.95:8001
@@ -251,6 +267,7 @@ NewTV超级电视剧[1920*1080],http://39.134.67.148/ottrrs.hl.chinamobile.com/h
 Now剧集,http://hls-pull-wicketpw.speedws.com/live/tpDBWXTxdhzoUu1gnH20ubQyeRGHXkgd39g6Lls5gDyvqoOh0v.flv
 Now剧集,http://rihou.cc:555/tv/[Hk]Now剧集
 Q版三国剧集,http://rihou.cc:555/huyad.php?id=29465871
+TVB--功夫台,https://ali.hlspull.yximgs.com/live/12344.flv
 TVB-奖门人,https://hrtv.118138.xyz/hr/VFZCLeWllumXqOS6ug.m3u8
 TVB-獎門人,http://iptv.4666888.xyz/iptv2A.php?id=31
 TVB-翡翠频道,http://mytv.cdn.loc.cc/o12.php?id=fct
@@ -268,41 +285,43 @@ TVB1,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709426.m3u
 TVB1,https://cdn.qd.je/163189/tvb1
 TVB1,https://cdn6.cc.cd/163189/tvb1
 TVB1,https://hrtv.118138.xyz/hr/VFZCMQ.m3u8
-TVB1,https://tv123.cc.cd/live.php?ch=2347&sid=a9db3eac76efe4ba69120c73e447ebb8&exp=1798584563&sig=5cba68885b2f82eb2b546237798d567c91feb06923a9ff9aca1032126aa1b698
-TVB1,https://tv123.cc.cd/live.php?ch=2577&sid=a9db3eac76efe4ba69120c73e447ebb8&exp=1798584563&sig=d427056af0fb091f219100b1b85bfd18735ee99f76d4f848723ec4fa6a5ece65
-TVB1,https://tv123.cc.cd/live.php?ch=509&sid=a9db3eac76efe4ba69120c73e447ebb8&exp=1798584563&sig=13eed6fc47eef7d72286fa1b0baa414888b6338dce9c42839b543e8d3f6ee200
-TVB1,https://tv123.cc.cd/live.php?ch=579&sid=a9db3eac76efe4ba69120c73e447ebb8&exp=1798584563&sig=be7b86f458fe33dbf2d4476daf682e7c94abfff57349a6b606b60a3b4bc2f499
-TVB1,https://tv123.cc.cd/live.php?ch=916&sid=a9db3eac76efe4ba69120c73e447ebb8&exp=1798584563&sig=d0e76ab533b99718433b9c21d16e50f17d0fc461d4bc3474bd2bc5a1d3a7b06a
+TVB1,https://jackcdn6.946985.qzz.io/live/tvb1/stream.m3u8
+TVB1,https://tv123.cc.cd/live.php?ch=2366&sid=c555eaf7b94d4580af43a91670c9259f&exp=1798670477&sig=2aa68b67bd6361177f05f93dbc5fe52a0afc37c1af7d20354624182d2ff427ae
+TVB1,https://tv123.cc.cd/live.php?ch=2596&sid=c555eaf7b94d4580af43a91670c9259f&exp=1798670477&sig=9654a804bc9cc6bdfade1e2a57553faa3a47271cc2ace3a2e0ddfb2c9b480a84
+TVB1,https://tv123.cc.cd/live.php?ch=528&sid=c555eaf7b94d4580af43a91670c9259f&exp=1798670477&sig=dd07b8cdff2b57cb05b996ecaa8c72855bdd23691495e4e3716b4055cd0ea1f0
+TVB1,https://tv123.cc.cd/live.php?ch=598&sid=c555eaf7b94d4580af43a91670c9259f&exp=1798670477&sig=8af172b340f7e12717a361011702c284dce716f348e78eb1d5f4bfc5bb872dff
+TVB1,https://tv123.cc.cd/live.php?ch=935&sid=c555eaf7b94d4580af43a91670c9259f&exp=1798670477&sig=30974bbd0dbd9c3092a488152ee41f349cfccd4df97e42a298f4f5b37a15a590
 TVB1 (Chinese),http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/219180
 TVB 18台,http://103.38.82.178:5009/live/1144316.m3u8
 TVBaby,https://goodiptv.club/huya/23865164
 TVBaby,https://lunbo.ottiptv.cc/huya/23865164
 TVB Asia,https://smart.dxjc.pp.ua/smart.php?id=Tvbasia&token=tmxk
-TVB Asia,https://tv123.cc.cd/live.php?ch=1756&sid=a9db3eac76efe4ba69120c73e447ebb8&exp=1798584563&sig=675fb03a495f77d808ed0bf8254082408d94c646b5a4d597c7e640130e1c4b0a
+TVB Asia,https://tv123.cc.cd/live.php?ch=1775&sid=c555eaf7b94d4580af43a91670c9259f&exp=1798670477&sig=189a4e7583e48c194135fb2f565f62d5f62712f5106959e573e42c4b73e60c0c
 TVB Chinese,http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/219181
 TVB Classic,https://smart.dxjc.pp.ua/smart.php?id=Tvbclassic&token=tmxk
-TVB Classic,https://tv123.cc.cd/live.php?ch=1758&sid=a9db3eac76efe4ba69120c73e447ebb8&exp=1798584563&sig=2b0daaae6bc5e3eedf28ee219820f38bbf402a559a0f1cbdc732b7133c7e393a
+TVB Classic,https://tv123.cc.cd/live.php?ch=1777&sid=c555eaf7b94d4580af43a91670c9259f&exp=1798670477&sig=eca02c553476b29f4e47552201d3a17cb41a32e94c64aeba758bb0c9c9179d65
 TVB DRAMA,http://line.tivi-one.net:80/play/live.php?extension=ts&mac=00:1A:79:C6:EE:76&stream=1495602
 TVB DRAMA,http://ysift55.xyz/live/1N1A4E5/6A26711JL935TUU/269830.ts
 TVB DRAMA,https://amg01868-amg01868c5-tvbanywhere-us-4493.playouts.now.amagi.tv/playlist/amg01868-tvbusa-tvbdrama-tvbanywhereus/playlist.m3u8
-TVB Drama,https://tv123.cc.cd/live.php?ch=2349&sid=a9db3eac76efe4ba69120c73e447ebb8&exp=1798584563&sig=2e6cf96c2edf04012a3ff76df01c079ffee8440abb7dc4a6000c560be9b1712a
-TVB Drama,https://tv123.cc.cd/live.php?ch=581&sid=a9db3eac76efe4ba69120c73e447ebb8&exp=1798584563&sig=afaf6f2393952338974d23177c4b6c467af94f40361296d435e32f24aec0b8f8
-TVB Drama,https://tv123.cc.cd/live.php?ch=914&sid=a9db3eac76efe4ba69120c73e447ebb8&exp=1798584563&sig=f8e3376b161ac07e20655de1768215506ebdcc69d57614a03b80b8fc9d134236
+TVB Drama,https://tv123.cc.cd/live.php?ch=2368&sid=c555eaf7b94d4580af43a91670c9259f&exp=1798670477&sig=020d2bc3b9d5ab368b0eee8b73ef44b02881a794fc6fb5ff32efea59842a4868
+TVB Drama,https://tv123.cc.cd/live.php?ch=600&sid=c555eaf7b94d4580af43a91670c9259f&exp=1798670477&sig=e532dc6cc3d8206e297dda58f64365b553b5be7ebf70bbc0c693945bad6302c5
+TVB Drama,https://tv123.cc.cd/live.php?ch=933&sid=c555eaf7b94d4580af43a91670c9259f&exp=1798670477&sig=23d4564f0b5bbe096fb395d4653c6a1088c01bc5ac05449faf9955dd5d54fdb8
 TVB Drama (Chinese),http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/219182
 TVBE,https://hrtv.118138.xyz/hr/VFZCRQ.m3u8
-TVBE,https://tv123.cc.cd/live.php?ch=915&sid=a9db3eac76efe4ba69120c73e447ebb8&exp=1798584563&sig=bf3cda1a2440d0150a858d82cf38cfa8b3250e6f43301c5a321103f658b2aac1
+TVBE,https://tv123.cc.cd/live.php?ch=934&sid=c555eaf7b94d4580af43a91670c9259f&exp=1798670477&sig=2452b3e2f6f5060a2d6aed3134bd1d3788b594ae6d8f5f0f3f6cf28abb3c8ed1
 TVBe,http://103.38.82.178:5009/live/1201204.m3u8
 TVBe,http://ysift55.xyz/live/1N1A4E5/6A26711JL935TUU/269832.ts
-TVBe,https://tv123.cc.cd/live.php?ch=2348&sid=a9db3eac76efe4ba69120c73e447ebb8&exp=1798584563&sig=687f5917f46f15dfa04a640017992b8f296a02f2154e38468d618d4fa4edcd9d
+TVBe,https://tv123.cc.cd/live.php?ch=2367&sid=c555eaf7b94d4580af43a91670c9259f&exp=1798670477&sig=cc3638aad90fe3baa15cba0339ba2940ba6a994144b8928ee0eeb2245d43260b
 TVBe (Chinese),http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/219183
 TVB E-NEWS,http://31.43.191.125:8080/restream/restream/34660
 TVB Entertainment,https://smart.dxjc.pp.ua/smart.php?id=Tvbentertainment&token=tmxk
-TVB Entertainment,https://tv123.cc.cd/live.php?ch=1757&sid=a9db3eac76efe4ba69120c73e447ebb8&exp=1798584563&sig=b7f2db9e1315d548362b735bdaa3f1390d74e7b08b2f9befb3a0b1aa93f47225
+TVB Entertainment,https://tv123.cc.cd/live.php?ch=1776&sid=c555eaf7b94d4580af43a91670c9259f&exp=1798670477&sig=5bd2652d61702acae5f20d3f940382a3f06b9a600121c089a32a83abc6aa3b05
 TVBJ,http://31.43.191.125:8080/restream/restream/34558
-TVBJ-1,https://tv123.cc.cd/live.php?ch=913&sid=a9db3eac76efe4ba69120c73e447ebb8&exp=1798584563&sig=df5c8a801b8e778f921063cb8064c7d4b3132b5c5986a4e87967e72306258a90
+TVBJ-1,https://tv123.cc.cd/live.php?ch=932&sid=c555eaf7b94d4580af43a91670c9259f&exp=1798670477&sig=65d2f48330b6145c4da844dc31a3da198f43d3442faa6164510eee0b35f45c1c
 TVB J1,http://185.243.7.13:80/play/live.php?mac=00:1A:79:45:5E:9A&stream=153396&extension=ts&play_token=ICdnbP1fWe
 TVB J1,http://185.243.7.13:80/play/live.php?mac=00:1A:79:45:5E:9A&stream=153401&extension=ts&play_token=zUkGQ70Vue
 TVB J1,http://php.jdshipin.com/TVOD/iptv.php?id=tvbj1
+TVBJ1,http://aktv.top/AKTV/live/aktv/null-17/AKTV.m3u8
 TVBJ1,http://cc.123.rr.kg/163189/j1
 TVBJ1,http://cdn3.163189.xyz/live/j1/stream.m3u8
 TVBJ1,http://cdn6.123.rr.kg/163189/j1
@@ -313,37 +332,43 @@ TVBJ1,https://bcovlive-a.akamaihd.net/e360e3f9895c4fae99b133ec8dc20f01/us-west-2
 TVBJ1,https://cc.123.rr.kg/163189/j1
 TVBJ1,https://cdn6.cc.cd/163189/j1
 TVBJ1,https://hrtv.118138.xyz/hr/VFZCSjE.m3u8
-TVBJ1,https://tv123.cc.cd/live.php?ch=2351&sid=a9db3eac76efe4ba69120c73e447ebb8&exp=1798584563&sig=53fc276aa2478195c4f807bbf9017771d04d764e7390f3ebab631adf0aadd002
-TVBJ1,https://tv123.cc.cd/live.php?ch=2578&sid=a9db3eac76efe4ba69120c73e447ebb8&exp=1798584563&sig=1195947ac5abd3ccfb761eaa02f8910f5c869151d97ce46b54669b908e30bb1b
-TVBJ1,https://tv123.cc.cd/live.php?ch=580&sid=a9db3eac76efe4ba69120c73e447ebb8&exp=1798584563&sig=2e80e04ef422e1136f986da10128314ad55edfb86a4d41accd50b03756886829
+TVBJ1,https://jackcdn6.946985.qzz.io/live/j1/stream.m3u8
+TVBJ1,https://tv123.cc.cd/live.php?ch=2370&sid=c555eaf7b94d4580af43a91670c9259f&exp=1798670477&sig=435d512c44f2779b61a1a4a61365703fca08f84b8a47098267523522900dac62
+TVBJ1,https://tv123.cc.cd/live.php?ch=2597&sid=c555eaf7b94d4580af43a91670c9259f&exp=1798670477&sig=ad65032ad65206af1b35cb3ecbe32a3234573d65be8abc3db614f9e8a9157b53
+TVBJ1,https://tv123.cc.cd/live.php?ch=599&sid=c555eaf7b94d4580af43a91670c9259f&exp=1798670477&sig=e9fb7025217755138966ed6067625f1034a35d24ef2f86f63bbd0b8f7305d28e
 TVBj1,https://cdn.qd.je/163189/j1
-TVBj1,https://tv123.cc.cd/live.php?ch=510&sid=a9db3eac76efe4ba69120c73e447ebb8&exp=1798584563&sig=ff270201815464ba32565694725b26b67a0cf40d0ae6e837c7ef8241b435d259
+TVBj1,https://tv123.cc.cd/live.php?ch=529&sid=c555eaf7b94d4580af43a91670c9259f&exp=1798670477&sig=9235bd20ae0843a891cb51160542373b07b1b1f45f090a5d7afaa4082878ac02
 TVB J1 (Chinese),http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/219184
 TVBJ1 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709490.m3u8
 TVBJ1美,http://php.jdshipin.com/PLTV/iptv.php?id=j1
 TVBJ1美,http://php.jdshipin.com/PLTV/iptv.php?id=tvbj1
 TVB J2,https://hrtv.118138.xyz/hr/VFZCIEoy.m3u8
 TVB Jade,https://smart.dxjc.pp.ua/smart.php?id=Tvbjade&token=tmxk
-TVB Jade,https://tv123.cc.cd/live.php?ch=1750&sid=a9db3eac76efe4ba69120c73e447ebb8&exp=1798584563&sig=b50ce1e4e8ad589c3c3bc7bbe5b61fae9d299769e7dc2ef081edc43c90d709a0
-TVB Jade,https://tv123.cc.cd/live.php?ch=575&sid=a9db3eac76efe4ba69120c73e447ebb8&exp=1798584563&sig=b21c198ee73adf88b10aea8ae31af5352bf6395b96986ae3bf238b875fe726af
-TVB Jade,https://tv123.cc.cd/live.php?ch=576&sid=a9db3eac76efe4ba69120c73e447ebb8&exp=1798584563&sig=ada90b64a73bfdedf2ab6f1b2d2e2bdc076bc5ce3c632926a1a15e0782d4c466
-TVB Jade,https://tv123.cc.cd/live.php?ch=577&sid=a9db3eac76efe4ba69120c73e447ebb8&exp=1798584563&sig=4081994659c5ff5e348354acafacc8ab074c8b66c36d3f1665793afc7cc3c308
-TVB Jade,https://tv123.cc.cd/live.php?ch=578&sid=a9db3eac76efe4ba69120c73e447ebb8&exp=1798584563&sig=55d2c8b133c7bdb73372a632a754c32edd2c77b545c93bfd25a7ebe22c7950c8
-TVB Jade HD,https://tv123.cc.cd/live.php?ch=2598&sid=a9db3eac76efe4ba69120c73e447ebb8&exp=1798584563&sig=beb1c3a3167d24443d4b07d7da57dd98c3f44b8e36275e0cad5b08a1acca661e
-TVB Jade HD,https://tv123.cc.cd/live.php?ch=2608&sid=a9db3eac76efe4ba69120c73e447ebb8&exp=1798584563&sig=04dd4f1369bce169c969946d36c7972bb15bb9edf0b7e42afe0d85ddfc807791
-TVB Jade HD,https://tv123.cc.cd/live.php?ch=2609&sid=a9db3eac76efe4ba69120c73e447ebb8&exp=1798584563&sig=98b6b6862b8775e87ae9e148b91a191178c8a624bde082ab7f91952ad01cfddb
-TVB Jade HD,https://tv123.cc.cd/live.php?ch=2610&sid=a9db3eac76efe4ba69120c73e447ebb8&exp=1798584563&sig=acb70bd94f6fd3c37d20ad425721e88c0d13b75ef92a065f6258471d787f008a
-TVB News,https://tv123.cc.cd/live.php?ch=2350&sid=a9db3eac76efe4ba69120c73e447ebb8&exp=1798584563&sig=44153432da0ff182bc8bebe401213d42d35524e0c412620ef349d94bd575b962
+TVB Jade,https://tv123.cc.cd/live.php?ch=1769&sid=c555eaf7b94d4580af43a91670c9259f&exp=1798670477&sig=ec23b5a14effe2d5d21776997cd06055982c9e2aa3af3039e174a18f1ed88423
+TVB Jade,https://tv123.cc.cd/live.php?ch=594&sid=c555eaf7b94d4580af43a91670c9259f&exp=1798670477&sig=a7ca6f19667b9067c14e359f49cf05760683ed6c0de5fa51251ffd5df4c801b3
+TVB Jade,https://tv123.cc.cd/live.php?ch=595&sid=c555eaf7b94d4580af43a91670c9259f&exp=1798670477&sig=08dbdfd658fd9c63a3c2f3a593476f178cd80c9df41bee8b4053e4a49360f8c4
+TVB Jade,https://tv123.cc.cd/live.php?ch=596&sid=c555eaf7b94d4580af43a91670c9259f&exp=1798670477&sig=cfdcd8257f3149fecaa74f9e31b428ce3aa34cebf6e78b33276ca752b5e206ba
+TVB Jade,https://tv123.cc.cd/live.php?ch=597&sid=c555eaf7b94d4580af43a91670c9259f&exp=1798670477&sig=7322c82edc5e530d6b05d5a6dbd8cb67ca37900c206dffa00463c11c75f8d38d
+TVB Jade HD,https://tv123.cc.cd/live.php?ch=2617&sid=c555eaf7b94d4580af43a91670c9259f&exp=1798670477&sig=85ab2122a4537b738c5eb759e2d7a434048e0b6348c9e021cba036e20b948e91
+TVB Jade HD,https://tv123.cc.cd/live.php?ch=2627&sid=c555eaf7b94d4580af43a91670c9259f&exp=1798670477&sig=f949a493b68c43a573f4cd61248d04d187d7d1acd0814628a236daa6873e1162
+TVB Jade HD,https://tv123.cc.cd/live.php?ch=2628&sid=c555eaf7b94d4580af43a91670c9259f&exp=1798670477&sig=149b4af7e2341e36bc7b2be0fce4dd68283958d73037287ffe2021ec09bad480
+TVB Jade HD,https://tv123.cc.cd/live.php?ch=2629&sid=c555eaf7b94d4580af43a91670c9259f&exp=1798670477&sig=7977f2e4ed8c6f02985c0e5bae0aa8c90729c6b8afa87640211b37930b0f6dea
+tvBlue - VTC5,http://42.117.12.25:1111/udp/225.1.2.199:30120
+TVB News,https://tv123.cc.cd/live.php?ch=2369&sid=c555eaf7b94d4580af43a91670c9259f&exp=1798670477&sig=991be9b5cfb3b4831ad06ca88e84e714b0f7ceb48b8a3ecc0851042babd90941
 TVB News (Chinese),http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/219185
 TVBPearl,http://122.152.202.33/s/81a8a44f/index.m3u8?id=23
-TVB Pearl Drama,https://tv123.cc.cd/live.php?ch=2353&sid=a9db3eac76efe4ba69120c73e447ebb8&exp=1798584563&sig=0904f090773f3a742d998b49c9be9c64e70d2fb732da37ccd7e9d4831bc6ba30
+TVB Pearl Drama,https://tv123.cc.cd/live.php?ch=2372&sid=c555eaf7b94d4580af43a91670c9259f&exp=1798670477&sig=f5c7a24f9b42158a7e3f5aeb8f65912e66b16bfaed9d5068b3bd49a34c153ea4
 TVBpius,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=6&s=2
 TVB PLUS,http://103.38.82.178:5009/live/1144306.m3u8
+TVB PLUS,http://74.91.26.218:82/live/j2.m3u8#https://smt.1678520.xyz/smt3.2.3.php?id=j2_twn
 TVB PLUS,http://o11.163189.xyz/stream/tvb/tvbp/
+TVB PLUS,https://hls.iill.top/api/TVB-Plus/index.m3u8
+TVB PLUS,https://jackcdn6.946985.qzz.io/live/tvbp/stream.m3u8
 TVB Plus,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/tvbp.flv
 TVB Plus,http://167.88.62.43:64012/0.ts
 TVB Plus,http://206.187.210.30/sf/dk/dk.php?act=play&p=aHR0cDovLzE2Ny44OC42Mi40Mzo2NDAxMi8wLnRz&key=888
-TVB Plus,http://74.91.26.218:82/live/j2.m3u8
+TVB Plus,http://aktv.top/AKTV/live/aktv/tvbplus/AKTV.m3u8
+TVB Plus,http://ali.hlspull.yximgs.com/live/l3w1tt2dkzvpukkliu64ah007-golive.flv
 TVB Plus,http://bak.dou.ddns-ip.net/api.php?n=xxxtw&id=aCMBgd&tk=SLK5QjnsRiya
 TVB Plus,http://bxtv.3a.ink/api.php?id=tvbp
 TVB Plus,http://hls.168.us.kg/u/82/master.m3u8
@@ -353,20 +378,22 @@ TVB Plus,http://php.jdshipin.com/TVOD/iptv.php?id=j2
 TVB Plus,http://php.jdshipin.com/TVOD/iptv.php?id=tvbp
 TVB Plus,http://r.jdshipin.com/Nr5jq
 TVB Plus,http://r.jdshipin.com/ndGgS
+TVB Plus,http://s1.an94tv.cfd/aktv/tvbplus/AKTV.m3u8
 TVB Plus,http://t.061899.xyz/tl/js/js.php?id=tvbplus
 TVB Plus,http://zwg6818.vicp.net:28000/bysid/82
 TVB Plus,https://cdn3.indevs.in/stream/tvb/tvbp/stream_0.php?u=admin&p=69fe3eb1f0b037bc2479cb4fbd56551848343f071f939422ef250f04f68b4cee&uid=
+TVB Plus,https://migu.188766.xyz/?migutoken=d8e658d5ebdab62944adf6413efb7abb&id=hk_tvbp&type=dy
 TVB Plus,https://php.jdshipin.com:2096/TVOD/iptv.php?id=tvbp
 TVB Plus,https://smt.1678520.xyz/163189/tvbp
-TVB Plus,https://tv123.cc.cd/live.php?ch=2322&sid=a9db3eac76efe4ba69120c73e447ebb8&exp=1798584563&sig=e0e6588e8dc1cc498bbbbe3265ac692f6ed3a752a0b7ca92e3cdc9c1f3e065b7
-TVB Plus,https://tv123.cc.cd/live.php?ch=2560&sid=a9db3eac76efe4ba69120c73e447ebb8&exp=1798584563&sig=046b68cfff75b11f08d3f096b9d30ac271ced602178f86cf9ceccff94f0212bd
-TVB Plus,https://tv123.cc.cd/live.php?ch=2622&sid=a9db3eac76efe4ba69120c73e447ebb8&exp=1798584563&sig=f1b5c4494e5cd542e7e51c2c6e2f40b3a99e2a916d039070a57b5cb37d53f8c0
-TVB Plus,https://tv123.cc.cd/live.php?ch=2650&sid=a9db3eac76efe4ba69120c73e447ebb8&exp=1798584563&sig=1033e942600a0bd0840147780150aa636543b2406633080995eec88dd94d3174
-TVB Plus,https://tv123.cc.cd/live.php?ch=556&sid=a9db3eac76efe4ba69120c73e447ebb8&exp=1798584563&sig=cf777408eb4e5f729a85eec16472a586c1a92a491397c041870978541de4a345
-TVB Plus,https://tv123.cc.cd/live.php?ch=557&sid=a9db3eac76efe4ba69120c73e447ebb8&exp=1798584563&sig=02ebebcd846e81a652def791d20c6a39a56dd19eed9e18af906ae2e0d6e37812
-TVB Plus,https://tv123.cc.cd/live.php?ch=558&sid=a9db3eac76efe4ba69120c73e447ebb8&exp=1798584563&sig=a3defdb2bece5612bc8c282c4e9cd1005f9488c2a35b028cedf2da38401dd1b1
-TVB Plus,https://tv123.cc.cd/live.php?ch=668&sid=a9db3eac76efe4ba69120c73e447ebb8&exp=1798584563&sig=ce3b2fde72546add85aa1008ccfc051c30d2dabafcce1f6a5faf62661dea8be8
-TVB Plus,https://tv123.cc.cd/live.php?ch=824&sid=a9db3eac76efe4ba69120c73e447ebb8&exp=1798584563&sig=62aeae693fac68b276ea90198cdcd57427a5fff57f7dac29ab8c7427086461ed
+TVB Plus,https://tv123.cc.cd/live.php?ch=2341&sid=c555eaf7b94d4580af43a91670c9259f&exp=1798670477&sig=b9ec262b50d33bbfdeca2a1571e87ebd4a2f6709b3ed8d0cec9ce6d0925d0c4f
+TVB Plus,https://tv123.cc.cd/live.php?ch=2579&sid=c555eaf7b94d4580af43a91670c9259f&exp=1798670477&sig=041e9b11c8fa7eedd7e4a7294b4d6b421070d8fdc1f2783d62c2adaf35acbe4d
+TVB Plus,https://tv123.cc.cd/live.php?ch=2641&sid=c555eaf7b94d4580af43a91670c9259f&exp=1798670477&sig=c4caea1ef7c16b596cfc9aa4318f1bd4868f23403fc9c526b1b2196e9a2888d8
+TVB Plus,https://tv123.cc.cd/live.php?ch=2669&sid=c555eaf7b94d4580af43a91670c9259f&exp=1798670477&sig=79078fe3403e6c659e1ca5e2870afcf77303f19d88f60712bf8ef1bb07922ba1
+TVB Plus,https://tv123.cc.cd/live.php?ch=575&sid=c555eaf7b94d4580af43a91670c9259f&exp=1798670477&sig=4612f665c7564764db4034acb7dc77ce5b740b44fd531181d10954efb23dc865
+TVB Plus,https://tv123.cc.cd/live.php?ch=576&sid=c555eaf7b94d4580af43a91670c9259f&exp=1798670477&sig=aa90ffcf4c7f064d0be01ff210d5eba150644ac1ef3fb4160553d3623caba181
+TVB Plus,https://tv123.cc.cd/live.php?ch=577&sid=c555eaf7b94d4580af43a91670c9259f&exp=1798670477&sig=0994235a75360cd5c2195a50a4dd215e61b6ee8361fbd6a3508d4692ff433012
+TVB Plus,https://tv123.cc.cd/live.php?ch=687&sid=c555eaf7b94d4580af43a91670c9259f&exp=1798670477&sig=c9425cfda1f6578762ccf9170ef2417c5e9271964c31f484c3f3c5cac0ca1b0b
+TVB Plus,https://tv123.cc.cd/live.php?ch=843&sid=c555eaf7b94d4580af43a91670c9259f&exp=1798670477&sig=2b7236d1118a5e36530ca1c2d665cbbc31324993ee710b29d299f9ed8457c465
 TVBPLUS,https://smart.dxjc.pp.ua/smart.php?id=j2_twn&token=tmxk
 TVBPlus,http://tl.061833.xyz/tl/pluse
 TVB Plus(WebVTT字幕),https://10.fast.hidns.vip/163189/tvbp/
@@ -381,9 +408,14 @@ TVB plus备,https://vdm6-hw.nbgdsygs.com/live/h6-2.flv
 TVBS,http://220.135.64.124:5050/4gtv-4gtv073/index.m3u8?proxy=true
 TVBS,http://4gtv.cnlive.club/channel/58f128b2/index.m3u8?q=1782639885837
 TVBS,http://50.7.38.210:8072/tvbs/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+TVBS,http://aktv.top/AKTV/live/aktv/tvbs/AKTV.m3u8
+TVBS,http://api.mytv666.top/api/hk.php?id=3530393233353135316139356235363965653137653863353561653864336263267469643d77696e74763132332669643d3730
+TVBS,http://push-rtmp-hs-spe-f5.douyincdn.com/live/1234567890-tvbs.flv
+TVBS,http://rihou.cc:555/tv/TVBS1
+TVBS,http://s1.an94tv.cfd/taiwan/tvbs/AKTV.m3u8
 TVBS,https://7612-5516-affc-d88b.kylintv.tv/live/tvbshd_iphone.m3u8
 TVBS,https://hrtv.118138.xyz/hr/VFZCUw.m3u8
-TVBS,https://tv123.cc.cd/live.php?ch=1040&sid=a9db3eac76efe4ba69120c73e447ebb8&exp=1798584563&sig=3da26eb32ee517b624641a07739bd4b8c202289a5b7e660757455514efea357a
+TVBS,https://tv123.cc.cd/live.php?ch=1059&sid=c555eaf7b94d4580af43a91670c9259f&exp=1798670477&sig=b0b7eefd4243259529298d4c73b67a6e98c3e68a06fe856261c2be57e3f2f270
 TVBS (Taiwan),http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/219177
 TVBS 56頻道24小時LIVE直播,https://www.youtube.com/watch?v=o_-hSMgpAzs
 TVBS ASIA,http://tv.cloudcdn.me:80/live.ts?channelId=132170&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
@@ -392,59 +424,108 @@ TVBS ASIA,http://ysift55.xyz/live/1N1A4E5/6A26711JL935TUU/269833.ts
 TVBS ASIA,http://ysift55.xyz/live/1N1A4E5/6A26711JL935TUU/269918.ts
 TVBS Asia,http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
 TVBS HD,http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=OXoZ9V&tk=IaRTZBNZkJti
+TVBS HD,http://stream-ali1.csslcloud.net/live/XhyG6NWlXFUuLxA75JShFUJC6ZK7Wl7b9ohSUJ8ZFuo4srbiMv.flv
+TVBS HD,http://t.061899.xyz/tl/js/js.php?id=tvbshd
+TVBS HD,http://t.061899.xyz/tl/js/js.php?id=tvbshd1
 TVBS HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477042.m3u8
 TVBS HD,https://smart.dxjc.pp.ua/smart.php?id=tvbs&token=tmxk
-TVBS HD,https://tv123.cc.cd/live.php?ch=2483&sid=a9db3eac76efe4ba69120c73e447ebb8&exp=1798584563&sig=fda3b04af297d3ab3225b6cd949c424c326c625e351f6196d56b2823f8146bbe
+TVBS HD,https://tv123.cc.cd/live.php?ch=2502&sid=c555eaf7b94d4580af43a91670c9259f&exp=1798670477&sig=620de16796c7f89c2340f6b72730668e9ce7aca03600e1c1cb78a9b8f96dc68b
 TVBSHD,http://8.218.84.3:8885/live/LxWcScuQ6WphaELY4DhkKm8SIv7_ZgNIJtNvFurqphvyqxUIU84OjKVCwFxMq9iUHWMHCytb2VBItbRCwo0Lyg_eOOZtFuqPa4t0j_eSveWP9aYFGU9KyqHId0yBbQCNk_YYNPAQshbfPKqC9c38lNgUXvOX1CWo8KR7PlDyfDvX_iwDtRZKy5TXRRRgnnBLkL6BSjACZP-UTeaLQfhMZaNzw7_yLFCytFhoKEJdKnWR4s-z1aYsDToMQ8eJ8brenzAnvC6viw0jRoU0QZYpLA.m3u8?u=1756878715
-TVBS News 新聞台,https://tv123.cc.cd/live.php?ch=2534&sid=a9db3eac76efe4ba69120c73e447ebb8&exp=1798584563&sig=4ada0bd892bf9bd0317d1260465ad7230869587b3b12fb9e82a0b5790b50dea4
+TVBSHD台,http://ali.hlspull.yximgs.com/live/huanqiuhklivejpjovdxjojfdejodsjxcvljjfvhnjljjjobjjjsvhjchtvbs.flv
+TVBSNew,http://stream-ali1.csslcloud.net/live/mFnbfd2y3Lo4g1Pt35lhMhdcsX9bi31YUL3qEyco7R2En3zrSk.flv
+TVBS News 新聞台,https://tv123.cc.cd/live.php?ch=2553&sid=c555eaf7b94d4580af43a91670c9259f&exp=1798670477&sig=7c5c9d8bdffa48f9d78f45bc7bff392a915f23d6d3ac3032e4af72cdd467938c
+TVBSUPERFREE,http://ali.hlspull.yximgs.com/live/l3w1tt2dkzvpukkliu64ah00a18-golive.flv
+TVBS亚洲,http://185.243.7.13:80/play/live.php?mac=00:1A:79:45:5E:9A&stream=941621&extension=ts&play_token=vFR5CkmzbA
 TVBS亚洲,http://38.64.72.148/hls/modn/list/4005/chunklist0.m3u8
+TVBS亚洲,http://38.64.72.148/hls/modn/list/4005/chunklist0.m3u8$LR•IPV4『线路11』
 TVBS亚洲,http://38.64.72.148/hls/modn/list/4005/chunklist1.m3u8
+TVBS亚洲,http://38.64.72.148/hls/modn/list/4005/chunklist1.m3u8$LR•IPV4『线路7』
 TVBS亚洲,http://38.64.72.148/hls/modn/list/4005/chunklist1.m3u8?
+TVBS亚洲,http://38.64.72.148/hls/modn/list/4005/chunklist1.m3u8?$LR•IPV4『线路3』
+TVBS亚洲,http://38.64.72.148/hls/modn/list/4005/chunklist1.m3u8?$LR•IPV4『线路9』
+TVBS亚洲,http://38.64.72.148/hls/modn/list/4005/playlist.m3u8$LR•IPV4『线路1』
 TVBS亚洲,http://38.64.72.148:80/hls/modn/list/4005/chunklist0.m3u8
+TVBS亚洲,http://38.64.72.148:80/hls/modn/list/4005/chunklist0.m3u8$LR•IPV4『线路6』
+TVBS亚洲,http://38.64.72.148:80/hls/modn/list/4005/chunklist1.m3u8$LR•IPV4『线路5』
+TVBS亚洲,http://38.64.72.148:80/hls/modn/list/4005/playlist.m3u8$LR•IPV4『线路4』
 TVBS亚洲,http://38.64.72.148:80/hls/modn/list/4005/playlist.m3u8?
+TVBS亚洲,http://38.64.72.148:80/hls/modn/list/4005/playlist.m3u8?$LR•IPV4『线路10』
+TVBS亚洲,http://38.64.72.148:80/hls/modn/list/4005/playlist.m3u8?$LR•IPV4『线路2』
 TVBS亚洲,http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8?zshijd
+TVBS亚洲,http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8?zshijd$LR•IPV4『线路8』
+TVBS亚洲,http://stream-ali1.csslcloud.net/live/mL1ArDDl4Wlhsdv2vApi0OyUYRtdBJ4srbiEYlEoAcwIN0c4bX.flv
 TVBS亚洲,https://hrtv.118138.xyz/hr/VFZCU-S6mua0sg.m3u8
-TVBS亚洲,https://tv123.cc.cd/live.php?ch=2455&sid=a9db3eac76efe4ba69120c73e447ebb8&exp=1798584563&sig=9e7b40cc6cbd95d29beec51a689bc9c2a1899252fc71f3edcbaef902a8046285
+TVBS亚洲,https://tv123.cc.cd/live.php?ch=2474&sid=c555eaf7b94d4580af43a91670c9259f&exp=1798670477&sig=6d77fa5df756be409dd49cf326faee6f32b3d99c499318948e63f8fff322ed81
 TVBS亚洲台,http://38.64.72.148:80/hls/modn/list/4005/chunklist1.m3u8
 TVBS亞洲台,http://38.64.72.148:80/hls/modn/list/4005/playlist.m3u8
 TVBS亞洲台,http://50.7.38.210:8072/Tvbasia/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
 TVBS台剧,http://iptv.4666888.xyz/iptv2A.php?id=58
+TVBS台剧,http://stream-ali1.csslcloud.net/live/DMBDr5IM14srbiYTrRtv2GOHF7WpbaYWfblCoaPKBCnroeRU1I.flv
 TVBS新聞,http://220.135.64.124:5050/li-4gtv-4gtv072/index.m3u8?proxy=true
 TVBS新聞,http://breezy-audrie-zspace-7524863c.koyeb.app/vipsir?token=leifeng&id=4gtv-4gtv072
-TVBS新聞,https://tv123.cc.cd/live.php?ch=1039&sid=a9db3eac76efe4ba69120c73e447ebb8&exp=1798584563&sig=f972c3564e95db7ddb3eb7f77d344173dce7cee03fbae34c32319ff2f02cb02c
+TVBS新聞,http://s1.an94tv.cfd/taiwan/tvbs-1/AKTV.m3u8
+TVBS新聞,https://tv123.cc.cd/live.php?ch=1058&sid=c555eaf7b94d4580af43a91670c9259f&exp=1798670477&sig=83353321b5772ff346fc00afa5d7fc7783f51d42839be273307d939d4b92ba1f
 TVBS新聞台,http://38.64.72.148/hls/modn/list/4027/playlist.m3u8
 TVBS新聞台,http://74.91.26.218:82/live/tvbsxw.m3u8
+TVBS新聞台,http://aktv.top/AKTV/live/aktv/tvbs-1/AKTV.m3u8
 TVBS新聞台,https://www.youtube.com/watch?v=m_dhMSvUCIc
 TVBS新聞台,https://www.youtube.com/watch?v=nwA45bxgs8Y
 TVBS新聞台24小時直播,https://www.youtube.com/watch?v=2mCSYvcfhtc
 TVBS新闻,http://125.123.66.145:8767/hsj_cfe68dc54f.m3u8
+TVBS新闻,http://125.227.210.55:8186/VideoInput/play.ts
+TVBS新闻,http://125.227.210.55:8186/VideoInput/play.ts$LR•IPV4『线路6』
+TVBS新闻,http://211.72.65.236:8574/.m3u8
 TVBS新闻,http://45.192.97.170:8880/play/1314.m3u8
 TVBS新闻,http://4gtv.cnlive.club/channel/n1ea96b20/index.m3u8?q=1782639885837
 TVBS新闻,http://8.218.84.3:8885/live/LxWcScuQ6WphaELY4DhkKm8SIv7_ZgNIJtNvFurqphvyqxUIU84OjKVCwFxMq9iUHWMHCytb2VBItbRCwo0LymUZNT2bmlxSvQ4cHRLiJ2fe2MaJc9Z6qOVHYbAImRKurKFLRanLJEjwLLytJ5msriMu78zUItpIgJjRN_mEajAeMurzBNZ6hoCeXJs5WQzLW-nmSuRFnv4FyYXnpB2GHc0J8Pp4HFKFRkpYhUW4r4qIZGA-BhwepMx06F0exFTlBdJ4GjyCsLcmGsAfpOI7YQ.m3u8?u=1756878715
+TVBS新闻,http://aktv.top/AKTV/live/aktv3/null-2/AKTV.m3u8
+TVBS新闻,http://ali.hlspull.yximgs.com/live/twlivezozwhzxozhzzzlfhzlzszcnxzfvbhzdzwzfzzdsswvtvbsxw.flv
 TVBS新闻,http://iptv.4666888.xyz/iptv2A.php?id=43
+TVBS新闻,http://stream-ali1.csslcloud.net/live/AocNA7nvWaoTEOU1kWJnR67lprbfd2y0CHqgjYOaOYV5JSmoP2.flv
 TVBS新闻,https://d2jc41c1shgcol.cloudfront.net/live/tvbsnewsqt/playlist.m3u8
 TVBS新闻,https://hrtv.118138.xyz/hr/VFZCU-aWsOmXuw.m3u8
+TVBS新闻,https://litv.zapi.us.kg/?id=4gtv-4gtv072
 TVBS 新闻台,https://smart.dxjc.pp.ua/smart.php?id=tvbs_n&token=tmxk
+TVBS新闻台,http://ali.hlspull.yximgs.com/live/huanqiuhklivejojwhjxojhjjjlfhjljsjcnxjfvbhjdjwjfjjdsswvtvbsxw.flv
+TVBS新闻台,http://api.mytv666.top/api/hk.php?id=6366366232313066623564653734326233383533656239343137313864626639267469643d77696e74763132332669643d3532
 TVBS新闻台,http://jnzq.ohoyee.com:9080/live/332123-tvbsxw.m3u8
 TVBS新闻台,http://jnzq.ohoyee.com:9080/live/xingjiaoge-tvbsxw.m3u8
+TVBS新闻台,http://push-rtmp-hs-spe-f5.douyincdn.com/live/1234567890-tvbsxwt.flv
+TVBS新闻台,http://t.061899.xyz/tl/js/js.php?id=tvbsxwt
+TVBS新闻台,http://t.061899.xyz/tl/js/js.php?id=tvbsxwt1
+TVBS欢乐,http://23.224.49.18:8866/haiou.php?id=4gtv-4gtv068$LR•IPV4『线路2』
+TVBS欢乐,http://37.27.111.214:8080/live/24/hls.m3u8
+TVBS欢乐,http://37.27.111.214:8080/live/24/hls.m3u8$LR•IPV4『线路4』
 TVBS欢乐,http://45.192.97.170:8880/play/1327.m3u8
 TVBS欢乐,http://4gtv.cnlive.club/channel/498f035d/index.m3u8?q=1782639885837
 TVBS欢乐,http://8.218.84.3:8885/live/LxWcScuQ6WphaELY4DhkKm8SIv7_ZgNIJtNvFurqphvyqxUIU84OjKVCwFxMq9iUHWMHCytb2VBItbRCwo0Lyj9WnUXorByJnTJc-i4mhyFvTu1PnYj_mlPrdTK-IhXnJEWUhl7A-O6Yibl-9DI7LmoFvsy175Em0tTJL1QbF0G45ntypZWENIJFBNVRMWUdhTjTPFc02qdguAFwJMO04UndsXDXK_eCUi5Ft_68OWmsN6kuWq8igNtDIYNbLnv0RkVd-N7ekvxRYZ2-_PpyYw.m3u8?u=1756878715
 TVBS欢乐,http://breezy-audrie-zspace-7524863c.koyeb.app/vipsir?token=leifeng&id=4gtv-4gtv068
+TVBS欢乐,http://stream-ali1.csslcloud.net/live/FaZ3V4srbiKU2bz3b7Iy6f4evzUPNgMY6vKKkn7McVbTD5AXZW.flv
+TVBS欢乐,http://tianhewan.top/ZIPP.php?url=http://211.72.65.236:8532/.m3u8$LR•IPV4『线路1』
 TVBS欢乐,https://hrtv.118138.xyz/hr/VFZCU-asouS5kA.m3u8
+TVBS欢乐,https://litv.zapi.us.kg/?id=4gtv-4gtv068
 TVBS 欢乐台,https://smart.dxjc.pp.ua/smart.php?id=tvbshuanle_twn&token=tmxk
 TVBS欢乐台,http://litv.zapi.us.kg/?id=4gtv-4gtv068
-TVBS 歡樂台,https://tv123.cc.cd/live.php?ch=2482&sid=a9db3eac76efe4ba69120c73e447ebb8&exp=1798584563&sig=eed5f872bdd0da99accd6c957a38a947eac770c5f7fd980aa185d3c1fae1c150
+TVBS欢乐台,http://t.061899.xyz/tl/js/js.php?id=tvbshlt
+TVBS 歡樂台,https://tv123.cc.cd/live.php?ch=2501&sid=c555eaf7b94d4580af43a91670c9259f&exp=1798670477&sig=fb55536b801491f8f71c80352ce44167c79c120c28505f946f32c9a0ea70bcae
 TVBS歡樂台,http://125.123.66.145:8767/hsj_71cc6da960.m3u8
-TVBS歡樂台,https://tv123.cc.cd/live.php?ch=1037&sid=a9db3eac76efe4ba69120c73e447ebb8&exp=1798584563&sig=d384e3a3542bd59adc05bf267081a273dca55a26bca5fe8d17290a04a1b6a387
+TVBS歡樂台,https://tv123.cc.cd/live.php?ch=1056&sid=c555eaf7b94d4580af43a91670c9259f&exp=1798670477&sig=15a3d11ea40cc613aa20f79be3440d89ea77ca01465138d00ebc1a3c8f8880c8
 TVBS 歡樂台 HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477068.m3u8
 TVBS精彩,https://hrtv.118138.xyz/hr/VFZCU-eyvuW9qQ.m3u8
 TVBS精采,http://4gtv.cnlive.club/channel/49d50255/index.m3u8?q=1782639885837
+TVBS精采,http://applivewatermark.imfc.cn/live/96e1166b3acfd60e13a44379c1bdffb1.flv
+TVBS精采,https://litv.zapi.us.kg/?id=4gtv-4gtv067
 TVBS精采台,http://iptv.4666888.xyz/iptv2A.php?id=47
-TVBS精采台,https://tv123.cc.cd/live.php?ch=948&sid=a9db3eac76efe4ba69120c73e447ebb8&exp=1798584563&sig=fb160e16d3ab950b8667990548aac2c4a072e61239dc83a32ec362412251aeb3
+TVBS精采台,http://t.061899.xyz/tl/js/js.php?id=tvbsjct
+TVBS精采台,https://tv123.cc.cd/live.php?ch=967&sid=c555eaf7b94d4580af43a91670c9259f&exp=1798670477&sig=4346caf2f4b4fe25bf2ac518894f40aa3d34958219404e80db743e25b259febe
+TVBS综艺,http://stream-ali1.csslcloud.net/live/A3NYezRcJMFiHfNU7m2qoJGo9QeaLF92qXfh4ZG74srbie5gXW.flv
+TVBS闽南,https://litv.zapi.us.kg/?id=4gtv-4gtv073
 tvbs闽南频道,http://61.221.215.25:8800/hls/9/index.m3u8
+TVBS频道,http://ali.hlspull.yximgs.com/live/twlivezpzovdxzozfdezodszxcvlzzfvhnzlzzzobzzzsvhzchtvbs.flv
+TVBS食尚玩家,https://edgeone.passwdword.xyz/ofiii-passwd.php?token=passwd&id=ofiii31
 TVB VietNam,https://amg01868-amg01868c3-tvbanywhere-us-4491.playouts.now.amagi.tv/playlist/amg01868-tvbusa-tvbvietnam-tvbanywhereus/playlist.m3u8
-TVB Vietnam,https://tv123.cc.cd/live.php?ch=2352&sid=a9db3eac76efe4ba69120c73e447ebb8&exp=1798584563&sig=302f7222485126d8bde17866fcc8ed070a76ded6ada0b6657ca1f205b4bbebf4
+TVB Vietnam,https://tv123.cc.cd/live.php?ch=2371&sid=c555eaf7b94d4580af43a91670c9259f&exp=1798670477&sig=5a08656cf66ae809634d18ed8799612c0d988fdaa9cb66b912ffb8dc46c7b4b4
+TVB亚洲剧台,http://ali.hlspull.yximgs.com/live/l3w1tt2dkzvpukkliu64ah00b37-golive.flv
 TVB亚洲剧集,https://hrtv.118138.xyz/hr/VFZC5Lqa5rSy5Ymn6ZuG.m3u8
 TVB亚洲劇,http://8.218.84.3:8885/live/LxWcScuQ6WphaELY4DhkKm8SIv7_ZgNIJtNvFurqphvyqxUIU84OjKVCwFxMq9iUHkx3P0nd7oLlaOTb26Owcb9JwFsteymxnl5kxNTLmALqKGSGzQpl3rIvjZ40qu_Iq3obYStJnslU-A6S0vyy2WUXmv_BOrddUzsh0Ar0KYZip5OiNvh9vztOmGGDPfOjKp1BsKyix2XaF3N-gfmmu_hIb3X7-efPoYCRlx6j2MkMPf-bIJRo33k028Xa-kLVQvJEfj-9m5QihYOD5hGWXUxXv61rF3WBURfr4AvOCh0.m3u8?u=1756878715
 TVB亚洲武侠,http://cc.123.rr.kg/163189/yzwx
@@ -457,32 +538,42 @@ TVB亚洲武侠,https://cc.123.rr.kg/163189/yzwx
 TVB亚洲武侠,https://cdn.qd.je/163189/yzwx
 TVB亚洲武侠,https://cdn6.cc.cd/163189/yzwx
 TVB亚洲武侠,https://edge6a.v2h-cdn.com/asia_action/asia_action.stream/chunklist.m3u8
-TVB亚洲武侠,https://tv123.cc.cd/live.php?ch=2599&sid=a9db3eac76efe4ba69120c73e447ebb8&exp=1798584563&sig=5a74200874459b096b0ca7708cb394b1b9855a42b37cd54649cfd745936e642d
+TVB亚洲武侠,https://jackv2h.946985.qzz.io/live/yzwx/stream.m3u8
+TVB亚洲武侠,https://tv123.cc.cd/live.php?ch=2618&sid=c555eaf7b94d4580af43a91670c9259f&exp=1798670477&sig=d14e2e31b3427cc1993ed93dd7b875056750ea69b4a818619d5aece8d0d5661b
 TVB兒童,http://8.218.84.3:8885/live/LxWcScuQ6WphaELY4DhkKm8SIv7_ZgNIJtNvFurqphvyqxUIU84OjKVCwFxMq9iUCQ6uvQZSU-cEt62NoPYmmrjzVY4Y6qV-GdiFq5TP4mZlxGW4sTnXxtllPt84IyH8VE4quYXRyQNCCP4ez_4D11g0HeqkBApIDYT2vXVg32Ywdwe9pJUL7yyKsBhsKiPctbcP2wy2S-6vNyP-6YC5KX89xirhB7_2NSegfqN3YviQH5-wA8-u2XuNYv6LV9u4Ymzxv7PACpsiwh4S2xNGgg.m3u8?u=1756878715
 TVB 剧场,https://hrtv.118138.xyz/hr/VFZCIOWJp-Wcug.m3u8
 TVB剧场,http://137.175.111.185/migu/?id=tvbjc2
 TVB剧场,https://hrtv.118138.xyz/hr/VFZC5Ymn5Zy6.m3u8
 TVB剧集台,https://hrtv.118138.xyz/hr/VFZC5Ymn6ZuG5Y-w.m3u8
+TVB功夫,https://migu.188766.xyz/?migutoken=00f3f8f084e394a04abc66c507fcafa5&id=hk_yzwx&type=dy
 TVB功夫(国),http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=Uosk5F&tk=IaRTZBNZkJti
-TVB 功夫台,https://tv123.cc.cd/live.php?ch=582&sid=a9db3eac76efe4ba69120c73e447ebb8&exp=1798584563&sig=c8182e868a8bd3be44f384729a62bf7b7a81aa3acd0112c4ce958d9f76241237
+TVB 功夫台,https://tv123.cc.cd/live.php?ch=601&sid=c555eaf7b94d4580af43a91670c9259f&exp=1798670477&sig=207357d81cefec1bebf3e07f81473a6cc3e8aed4e38d73c570be7049c3cc8722
 TVB功夫台,http://8.218.84.3:8885/live/LxWcScuQ6WphaELY4DhkKm8SIv7_ZgNIJtNvFurqphvyqxUIU84OjKVCwFxMq9iUUozK_Ksd89ERNm_NAUBu1-2KloEDbSnxQMhdxYThJ_6LbsKyNNJMwXn-v4ExhSVYAYpe90fGSiM5BW53IHKkDMMGREPxHKV30dVCx7Y9MdzaMQBGvniPzTaiAUAW5zJNvjWtXvkW_dDeVfcnSeK3KlxrrwYwNGyVJ0dfij06HLRT2ckA9eUdrDJjji4aBmxo9wE8V6AvQ9yIgsvBD3PXFfdxJIxduTZ-1H2ZjEXj_J8.m3u8?u=1756878715
 TVB功夫台国语,http://8.218.84.3:8885/live/LxWcScuQ6WphaELY4DhkKm8SIv7_ZgNIJtNvFurqphvyqxUIU84OjKVCwFxMq9iUUozK_Ksd89ERNm_NAUBu16A4cLsQI1PSl_5O77xEGGMmoK1bKIfd0W4-XoUhk6g_-ClaZeD2_uCh9wtZv6_R4uWrm16gDPabQzEbvP6BDrW5fAMXEZSo7mskImOREoRzvDErR7f-q5ehFokKtLzXSuhiIzfSwyf7_iQTUCMbZFCRNozz0s2AKITmI_p6n22XFW5nB2Mkc4-1QtOYifle-b2c6jMYQtcuF76Wx0xGqsk.m3u8?u=1756878715
 TVB 功夫粤,https://hrtv.118138.xyz/hr/VFZCIOWKn-Wkq-eypA.m3u8
 TVB 北京,https://hrtv.118138.xyz/hr/VFZCIOWMl-S6rA.m3u8
+TVB千禧经典,http://ali.hlspull.yximgs.com/live/l3w1tt2dkzvpukkliu64ah00a13-golive.flv
 TVB千禧经典,http://php.jdshipin.com/TVOD/iptv.php?id=tvbc
 TVB千禧经典,http://php.jdshipin.com/smt.php?id=Tvbclassic
 TVB千禧经典,http://php.jdshipin.com:8880/TVOD/iptv.php?id=tvbc
 TVB千禧经典,https://hrtv.118138.xyz/hr/VFZC5Y2D56an57uP5YW4.m3u8
-TVB千禧经典,https://o11.163189.xyz/stream/live/tvbc/
+TVB千禧经典,https://o11.163189.xyz/stream/live/tvbc/#https://smt.1678520.xyz/smt3.2.5.php?id=Tvbclassic
 TVB千禧经典台,http://74.91.26.218:82/live/tvbjd.m3u8
 TVB千禧经典台,http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=z5nqtK&tk=IaRTZBNZkJti
+TVB华丽翡翠台,https://jacksmt.946985.qzz.io/smt3.2.1.php?id=Tvbjade
+TVB华丽翡翠台,https://jackv2h.946985.qzz.io/live/hlfct/stream.m3u8
 TVB 华语剧,https://hrtv.118138.xyz/hr/VFZCIOWNjuivreWJpw.m3u8
+TVB华语剧台,http://ali.hlspull.yximgs.com/live/l3w1tt2dkzvpukkliu64ah00a15-golive.flv
 TVB华语劇,http://8.218.84.3:8885/live/LxWcScuQ6WphaELY4DhkKm8SIv7_ZgNIJtNvFurqphvyqxUIU84OjKVCwFxMq9iU4BMzxHRNUyQPNES-VxRbAi8Mxl-jPVl7FIWFVYl4YqRaRI01gYY24QQauu6KO1pG388Dp2P_0kqo6p5GWoNIC3s7K9ggIPcDP1CqCxvj7pt-amwcU8KuLwhUPhAPpPjmqW6iqOnd9pR0lQu5VFBJ2pxvrlkLb0IeGNT3sQpqG0K92N6JtJHMFZzXVGV5xEJ2x4y4Q9DpZguXR0ObYTDZYTGiTIaLjBlBICBqjjdtdS4.m3u8?u=1756878715
 TVB 奖门人,https://hrtv.118138.xyz/hr/VFZCIOWllumXqOS6ug.m3u8
+TVB奥语片台,http://ali.hlspull.yximgs.com/live/l3w1tt2dkzvpukkliu64ah00b38-golive.flv
 TVB娛樂新聞,http://iptv.4666888.xyz/iptv2A.php?id=36
 TVB娱乐新闻,http://8.218.84.3:8885/live/LxWcScuQ6WphaELY4DhkKm8SIv7_ZgNIJtNvFurqphvyqxUIU84OjKVCwFxMq9iU1KYfAUe3CIttX4wLcfg8FGY8KO8aHuyPSWw6ngTivaDx5mUaBqvY3dpNjpCdrB8zCtTc9dNUgyl8p6s7iw_PS2KgUiUB1QdMtryFkjncD1QMBH0Thwo_1CCkniwWvulJkwn_x78gfWKNXpoUsNBBJSzx9A5nqcVeOUJeakOCW3tHAqfPa8AH_SSuqr7hz8695ID26nyLoesxzMQgMMvJrA.m3u8?u=1756878715
+TVB娱乐新闻,http://ali.hlspull.yximgs.com/live/l3w1tt2dkzvpukkliu64ah009-golive.flv
+TVB娱乐新闻,http://php.jdshipin.com:8880/TVOD/iptv.php?id=fct2
 TVB娱乐新闻,http://php.jdshipin.com:8880/smt.php?id=Tvbentertainment
 TVB娱乐新闻,http://pull-vivek.speedws.com/live/aaaylxw.flv
+TVB娱乐新闻,http://stream-ali1.csslcloud.net/live/SE7CQoYzqeFgE2XWIdGn5xhydKz9KCZQE8eqDZKvGlm430LemY.flv
 TVB娱乐新闻,https://hrtv.118138.xyz/hr/VFZC5aix5LmQ5paw6Ze7.m3u8
 TVB娱乐新闻台,http://103.38.82.178:5009/live/1201186.m3u8
 TVB娱乐新闻台,http://cdn6.123.rr.kg/163189/ylxw
@@ -497,51 +588,82 @@ TVB娱乐新闻台,https://cc.123.rr.kg/163189/ylxw
 TVB娱乐新闻台,https://cdn.qd.je/163189/ylxw
 TVB娱乐新闻台,https://cdn6.cc.cd/163189/ylxw
 TVB娱乐新闻台,https://edge6a.v2h-cdn.com/enew/enew.stream/chunklist.m3u8
+TVB娱乐新闻台,https://jacksmt.946985.qzz.io/smt3.2.1.php?id=Tvbentertainment
+TVB娱乐新闻台,https://jackv2h.946985.qzz.io/live/ylxw/stream.m3u8
 TVB娱乐新闻台1080,http://cc.123.rr.kg/163189/ylxw
 TVB娱乐新闻台_SMT,http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=fpIG1a&tk=IaRTZBNZkJti
 TVB少儿,https://hrtv.118138.xyz/hr/VFZC5bCR5YS_.m3u8
 TVB悬疑大片,https://goodiptv.club/huya/23865072
 TVB悬疑大片,https://lunbo.ottiptv.cc/huya/23865072
 TVB戏曲,http://8.218.84.3:8885/live/LxWcScuQ6WphaELY4DhkKm8SIv7_ZgNIJtNvFurqphvyqxUIU84OjKVCwFxMq9iUVr3twGdTnpuHxexs8xJKDbo2eQJJx1fM-DkgZ6QDaMo6JQHFGwKOAqLXa_NmpbrR-i7Beus8jL6lIn4ICwp5ARl5kwVzAqDA8iU_fw2R1CK2dYljoq7afYSKolQ7CBLRjGns1EwykcOlo3-AncnKJbEDwRcvIf-Hwl5UF1CBdkDDt2_cwB9F_TB_sznjrnoF6NiqEbtKSAjfZOwSOEfaySuyRETnCt6v1di8KSHSZr8.m3u8?u=1756878715
+TVB戏曲,http://ali.hlspull.yximgs.com/live/l3w1tt2dkzvpukkliu64ah00a14-golive.flv
 TVB戏曲,https://hrtv.118138.xyz/hr/VFZC5oiP5puy.m3u8
 TVB戏曲台,http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=4Tu1vM&tk=IaRTZBNZkJti
 TVB收视爆剧溏心风暴,http://dns.yiandrive.com:15907/yy/1382736916
 TVB新闻台,https://hrtv.118138.xyz/hr/VFZC5paw6Ze75Y-w.m3u8
 TVB无线(台湾),http://iptv.4666888.xyz/iptv2A.php?id=28
 TVB无线剧集台,http://iptv.4666888.xyz/iptv2A.php?id=33
+TVB无线功夫,http://v2h.jdshipin.com/asia_action1/1asia_action.stream/chunklist_w101.m3u8
+TVB无线华丽,http://php.jdshipin.com/TVOD/iptv.php?id=huali
+TVB无线华丽,http://v2h.jdshipin.com/jade2/jade.stream/chunklist_w100.m3u8
+TVB无线娱乐,http://aktv.top/AKTV/live/aktv/hk/AKTV.m3u8
 TVB无线新闻,http://74.91.26.218:82/live/inews.m3u8
+TVB无线新闻,http://aktv.top/AKTV/live/aktv2/null-1/AKTV.m3u8
+TVB无线新闻,http://ali.hlspull.yximgs.com/live/l3w1tt2dkzvpukkliu64ah006-golive.flv
 TVB无线新闻,http://beishan008.asuscomm.com:8890/bysid/83.m3u8
+TVB无线新闻,http://bxtv.3a.ink/api.php?id=wxxw
+TVB无线新闻,http://cdn9.1689.us.kg/smt1.1.php?id=inews_twn
+TVB无线新闻,http://grandprix2023.asuscomm.com:8892/bysid/83.m3u8
 TVB无线新闻,http://iactive-clink.com:8081/live/yifaTV-007.m3u8
+TVB无线新闻,http://live3.jiatianxiazhuangshi.com/live/iUJnBYKU9riuj2Jlibsdwb5m69FKfoGlm43gNC09xXfFvAn4GP.flv
 TVB无线新闻,http://mag.trexlive.me:80/play/live.php?extension=ts&mac=00:1A:79:06:9A:77&stream=153399
 TVB无线新闻,http://mag.trexlive.me:80/play/live.php?extension=ts&mac=00:1A:79:72:F3:F0&stream=153399
 TVB无线新闻,http://mag.trexlive.me:80/play/live.php?extension=ts&mac=00:1A:79:7E:2F:ED&stream=153399
 TVB无线新闻,http://main.light-ott.net:80/play/live.php?extension=ts&mac=00:1B:79:42:10:51&stream=1495601
+TVB无线新闻,http://php.jdshipin.com:8880/smt.php?id=inews_twn
+TVB无线新闻,http://php.jdshipin.com:8880/smt.php?id=inews_twn$LR•IPV4『线路4』
+TVB无线新闻,https://aktv.top/AKTV/live/aktv/null-1/AKTV.m3u8
+TVB无线新闻,https://cdn.iptv8k.top/dl/jspd.php?id=2&time=20240926215313&ip=111.229.253.40$LR•IPV4『线路1』
 TVB无线新闻,https://hrtv.118138.xyz/hr/VFZC5peg57q_5paw6Ze7.m3u8
-TVB无线新闻,https://tv123.cc.cd/live.php?ch=2452&sid=a9db3eac76efe4ba69120c73e447ebb8&exp=1798584563&sig=6949cdc3420375841332c6087a643c0947db411c79805dac54f1d3c810d1fe98
+TVB无线新闻,https://tv123.cc.cd/live.php?ch=2471&sid=c555eaf7b94d4580af43a91670c9259f&exp=1798670477&sig=157212048adf94345e7e7eb882188f086dea47bf47e019aa4af69a05cb680a9d
 TVB无线新闻台,http://t.061899.xyz/tl/js/js.php?id=tvbwxxwt
+TVB无线生活,http://v2h.jdshipin.com/finance2/finance2.stream/chunklist_w102.m3u8
 TVB明珠,http://116.77.33.98:44330/tsfile/live/1009_1.m3u8?key=txiptv&playlive=0&authid=0
 TVB明珠,http://iptv.4666888.xyz/iptv2A.php?id=29
 TVB明珠,http://php.jdshipin.com/smt.php?id=pearl_twn
-TVB明珠,https://tv123.cc.cd/live.php?ch=2454&sid=a9db3eac76efe4ba69120c73e447ebb8&exp=1798584563&sig=98da5008e41d7d9e74457d23c4d08f193d0ab2d7d1369d3db4a9ff104b889839
+TVB明珠,https://tv123.cc.cd/live.php?ch=2473&sid=c555eaf7b94d4580af43a91670c9259f&exp=1798670477&sig=480ee3b6e4c553db2bb944a6e016c1f64d279c5f319a1e9b31b95c096cb2d24a
+TVB明珠(英),http://live.dktq4q.com/live/5dfaaad1320ba55423e5b51d01a32337.flv
+TVB明珠HD,http://120.238.5.44:1698/hls/84/index.m3u8
+TVB明珠台,http://1b6467f415.iok.la:9931/tsfile/live/1009_1.m3u8
 TVB明珠台,http://8.218.84.3:8885/live/LxWcScuQ6WphaELY4DhkKm8SIv7_ZgNIJtNvFurqphvyqxUIU84OjKVCwFxMq9iUGeE1gxpzjLoQWTWir772RiW9xP-7Vhz6iB1D9htxteCYrrT1zajd8n21mzIJri_TqeOEAMPrPGtUZA8iM9Ah11IK4uG0LIlw3KaFdk4fwauAyKHAjgL4Tyq7kG4ymrDqKy67Wfy53YIT4PWa-8mCkC3Ffa1jwixSqREtjad3qPhQLyoz7LTqA-Nn1wk3l8-kIQVmAF-lsHkY0Gti7mZdIQ.m3u8?u=1756878715
+TVB明珠台,http://ali.hlspull.yximgs.com/live/l3w1tt2dkzvpukkliu64ah008-golive.flv
+TVB明珠台,http://ali.hlspull.yximgs.com/live/twlivetcfzhvdzzxcodwoetzmncthvbstyreyhbnnvbdzzwthzyztvbmz.flv
 TVB明珠台,http://cdn9.163189.xyz/smt1.1.php?id=pearl_twn
+TVB明珠台,http://grandprix2023.asuscomm.com:8892/bysid/2.m3u8
 TVB明珠台,http://mytv.cdn.loc.cc/o12.php?id=mzt
 TVB明珠台,http://php.jdshipin.com/TVOD/iptv.php?id=mzt
 TVB明珠台,http://php.jdshipin.com/TVOD/iptv.php?id=mzt2
 TVB明珠台,http://php.jdshipin.com:8880/smt.php?id=pearl_twn
 TVB明珠台,http://pull-vivek.speedws.com/live/aaamingzhu.flv
+TVB明珠台,http://t.061899.xyz/tl/js/js.php?id=tvbmzt
+TVB明珠台,https://aktv.top/AKTV/live/aktv/null-2/AKTV.m3u8
 TVB明珠台,https://cdn5.163189.xyz/live/mzt/stream.m3u8
 TVB明珠台,https://o11.163189.xyz/stream/tvb/mzt/
 TVB 星河,http://31.43.191.125:8080/restream/restream/34560
+TVB 星河,http://s1.an94tv.cfd/taiwan2/tvb/AKTV.m3u8
 TVB 星河,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476993.m3u8
 TVB 星河,https://hrtv.118138.xyz/hr/VFZCIOaYn-aysw.m3u8
 TVB星河,http://103.38.82.178:5009/live/1201206.m3u8
 TVB星河,http://112.92.129.96:9898/hls/122/index.m3u8
+TVB星河,http://117.141.162.238:8181/tsfile/live/1039_1.m3u8?key=txiptv&playlive=1&authid=0$广西联通
 TVB星河,http://120.198.95.220:9901/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0
 TVB星河,http://120.198.95.220:9901/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&down=1
+TVB星河,http://ali.hlspull.yximgs.com/live/twlivezzmzptvzszzwxnhzzwzztzzztyfzszzszcfzxfzwmxzdtvbxh.flv
+TVB星河,http://cdn9.1689.us.kg/smt1.1.php?id=Xinhe
 TVB星河,http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=w1Y0Jd&tk=IaRTZBNZkJti
 TVB星河,http://o11.163189.xyz/stream/live/tvbxh/
 TVB星河,http://php.jdshipin.com/TVOD/iptv.php?id=tvbxh
+TVB星河,http://php.jdshipin.com:8880/TVOD/iptv.php?id=xinghe
 TVB星河,http://r.jdshipin.com/Voac4
 TVB星河,http://r.jdshipin.com/sXuuD
 TVB星河,http://rihou.cc:555/tv/[PL]无线星河
@@ -550,6 +672,7 @@ TVB星河,http://tv.cloudcdn.me:80/live.ts?channelId=133057&uid=10223&deviceMac=
 TVB星河,http://tv.cloudcdn.me:80/live.ts?channelId=133059&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
 TVB星河,http://tvpo1.rbq.plus/xinghe/xinghe.stream/chunklist.m3u8
 TVB星河,http://v2h.jdshipin.com/xinghe/xinghe.stream/chunklist.m3u8
+TVB星河,http://v2h.jdshipin.com/xinghe_1/xinghe_1.stream/chunklist_w106.m3u8
 TVB星河,https://10.fast.hidns.vip/163189/xinghe/
 TVB星河,https://cc.123.rr.kg/163189/tvbxh
 TVB星河,https://cdn.qd.je/163189/tvbxh
@@ -558,11 +681,14 @@ TVB星河,https://cdn.qd.je/163189/xinghe
 TVB星河,https://cdn10.163189.xyz/163189/xinghe/
 TVB星河,https://cdn6.101.qzz.io/163189/tvbxh
 TVB星河,https://cdn6.cc.cd/163189/tvbxh
+TVB星河,https://jacksmt.946985.qzz.io/smt3.2.1.php?id=Xinhe
+TVB星河,https://jackv2h.946985.qzz.io/live/tvbxh/stream.m3u8
+TVB星河,https://migu.188766.xyz/?migutoken=883352c67c48d545287f2bb634d5842e&id=hk_tvbxh&type=dy
 TVB星河,https://o11.163189.xyz/stream/live/tvbxh/
-TVB星河,https://tv123.cc.cd/live.php?ch=2602&sid=a9db3eac76efe4ba69120c73e447ebb8&exp=1798584563&sig=71cde05bccdba0bc71462989e935d324b9dc4deb122564420e9e8ed0b2433b35
-TVB星河,https://tv123.cc.cd/live.php?ch=2605&sid=a9db3eac76efe4ba69120c73e447ebb8&exp=1798584563&sig=14b805f3e4fb37a7141961f122741765a230d8b64b5a35a9a0583fa4e9400374
-TVB星河,https://tv123.cc.cd/live.php?ch=2618&sid=a9db3eac76efe4ba69120c73e447ebb8&exp=1798584563&sig=0b96d67fd4716c2c6b52482e90e116c7f404db33b88668ade3590cf5c20e20d4
-TVB星河,https://tv123.cc.cd/live.php?ch=529&sid=a9db3eac76efe4ba69120c73e447ebb8&exp=1798584563&sig=7aa4b24d5afabe109c1b9ac017419179927c7b843ea9a37749ec2f83b0ca6ecd
+TVB星河,https://tv123.cc.cd/live.php?ch=2621&sid=c555eaf7b94d4580af43a91670c9259f&exp=1798670477&sig=eb487da3e185736da99185f76b3b7cf644dee8b299f2c6dad071f82ce6a41c48
+TVB星河,https://tv123.cc.cd/live.php?ch=2624&sid=c555eaf7b94d4580af43a91670c9259f&exp=1798670477&sig=7a9505e3c28a5ea045977bc3f72289bbdc7129ca299fe00af4011bddf1af0f92
+TVB星河,https://tv123.cc.cd/live.php?ch=2637&sid=c555eaf7b94d4580af43a91670c9259f&exp=1798670477&sig=edfc78d3ddf0795fab65a55961758e208352670d639da9a4dc94e372c97daebd
+TVB星河,https://tv123.cc.cd/live.php?ch=548&sid=c555eaf7b94d4580af43a91670c9259f&exp=1798670477&sig=641e2d8d14f8d79a4a1dcb980fbb1d4cfdf2bed6124f589dcd3865573318cba9
 TVB星河(國),http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=38&s=2
 TVB星河(多音轨字幕),http://120.238.5.44:1698/hls/88/index.m3u8
 TVB星河(粵),http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=37&s=2
@@ -571,21 +697,23 @@ TVB星河1080,http://cc.123.rr.kg/163189/tvbxh
 TVB星河2,http://cdn6.123.rr.kg/163189/tvbxh
 TVB星河3,http://php.jdshipin.com/TVOD/iptv.php?id=xinghe
 TVB星河_SMT,http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=qEAjk5&tk=IaRTZBNZkJti
-TVB 星河台,https://tv123.cc.cd/live.php?ch=583&sid=a9db3eac76efe4ba69120c73e447ebb8&exp=1798584563&sig=b1f7f0305f89939a33944092eca9dcf9221177aa9b734b98d7968c5d5664e572
-TVB 星河台,https://tv123.cc.cd/live.php?ch=584&sid=a9db3eac76efe4ba69120c73e447ebb8&exp=1798584563&sig=db98d182b916cf30e016d52e66eab5bb80b3a5cbc7e5e3813a1eab29202c0e38
-TVB 星河台,https://tv123.cc.cd/live.php?ch=585&sid=a9db3eac76efe4ba69120c73e447ebb8&exp=1798584563&sig=366fb46e1c2682b4593d307505971fa50c561451aca63d79c931d9ce12e040e6
+TVB 星河台,https://tv123.cc.cd/live.php?ch=602&sid=c555eaf7b94d4580af43a91670c9259f&exp=1798670477&sig=2e15ded8a7661b04c5fbe3717b401fcff817f1370e78bc29eab5bfd2aa40ce2b
+TVB 星河台,https://tv123.cc.cd/live.php?ch=603&sid=c555eaf7b94d4580af43a91670c9259f&exp=1798670477&sig=e996cb9ab13097b13442a267b32005a389c54d1e1d57de5e210289f5f371a7c8
+TVB 星河台,https://tv123.cc.cd/live.php?ch=604&sid=c555eaf7b94d4580af43a91670c9259f&exp=1798670477&sig=68c4d591948360b6b4d461c43688de8070277f4475b7e79a6f65a81aba17eaf3
 TVB星河台,http://php.jdshipin.com:8880/smt.php?id=Xinhe
 TVB星河台,http://v2hcdn.jdshipin.com/xinghe_1/xinghe_1.stream/chunklist_w106.m3u8
-TVB 星河台  Xing He,https://tv123.cc.cd/live.php?ch=1752&sid=a9db3eac76efe4ba69120c73e447ebb8&exp=1798584563&sig=83317ced96111193bbbab5d194ac660651c9c023b8539705dd572e0bd0c139ba
+TVB 星河台  Xing He,https://tv123.cc.cd/live.php?ch=1771&sid=c555eaf7b94d4580af43a91670c9259f&exp=1798670477&sig=88ef4f5611810f0e1d820d708a549ac66425cb38ca9598b07a7cff89b7a63e38
 TVB 星河台 Xing He,https://smart.dxjc.pp.ua/smart.php?id=Xinhe&token=tmxk
 TVB星河国语,http://cdn10.163189.xyz/163189/xinghe
 TVB星河國語,http://74.91.26.218:82/live/tvbxh.m3u8
 TVB 星河粤,https://hrtv.118138.xyz/hr/VFZCIOaYn-ays-eypA.m3u8
 TVB星河频道,https://cdn3.indevs.in/stream/live/tvbxh/
 TVB武侠,http://103.38.82.178:5009/live/1201207.m3u8
+TVB武侠,https://cdn6.163189.xyz/163189/yzwx
 TVB武俠(國),http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=40&s=2
 TVB武俠(粵),http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=39&s=2
 TVB生活,http://iptv.4666888.xyz/iptv2A.php?id=11
+TVB生活,http://live.dktq4q.com/live/4e3bebad6dd6249c1fb921fe8128ffdb.flv
 TVB生活,https://hrtv.118138.xyz/hr/VFZC55Sf5rS7.m3u8
 TVB生活台,http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=LBx3a5&tk=IaRTZBNZkJti
 TVB生活台,http://php.jdshipin.com/TVOD/iptv.php?id=tvbsh
@@ -598,14 +726,20 @@ TVB经典—九江十二坊,http://8.155.43.98:35455/yy/1382735566
 TVB 经典台,http://31.43.191.125:8080/restream/restream/34555
 TVB经典台,https://hrtv.118138.xyz/hr/VFZC57uP5YW45Y-w.m3u8
 TVB经典港剧,http://dns.yiandrive.com:15907/yy/1382745103
+TVB翡翠,http://live.dktq4q.com/live/31a34c875f3cb331f6b39131a9cc992f.flv#http://bxtv.3a.ink/api.php?id=fct
 TVB翡翠,https://epg.pw/stream/b1bedc34e0cd84c712106b10fa7bd2055a46898678c37e35aebe43290c2c8a1f.m3u8
-TVB翡翠,https://tv123.cc.cd/live.php?ch=2453&sid=a9db3eac76efe4ba69120c73e447ebb8&exp=1798584563&sig=6fe16c7aa46525fb8935f44ef5675ed40d3384e5f29fdd70a9f998c4783b5b85
+TVB翡翠,https://tv123.cc.cd/live.php?ch=2472&sid=c555eaf7b94d4580af43a91670c9259f&exp=1798670477&sig=2748af000c38158d9fb6bc20243ae620e051170351ad0f8678dbfc61bfb0c49a
+TVB翡翠(新加坡),http://stream-ali1.csslcloud.net/live/bNUJfDlj5xtSJFSf660kDlGGlm43aNX0tUks0kHM00gDkHukNW.flv
+TVB翡翠(马来),http://stream-ali1.csslcloud.net/live/QbsxHsZLNj2ktYGlm43ZTZUHJTlZVjSZpxY5sl6vOrZ3E7ZGep.flv
 TVB翡翠(马来),https://hrtv.118138.xyz/hr/VFZC57-h57-gKOmprOadpSk.m3u8
 TVB翡翠HD,http://120.238.5.44:1698/hls/83/index.m3u8
+TVB翡翠剧集,http://ali.hlspull.yximgs.com/live/l3w1tt2dkzvpukkliu64ah00b42-golive.flv
 TVB翡翠剧集,https://hrtv.118138.xyz/hr/VFZC57-h57-g5Ymn6ZuG.m3u8
 TVB翡翠台,http://122.152.202.33/s/81a8a44f/index.m3u8?id=53
 TVB翡翠台,http://8.218.84.3:8885/live/LxWcScuQ6WphaELY4DhkKm8SIv7_ZgNIJtNvFurqphvyqxUIU84OjKVCwFxMq9iUVBMebB-0s_t1mmJvMNHiXq_bJ2Cb2_rkjs8_iAgPWb6Uqr2eMUAeqv_AORRwOjT5IsFjfMAEPHWh0K8XgyZp-kp75ipWTJ1kV4iF8QOP3rntz-s7PorCqKLpfUkL0F9TFX40JOL29gGYjauDNUGTA3wF2DZDn9_EcYPOvgRFk0gXPTUutVYbeawjtj-qfBr_GkWTNUMnCqxHyxDrWFpXDQ.m3u8?u=1756878715
+TVB翡翠台,http://ali.hlspull.yximgs.com/live/twlivefhwwzpthzyztzzzxcxbfhzzfzvhdtzdvbtvzszxzfszzcvbctvbfc.flv
 TVB翡翠台,http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=huSRh6&tk=IaRTZBNZkJti
+TVB翡翠台,http://php.jdshipin.com:8880/TVOD/iptv.php?id=fct3
 TVB翡翠台,http://pull-vivek.speedws.com/live/aaajade.flv
 TVB翡翠台,http://r.jdshipin.com/62WM7
 TVB翡翠台,http://t.061899.xyz/tl/js/js.php?id=tvbfct
@@ -625,7 +759,10 @@ TVB黃金翡翠,http://8.218.84.3:8885/live/LxWcScuQ6WphaELY4DhkKm8SIv7_ZgNIJtNv
 TVB黃金華劇,http://8.218.84.3:8885/live/LxWcScuQ6WphaELY4DhkKm8SIv7_ZgNIJtNvFurqphvyqxUIU84OjKVCwFxMq9iUQjvVFeCCpIIGhOgkDXPg7MYz11wusehbcDMnpOMrO4J2kh0BiRIUI4PSi6oclQQxBEa3LWDPEk4alHzn4Ghlw7Ivy2lTajLtB0MZkQ024TiQMWZE-gnOi7sb615G5YK5_06gn4BIF1FZrDDmX-eioR2qBcLVRM2lcVafyXpNfAaMWuoZ4efura2yNaZy2YbITkWxN4XfxdFxzwV3rMZAdFXeAoMCwMCMdVUt8_zqJN0.m3u8?u=1756878715
 TVB黃金華劇,http://iptv.4666888.xyz/iptv2A.php?id=24
 TVB黃金華劇,http://iptv.4666888.xyz/iptv2A.php?id=34
+TVB黄金华剧,http://ali.hlspull.yximgs.com/live/l3w1tt2dkzvpukkliu64ah00a12-golive.flv
 TVB黄金华剧,https://hrtv.118138.xyz/hr/VFZC6buE6YeR5Y2O5Ymn.m3u8
+TVB黄金翡翠,http://aktv.top/AKTV/live/aktv/null-21/AKTV.m3u8
+TVB黄金翡翠,http://ali.hlspull.yximgs.com/live/l3w1tt2dkzvpukkliu64ah00a11-golive.flv
 TWN| TVBS NA),http://mag.trexlive.me:80/play/live.php?extension=ts&mac=00:1B:79:F8:48:30&stream=156402
 Y+剧场,http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=yxGF79&tk=IaRTZBNZkJti
 ​TVBS新闻,http://rihou.cc:555/tv/[FY]tvbS新闻
@@ -635,20 +772,21 @@ Y+剧场,http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=yxGF79&tk=IaRTZBNZkJti
 一起看港剧,https://live.ottiptv.cc/douyu/5061550
 一起看港剧,https://live.ottiptv.cc/douyu/5261342
 三街剧场（韩国恐怖片）,https://vip1.lz-cdn7.com/20230224/14507_facbb4b8/index.m3u8
+上海欢笑剧场,http://1.192.243.95:8188/rtp/239.16.20.39:10390
 上海欢笑剧场,http://1.83.122.62:8888/rtp/239.112.205.236:5140
-上海欢笑剧场,http://1.83.126.253:4022/rtp/239.112.205.236:5140
+上海欢笑剧场,http://1.83.126.40:4022/rtp/239.112.205.236:5140
 上海欢笑剧场,http://106.45.2.15:4000/rtp/239.121.4.64:8358
 上海欢笑剧场,http://117.8.142.103:8834/rtp/225.1.1.139:5002
-上海欢笑剧场,http://117.9.44.54:8188/rtp/225.1.1.139:5002
+上海欢笑剧场,http://117.8.142.28:8834/rtp/225.1.1.139:5002
 上海欢笑剧场,http://117.9.45.2:4022/rtp/225.1.1.139:5002
 上海欢笑剧场,http://122.246.144.119:8188/udp/233.50.201.189:5140
 上海欢笑剧场,http://122.246.145.231:8188/udp/233.50.201.189:5140
 上海欢笑剧场,http://122.246.146.103:8188/udp/233.50.201.189:5140
-上海欢笑剧场,http://122.246.147.93:8188/udp/233.50.201.189:5140
 上海欢笑剧场,http://122.246.149.206:8188/udp/233.50.201.189:5140
+上海欢笑剧场,http://171.8.80.98:8800/rtp/239.16.20.39:10390
 上海欢笑剧场,http://220.167.170.228:4000/rtp/239.120.1.186:8378
 上海欢笑剧场,http://220.167.170.228:4000/rtp/239.120.1.216:9316
-上海欢笑剧场,http://222.90.103.54:4022/rtp/239.112.205.236:5140
+上海欢笑剧场,http://222.90.103.162:4022/rtp/239.112.205.236:5140
 上海欢笑剧场,http://36.106.104.2:8118/rtp/239.5.1.39:5000
 上海欢笑剧场,http://42.92.117.151:8231/udp/239.255.29.19:8231
 上海欢笑剧场,http://49.113.129.40:8866/udp/238.125.5.61:5140
@@ -664,10 +802,11 @@ Y+剧场,http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=yxGF79&tk=IaRTZBNZkJti
 上海欢笑剧场4K,http://220.169.100.41:10087/udp/239.76.254.66:9000
 上海欢笑剧场4K,http://220.169.109.72:802/udp/239.76.254.66:9000
 上海欢笑剧场4K,http://42.92.117.151:8231/udp/239.255.29.7:8231
-上海欢笑剧场4K,http://58.46.29.63:8188/udp/239.76.254.66:9000
+上海欢笑剧场4K,http://58.46.30.58:8188/udp/239.76.254.66:9000
+上海欢笑剧场4K,http://60.17.43.39:8089/rtp/232.0.0.98:1234
 上海都市剧场,http://1.192.243.95:8188/rtp/239.16.20.38:10380
 上海都市剧场,http://1.56.158.55:4022/rtp/229.58.190.85:5000
-上海都市剧场,http://110.178.145.152:8188/udp/239.1.1.81:8081
+上海都市剧场,http://110.178.145.4:8188/udp/239.1.1.81:8081
 上海都市剧场,http://111.226.232.87:10010/rtp/239.254.201.167:6360
 上海都市剧场,http://111.227.202.12:4022/rtp/239.254.201.167:6360
 上海都市剧场,http://112.225.12.74:22222/rtp/239.253.254.98:8000
@@ -682,31 +821,32 @@ Y+剧场,http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=yxGF79&tk=IaRTZBNZkJti
 上海都市剧场,http://122.246.144.119:8188/udp/233.50.201.190:5140
 上海都市剧场,http://122.246.145.231:8188/udp/233.50.201.190:5140
 上海都市剧场,http://122.246.146.103:8188/udp/233.50.201.190:5140
-上海都市剧场,http://122.246.147.93:8188/udp/233.50.201.190:5140
 上海都市剧场,http://122.246.149.206:8188/udp/233.50.201.190:5140
 上海都市剧场,http://124.112.189.4:4022/rtp/238.1.78.74:6464
-上海都市剧场,http://124.165.232.26:8082/rtp/226.0.2.81:8560
 上海都市剧场,http://124.165.232.26:8083/rtp/226.0.2.81:8560
+上海都市剧场,http://124.165.232.26:8084/rtp/226.0.2.81:8560
+上海都市剧场,http://171.8.80.98:8800/rtp/239.16.20.38:10380
 上海都市剧场,http://175.164.191.239:8188/rtp/232.0.0.149:1234
+上海都市剧场,http://183.165.36.253:4022/rtp/238.1.78.74:6464
 上海都市剧场,http://183.184.150.29:8001/rtp/226.0.2.81:8560
 上海都市剧场,http://183.184.44.3:8001/rtp/226.0.2.81:8560
 上海都市剧场,http://220.167.170.228:4000/rtp/239.120.1.221:9336
 上海都市剧场,http://220.169.100.41:10087/udp/239.76.254.74:9000
 上海都市剧场,http://220.169.109.72:802/udp/239.76.254.74:9000
-上海都市剧场,http://223.10.164.163:8459/udp/239.1.1.81:8081
+上海都市剧场,http://223.10.161.23:8459/udp/239.1.1.81:8081
 上海都市剧场,http://223.8.181.226:8066/udp/239.1.1.81:8081
 上海都市剧场,http://27.223.9.202:4001/rtp/239.253.254.98:8000
 上海都市剧场,http://36.106.104.2:8118/rtp/239.5.1.43:5000
 上海都市剧场,http://39.77.156.13:4002/rtp/239.253.254.98:8000
-上海都市剧场,http://39.77.157.208:4002/rtp/239.253.254.98:8000
 上海都市剧场,http://39.77.158.102:4002/rtp/239.253.254.98:8000
+上海都市剧场,http://39.77.160.254:4002/rtp/239.253.254.98:8000
 上海都市剧场,http://39.77.161.195:4002/rtp/239.253.254.98:8000
 上海都市剧场,http://39.77.162.51:4002/rtp/239.253.254.98:8000
-上海都市剧场,http://39.77.22.38:4002/rtp/239.253.254.98:8000
 上海都市剧场,http://42.92.117.151:8231/udp/239.255.29.41:8231
 上海都市剧场,http://49.113.129.40:8866/udp/238.125.5.60:5140
-上海都市剧场,http://58.46.29.63:8188/udp/239.76.254.74:9000
+上海都市剧场,http://58.46.30.58:8188/udp/239.76.254.74:9000
 上海都市剧场,http://60.163.19.158:8188/udp/233.50.201.190:5140
+上海都市剧场,http://60.17.43.39:8089/rtp/232.0.0.149:1234
 上海都市剧场,http://60.30.67.44:8834/rtp/225.1.1.146:5002
 上海都市剧场,http://60.30.67.45:8834/rtp/225.1.1.146:5002
 不思异剧场,https://goodiptv.club/douyu/9297412
@@ -714,11 +854,13 @@ Y+剧场,http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=yxGF79&tk=IaRTZBNZkJti
 与凤行电视剧,http://cfss.cc/cdn/huya/26355866.flv
 与凤行电视剧,http://rihou.cc:555/huyad.php?id=26355866
 九思剧场,https://goodiptv.club/huya/30569910
+乡村剧场,http://newstreamcdnct.inter.ptqy.gitv.tv:80/tslive/c59_fast_1050_720P_t10/c59_fast_1050_720P_t10.m3u8?d
 亚洲剧集台,http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=GY0r2Y&tk=IaRTZBNZkJti
 京视剧场,http://[2409:8087:2001:20:2800:0:df6e:eb04]/wh7f454c46tw2927670510_1843427486/ott.mobaibox.com/PLTV/3/224/3221227040/index.m3u8
 京视剧场,http://[2409:8087:7004:20:1000::22]:6610/yinhe/2/ch00000090990000001319/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 京视剧场,http://dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226242/index.m3u8
 今生是第一次：高分韩剧,http://8.155.43.98:35455/yy/1382745190
+传奇剧场,http://lvbaiducdnct.inter.ptqy.gitv.tv:80/tslive/c54_fast_1052_720P_t10/c54_fast_1052_720P_t10.m3u8?d
 传奇剧场频道,http://lvbaiducdnct.inter.ptqy.gitv.tv/tslive/c54_fast_1052_1080P_t10/c54_fast_1052_1080P_t10.m3u8?d
 克拉玛依影剧场,https://klmyzb.rcsxzx.com/hls/klmy3.m3u8?zxinjd
 公公出宫-港剧,http://8.155.43.98:35455/yy/1354936208
@@ -787,7 +929,7 @@ Y+剧场,http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=yxGF79&tk=IaRTZBNZkJti
 北京IPTV淘剧场,http://123.118.0.170:8012/rtp/239.3.1.95:8001
 北京IPTV淘剧场,http://123.118.52.88:8686/rtp/239.3.1.95:8001
 北京IPTV淘剧场,http://124.64.223.62:8686/rtp/239.3.1.95:8001
-北京IPTV淘剧场,http://125.34.50.27:7077/rtp/239.3.1.95:8001
+北京IPTV淘剧场,http://125.34.48.149:7077/rtp/239.3.1.95:8001
 北京IPTV淘剧场,http://r.xace.fun:4999/udp/239.3.1.95:8001
 北京IPTV淘剧场,http://www.ogrehq.com:20146/rtp/239.3.1.95:8001
 北京淘剧场,http://36.110.54.118:866/hls/20/index.m3u8
@@ -805,8 +947,9 @@ Y+剧场,http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=yxGF79&tk=IaRTZBNZkJti
 华数军旅剧场,http://123.118.0.170:8012/rtp/239.3.1.68:4120
 华数军旅剧场,http://123.118.52.88:8686/rtp/239.3.1.68:4120
 华数军旅剧场,http://124.64.223.62:8686/rtp/239.3.1.68:4120
-华数军旅剧场,http://125.34.50.27:7077/rtp/239.3.1.68:4120
-华数军旅剧场,http://14.109.225.8:4022/rtp/235.254.198.75:1576
+华数军旅剧场,http://125.34.48.149:7077/rtp/239.3.1.68:4120
+华数军旅剧场,http://14.109.224.87:8181/rtp/235.254.198.75:1576
+华数军旅剧场,http://14.109.225.170:8181/rtp/235.254.198.75:1576
 华数军旅剧场,http://222.86.13.51:9999/rtp/235.254.198.75:1576
 华数军旅剧场,http://223.198.224.20:4000/rtp/239.253.64.228:5140
 华数军旅剧场,http://27.10.88.111:4022/udp/225.0.4.146:7980
@@ -830,8 +973,9 @@ Y+剧场,http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=yxGF79&tk=IaRTZBNZkJti
 华数城市剧场,http://123.118.0.170:8012/rtp/239.3.1.67:4120
 华数城市剧场,http://123.118.52.88:8686/rtp/239.3.1.67:4120
 华数城市剧场,http://124.64.223.62:8686/rtp/239.3.1.67:4120
-华数城市剧场,http://125.34.50.27:7077/rtp/239.3.1.67:4120
-华数城市剧场,http://14.109.225.8:4022/rtp/235.254.198.74:1572
+华数城市剧场,http://125.34.48.149:7077/rtp/239.3.1.67:4120
+华数城市剧场,http://14.109.224.87:8181/rtp/235.254.198.74:1572
+华数城市剧场,http://14.109.225.170:8181/rtp/235.254.198.74:1572
 华数城市剧场,http://222.86.13.51:9999/rtp/235.254.198.74:1572
 华数城市剧场,http://223.198.224.20:4000/rtp/239.253.64.218:5140
 华数武侠剧场,http://106.5.101.198:4022/rtp/239.252.220.88:5140
@@ -844,8 +988,9 @@ Y+剧场,http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=yxGF79&tk=IaRTZBNZkJti
 华数武侠剧场,http://123.118.0.170:8012/rtp/239.3.1.90:4120
 华数武侠剧场,http://123.118.52.88:8686/rtp/239.3.1.90:4120
 华数武侠剧场,http://124.64.223.62:8686/rtp/239.3.1.90:4120
-华数武侠剧场,http://125.34.50.27:7077/rtp/239.3.1.90:4120
-华数武侠剧场,http://14.109.225.8:4022/rtp/235.254.198.97:1664
+华数武侠剧场,http://125.34.48.149:7077/rtp/239.3.1.90:4120
+华数武侠剧场,http://14.109.224.87:8181/rtp/235.254.198.97:1664
+华数武侠剧场,http://14.109.225.170:8181/rtp/235.254.198.97:1664
 华数武侠剧场,http://222.86.13.51:9999/rtp/235.254.198.97:1664
 华数武侠剧场,http://223.198.224.20:4000/rtp/239.253.64.254:5140
 华数武侠剧场,http://27.10.88.111:4022/udp/225.0.4.168:7980
@@ -869,24 +1014,25 @@ Y+剧场,http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=yxGF79&tk=IaRTZBNZkJti
 华数热播剧场,http://123.118.52.88:8686/rtp/239.3.1.194:9020
 华数热播剧场,http://123.4.199.163:7000/rtp/225.1.4.190:1239
 华数热播剧场,http://124.64.223.62:8686/rtp/239.3.1.194:9020
-华数热播剧场,http://125.34.50.27:7077/rtp/239.3.1.194:9020
+华数热播剧场,http://125.34.48.149:7077/rtp/239.3.1.194:9020
 华数热播剧场,http://14.145.143.166:14022/rtp/239.77.0.106:5146
 华数热播剧场,http://14.157.24.38:2345/rtp/239.77.0.106:5146
-华数热播剧场,http://171.213.139.149:8188/udp/239.94.1.25:5140
-华数热播剧场,http://171.213.140.212:4022/udp/239.94.1.25:5140
+华数热播剧场,http://171.213.141.72:8188/udp/239.94.1.25:5140
 华数热播剧场,http://171.213.142.240:8188/udp/239.94.1.25:5140
+华数热播剧场,http://171.213.144.15:4022/udp/239.94.1.25:5140
 华数热播剧场,http://171.213.181.190:4022/udp/239.94.1.25:5140
 华数热播剧场,http://171.213.202.1:8188/udp/239.94.1.25:5140
 华数热播剧场,http://171.213.203.161:4022/udp/239.94.1.25:5140
 华数热播剧场,http://171.213.207.153:4022/udp/239.94.1.25:5140
 华数热播剧场,http://171.213.207.216:8188/udp/239.94.1.25:5140
 华数热播剧场,http://171.213.209.162:8188/udp/239.94.1.25:5140
-华数热播剧场,http://171.213.211.193:8188/udp/239.94.1.25:5140
+华数热播剧场,http://171.213.211.101:8188/udp/239.94.1.25:5140
 华数热播剧场,http://171.213.211.87:8188/udp/239.94.1.25:5140
 华数热播剧场,http://171.213.220.79:8188/udp/239.94.1.25:5140
 华数热播剧场,http://171.213.229.39:8188/udp/239.94.1.25:5140
 华数热播剧场,http://171.213.233.137:8188/udp/239.94.1.25:5140
 华数热播剧场,http://171.213.234.153:8188/udp/239.94.1.25:5140
+华数热播剧场,http://171.213.239.151:8188/udp/239.94.1.25:5140
 华数热播剧场,http://183.30.201.84:10002/rtp/239.77.0.106:5146
 华数热播剧场,http://183.7.19.121:4022/rtp/239.77.0.106:5146
 华数热播剧场,http://222.141.132.249:8888/rtp/225.1.4.190:1239
@@ -920,7 +1066,8 @@ Y+剧场,http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=yxGF79&tk=IaRTZBNZkJti
 华数谍战剧场,http://123.10.77.249:40000/rtp/225.1.4.185:1240
 华数谍战剧场,http://123.10.77.60:40000/rtp/225.1.4.185:1240
 华数谍战剧场,http://123.4.199.163:7000/rtp/225.1.4.185:1240
-华数谍战剧场,http://14.109.225.8:4022/rtp/235.254.198.117:1744
+华数谍战剧场,http://14.109.224.87:8181/rtp/235.254.198.117:1744
+华数谍战剧场,http://14.109.225.170:8181/rtp/235.254.198.117:1744
 华数谍战剧场,http://14.145.143.166:14022/rtp/239.77.1.83:5146
 华数谍战剧场,http://14.157.24.38:2345/rtp/239.77.1.83:5146
 华数谍战剧场,http://175.164.191.239:8188/rtp/232.0.0.203:1234
@@ -931,6 +1078,7 @@ Y+剧场,http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=yxGF79&tk=IaRTZBNZkJti
 华数谍战剧场,http://222.86.13.51:9999/rtp/235.254.198.117:1744
 华数谍战剧场,http://223.198.224.20:4000/rtp/239.253.64.212:5140
 华数谍战剧场,http://42.237.222.218:8899/rtp/225.1.4.185:1240
+华数谍战剧场,http://60.17.43.39:8089/rtp/232.0.0.203:1234
 古装剧场,http://103.236.69.25:2380/gxi.chinamobile.com/PLTV/77777777/224/3221225706/index.m3u8?servicetype=1
 古装剧场,http://103.236.69.25:2380/zj.chinamobile.com/PLTV/88888888/224/3221236240/index.m3u8
 古装剧场,http://111.196.133.116:20000/rtp/239.3.1.69:4120
@@ -942,9 +1090,10 @@ Y+剧场,http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=yxGF79&tk=IaRTZBNZkJti
 古装剧场,http://123.118.0.170:8012/rtp/239.3.1.69:4120
 古装剧场,http://123.118.52.88:8686/rtp/239.3.1.69:4120
 古装剧场,http://124.64.223.62:8686/rtp/239.3.1.69:4120
-古装剧场,http://125.34.50.27:7077/rtp/239.3.1.69:4120
+古装剧场,http://125.34.48.149:7077/rtp/239.3.1.69:4120
 古装剧场,http://129.211.14.102:25000/newtv.php?id=gzjc&token=www.9kds.com
-古装剧场,http://14.109.225.8:4022/rtp/235.254.198.76:1580
+古装剧场,http://14.109.224.87:8181/rtp/235.254.198.76:1580
+古装剧场,http://14.109.225.170:8181/rtp/235.254.198.76:1580
 古装剧场,http://183.222.15.202:4321/rtp/239.11.0.141:5140
 古装剧场,http://222.86.13.51:9999/rtp/235.254.198.76:1580
 古装剧场,http://36.158.153.136/wh7f454c46tw1696412015_-503661622/000000001000/6859053933687922163/1.m3u8?channel-id=ystenlive&Contentid=6859053933687922163&livemode=1&stbId=toShengfen&/PLTV/&mode=0&yw=&$4M%20FHD&version=1.0&owaccmark=6859053933687922163&owchid=ystenlive&owsid=3139981779509772304&AuthInfo=6CwJh75Z6TAl5rYgLcq1BraYKxA1E5%2FD0fIC%2BgeEXszISaPTGLgXZc4SG33VBjcpBW4cLIp%2BcqET9hSdFlR4yQ%3D%3D&IASHttpSessionId=RR2466020260523041612292020&icpid=1&RTS=1779509726&from=2&hms_devid=24335&online=1779509726&vqe=3
@@ -956,6 +1105,7 @@ Y+剧场,http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=yxGF79&tk=IaRTZBNZkJti
 古装剧场,http://bj-zb-lt.sohu.blog:4000/rtp/239.3.1.69:4120
 古装剧场,http://gslbserv.itv.cmvideo.cn:80/6859053933687922163/1.m3u8?channel-id=ystenlive&Contentid=6859053933687922163&livemode=1&stbId=toShengfen&/PLTV/&mode=0&yw=&$4M FHD
 古装剧场,http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221225678/01.m3u8$江西移动
+古装剧场,http://newstreamcdnct.inter.ptqy.gitv.tv:80/tslive/c55_fast_879_720P_t10/c55_fast_879_720P_t10.m3u8?d
 古装剧场,http://ott.mobaibox.com/PLTV/3/224/3221227542/index.m3u8
 古装剧场,http://tvgslb.hn.chinamobile.com:8089/000000002000/6859053933687922163/1.m3u8
 古装剧场,http://zshymedia.jxa.bcs.ottcn.com:8080/ysten-businessmobile/live/guzhuangjc/1.m3u8$江西易视腾
@@ -1018,6 +1168,7 @@ Y+剧场,http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=yxGF79&tk=IaRTZBNZkJti
 家庭剧场,http://[2409:8087:3869:8021:1001::e5]:6610/PLTV/88888888/224/3221225713/2/index.m3u8$江西移动V6
 家庭剧场,http://[2409:8087:5e00:24::2d]:6610/000000001000/1/1000000004000008284/index.m3u8?channel-id=ystenlive&Contentid=1000000004000008284&livemode=1&stbId=YanG-1989
 家庭剧场,http://cfss.cc/ds/bfgd.php?id=290&Cf.m3u8
+家庭剧场,http://gdctyuncdnct.inter.ptqy.gitv.tv:80/tslive/c54_fast_877_720P_t10/c54_fast_877_720P_t10.m3u8?d
 家庭剧场,http://gslbserv.itv.cmvideo.cn:80/6316377948248689070/1.m3u8?channel-id=ystenlive&Contentid=6316377948248689070&livemode=1&stbId=toShengfen&/PLTV/&mode=0&yw=&$4M FHD
 家庭剧场,http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221225713/01.m3u8$江西移动
 家庭剧场,http://ott.mobaibox.com/PLTV/3/224/3221227600/index.m3u8
@@ -1044,6 +1195,10 @@ Y+剧场,http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=yxGF79&tk=IaRTZBNZkJti
 怀旧剧场,http://113.83.242.69:6677/rtp/239.253.43.5:5146
 怀旧剧场,http://113.95.135.148:8188/rtp/239.253.43.25:5146
 怀旧剧场,http://113.95.135.148:8188/rtp/239.253.43.5:5146
+怀旧剧场,http://118.81.192.157:9003/hls/58/index.m3u8$山西联通酒店
+怀旧剧场,http://118.81.192.183:9003/hls/58/index.m3u8$山西太原酒店
+怀旧剧场,http://118.81.193.192:9003/hls/58/index.m3u8$山西联通酒店
+怀旧剧场,http://118.81.194.174:9003/hls/58/index.m3u8
 怀旧剧场,http://120.196.235.42:9901/tsfile/live/1098_1.m3u8?key=txiptv&playlive=1&authid=0
 怀旧剧场,http://120.198.84.146:9901/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
 怀旧剧场,http://120.87.19.109:80/PLTV/88888973/224/3221226614/10000100000000060000000001611743_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xIq7zJ+wiplwyxNJVSG5E6QWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
@@ -1063,8 +1218,10 @@ Y+剧场,http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=yxGF79&tk=IaRTZBNZkJti
 怀旧剧场,http://183.30.201.84:10002/rtp/239.253.43.5:5146
 怀旧剧场,http://183.7.19.121:4022/rtp/239.253.43.25:5146
 怀旧剧场,http://183.7.19.121:4022/rtp/239.253.43.5:5146
+怀旧剧场,http://221.205.89.249:9003/hls/58/index.m3u8$山西联通酒店
 怀旧剧场,http://38.75.136.137:98/gslb/dsdqpub/hjjc.m3u8?auth=testpub$【38.75】
 怀旧剧场,http://49.234.202.57:40001/jilinlt/PLTV/88888888/224/3221225757/10000100000000060000000014254008_0.smil/index.m3u8?fmt=ts2hls
+怀旧剧场,http://61.184.46.85:85/tsfile/live/1022_1.m3u8?key=txiptv&playlive=1&authid=0$荆州电信
 怀旧剧场,http://[2409:8087:3869:8021:1001::e5]:6610/PLTV/88888888/224/3221226318/2/index.m3u8$江西移动V6
 怀旧剧场,http://[2409:8087:7001:20:2::3]:80/dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226972/index.m3u8
 怀旧剧场,http://[2409:8087:7004:20:1000::22]:6610/yinhe/2/ch00000090990000002495/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
@@ -1090,6 +1247,7 @@ Y+剧场,http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=yxGF79&tk=IaRTZBNZkJti
 惜春剧场,https://goodiptv.club/huya/30539411
 我是港剧迷,https://lunbo.ottiptv.cc/huya/23903085
 战争电视剧,http://8.155.43.98:35455/yy/1382735552
+抗战剧场,http://lvbaiducdnct.inter.ptqy.gitv.tv:80/tslive/c54_fast_884_720P_t10/c54_fast_884_720P_t10.m3u8?d
 抗战剧场频道,http://lvbaiducdnct.inter.ptqy.gitv.tv/tslive/c54_fast_884_1080P_t10/c54_fast_884_1080P_t10.m3u8?d
 搜狐剧场,https://hdl-vip-ws.qf.56.com/live/lc_11730.flv
 搞笑剧场频道,http://lvbaiducdnct.inter.ptqy.gitv.tv/tslive/c58_fast_953_1080P_t10/c58_fast_953_1080P_t10.m3u8?d
@@ -1099,6 +1257,8 @@ Y+剧场,http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=yxGF79&tk=IaRTZBNZkJti
 明天和你-韩剧,https://goodiptv.club/yy/1382749905
 明天和你-韩剧,https://live.ottiptv.cc/yy/1382749905
 明天和你-韩剧,https://lunbo.ottiptv.cc/yy/1382749905
+明珠剧集台(北美),http://aktv.top/AKTV/live/aktv/null-19/AKTV.m3u8
+明珠剧集台(北美),http://s1.an94tv.cfd/aktv/CH-19/AKTV.m3u8
 星河剧集1,https://5266.kstore.space/k-web/ku9/js/ptlunb.js?hy=23903123&token=xiangxiweishiIPTV
 星河剧集10,https://5266.kstore.space/k-web/ku9/js/ptlunb.js?hy=11342438&token=xiangxiweishiIPTV
 星河剧集11,https://5266.kstore.space/k-web/ku9/js/ptlunb.js?hy=11601979&token=xiangxiweishiIPTV
@@ -1133,17 +1293,22 @@ Y+剧场,http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=yxGF79&tk=IaRTZBNZkJti
 欢乐剧场,http://[2409:8087:3869:8021:1001::e5]:6610/PLTV/88888888/224/3221226210/2/index.m3u8$江西移动V6
 欢乐剧场,http://gslbserv.itv.cmvideo.cn:80/1000000005000266012/1.m3u8?channel-id=ystenlive&Contentid=1000000005000266012&livemode=1&stbId=toShengfen&/PLTV/&mode=0&yw=&$4M FHD
 欢乐剧场,http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221226210/01.m3u8$江西移动
+欢乐剧场,http://newstreamcdnct.inter.ptqy.gitv.tv:80/tslive/c56_fast_951_720P_t10/c56_fast_951_720P_t10.m3u8?d
 欢乐剧场,http://zshymedia.jxa.bcs.ottcn.com:8080/ysten-businessmobile/live/HD-4000k-1080P-huanlejc/1.m3u8$江西易视腾
 欢乐剧场,https://live.ottiptv.cc/douyu/7489563
 欢乐剧场频道,http://lvbdcdncmn.inter.ptqy.gitv.tv/tslive/c56_fast_951_1080P_t10/c56_fast_951_1080P_t10.m3u8?d
 欢笑剧场,http://111.22.153.159:35455/itv/5000000002000009455.m3u8?cdn=bestzb
+欢笑剧场,http://139.196.151.191:2051/rtp/239.45.3.196:5140
+欢笑剧场,http://3501776.xyz:35455/itv/5000000002000009455.m3u8?cdn=bestzb
 欢笑剧场,http://38.75.136.137:98/gslb/dsdqpub/hxjchd.m3u8?auth=testpub$LR•5•IPV4『线路1』
+欢笑剧场,http://61.173.157.114:5000/udp/239.45.3.196:5140$上海电信
 欢笑剧场,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001193/index.m3u8
 欢笑剧场,http://[2409:8087:2001:20:2800:0:df6e:eb1a]/wh7f454c46tw1868232_1764604972/ott.mobaibox.com/PLTV/3/224/3221227715/index.m3u8?icpid=3&RTS=1661190272&from=40&popid=40&hms_devid=2116&prioritypopid=40&vqe=3
 欢笑剧场,http://[2409:8087:3428:20:500::1009]:6610/PLTV/88888888/224/3221227145/index.m3u8?servicetype=1&IASHttpSessionId=RR423820220409134714119178
 欢笑剧场,http://[2409:8087:3428:20:500::100f]:6610/PLTV/88888888/224/3221227145/index.m3u8?servicetype=1&IASHttpSessionId=RR423820220409134714119178
 欢笑剧场,http://[2409:8087:5e00:24::1e]:6060/000000001000/5000000002000009455/1.m3u8
 欢笑剧场,http://[2409:8087:5e00:24::1e]:6060/000000001000/5000000002000009455/1.m3u8$LR•5•IPV6『线路5』
+欢笑剧场,http://dassby.qqff.top:99/live/法治天地/index.m3u8
 欢笑剧场,http://goo.bkpcp.top/mg/hxjc
 欢笑剧场,http://goo.bkpcp.top/mg/hxjc$LR•5•IPV4『线路3』
 欢笑剧场,http://k.061899.xyz/k.php?id=hxjc
@@ -1151,18 +1316,21 @@ Y+剧场,http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=yxGF79&tk=IaRTZBNZkJti
 欢笑剧场,http://tvgslb.hn.chinamobile.com:8089/180000001002/32024042210575059626176209727023/main.m3u8
 欢笑剧场,http://z.b.bkpcp.top/m.php?id=hxjc
 欢笑剧场,http://z.b.bkpcp.top/m.php?id=hxjc$LR•5•IPV4『线路4』
+欢笑剧场,https://zby.130519.xyz/PLTV/11/224/3221225771/index.m3u8
 欢笑剧场,https://zby.130519.xyz/PLTV/11/224/3221225771/index.m3u8$LR•5•IPV4『线路2』
-欢笑剧场4K,http://1.192.243.95:8188/rtp/239.16.20.39:10390
+欢笑剧场（备）,http://61.173.157.114:5000/udp/239.45.1.4:5140$上海电信
 欢笑剧场4K,http://103.236.69.25:2380/scgd/scgd/hxjc-4k_8000.m3u8?E=&U=&A=&K=&P=&S=
 欢笑剧场4K,http://103.236.69.25:2380/zj.chinamobile.com/PLTV/88888888/224/3221230782/1/index.m3u8?fmt=ts2hls
+欢笑剧场4K,http://107.150.60.122/live/hxjchd.m3u8
 欢笑剧场4K,http://111.29.9.33:6610/000000001000/5000000002000009455/index.m3u8?channel-id=bestzb&Contentid=5000000002000009455&livemode=1&stbId=3
 欢笑剧场4K,http://116.233.67.80:8899/rtp/233.18.204.115:5140
 欢笑剧场4K,http://116.233.67.80:8899/rtp/233.18.204.205:5140
-欢笑剧场4K,http://117.8.142.28:8834/rtp/225.1.1.139:5002
+欢笑剧场4K,http://117.9.44.54:8188/rtp/225.1.1.139:5002
 欢笑剧场4K,http://137.175.111.185/migu/?id=hxjc
 欢笑剧场4K,http://173.208.212.130:8181/720p/hxjchd.m3u8
+欢笑剧场4K,http://198.204.228.26/live/hxjchd.m3u8
+欢笑剧场4K,http://222.92.158.109:9889/rtp/239.49.8.106:8000
 欢笑剧场4K,http://222.92.158.110:9889/rtp/239.49.8.106:8000
-欢笑剧场4K,http://222.92.94.26:9889/rtp/239.49.8.106:8000
 欢笑剧场4K,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hxjchd
 欢笑剧场4K,http://[2409:8087:7004:20:1000::22]:6610/yinhe/2/ch00000090990000002156/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 欢笑剧场4K,http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=SUUmND&tk=IaRTZBNZkJti
@@ -1188,17 +1356,18 @@ Y+剧场,http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=yxGF79&tk=IaRTZBNZkJti
 武汉二台电视剧,https://stream1.freetv.fun/wu-yi-er-tai-dian-shi-ju-3.ctv
 武汉电视剧,http://171.83.41.65:4022/rtp/239.69.1.146:10512
 武汉电视剧,http://58.48.104.57:4022/rtp/239.69.1.146:10512
-武汉电视剧,http://59.174.161.8:4022/rtp/239.69.1.146:10512
 武汉电视剧,http://59.174.163.75:4022/rtp/239.69.1.146:10512
 武汉电视剧,http://stream.appwuhan.com/2tzb/sd/live.m3u8
 武汉电视剧,http://www.zyhfm.com:8088/rtp/239.69.1.146:10512
 武汉电视剧|枫斗直播,http://zhangkx717.cn:9999/rtp/239.254.96.229:9454
 武汉电视剧|枫斗直播,http://zhangkx717.cn:9999/rtp/239.69.1.146:10512
 毛骨悚然撞鬼经2016剧场版（日本恐怖片）,https://vip.lz-cdn3.com/20221115/15906_4ec92406/index.m3u8
-河南电视剧,http://121.199.48.54/live1/hatv.m3u8?id=hatv5&usign=xrpQqRY7X1-x3trbfbrWUA
+河南电视剧,http://121.199.48.54/live1/hatv.m3u8?id=hatv5&usign=f2B7nQaEaqqecWqGOW93UQ
+河南电视剧,http://182.114.48.39:9901/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0
 河南电视剧,http://39.164.164.132:9901/tsfile/live/1047_1.m3u8?key=txiptv&playlive=0&authid=0
 河南电视剧,http://v4d.xiepeiru.top:1123/iptv/hm/HeNanDianShiJu
 河南电视剧,http://www.cdnstv.com:6398/hls/1113/index.m3u8
+河南电视剧,https://migu.188766.xyz/?migutoken=e9243eb5bc83df6bc8d038a651f5a01c&id=%E7%94%B5%E8%A7%86%E5%89%A7%E9%A2%91%E9%81%93&type=yy
 河南电视剧,https://tv1288.xyz/hntv.php?id=hndsj
 河南电视剧|枫斗直播,http://1.94.31.214/php/hntv.php?id=hndsj
 河南电视剧|枫斗直播,http://150.158.10.195:80/dxxw.php?id=hndsj
@@ -1210,12 +1379,14 @@ Y+剧场,http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=yxGF79&tk=IaRTZBNZkJti
 河南电视剧频道,http://123.10.77.249:40000/rtp/225.1.4.55:1084
 河南电视剧频道,http://123.10.77.60:40000/rtp/225.1.4.55:1084
 河南电视剧频道,http://123.4.199.163:7000/rtp/225.1.4.55:1084
+河南电视剧频道,http://171.8.80.98:8800/rtp/239.16.20.167:11670
 河南电视剧频道,http://222.141.132.249:8888/rtp/225.1.4.55:1084
 河南电视剧频道,http://222.141.133.73:8888/rtp/225.1.4.55:1084
 河南电视剧频道,http://2g545s5578.qicp.vip:59901/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0
 河南电视剧频道,http://42.237.222.218:8899/rtp/225.1.4.55:1084
 河南电视剧频道|枫斗直播,http://218.206.221.78:90/hls/56/index.m3u8
 河南调解剧场,http://1.192.243.95:8188/rtp/239.16.20.197:11970
+河南调解剧场,http://171.8.80.98:8800/rtp/239.16.20.197:11970
 流金岁月-经典港剧,http://8.155.43.98:35455/yy/1382736891
 流金岁月-经典港剧,https://goodiptv.club/yy/1382736891
 流金岁月-经典港剧,https://live.ottiptv.cc/yy/1382736891
@@ -1229,6 +1400,7 @@ Y+剧场,http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=yxGF79&tk=IaRTZBNZkJti
 淘剧场,http://qqdwtypm.f3322.org:64022/rtp/239.3.1.95:8001
 淘剧场,http://route.079915.xyz:4022/rtp/239.3.1.112:8001
 淘剧场,http://route.079915.xyz:4022/rtp/239.3.1.95:8001
+淘剧场,http://tnvcn.com:8012/rtp/239.3.1.95:8001$北京联通
 淘剧场,http://zjzcf.synology.me:35455/bptv/10000100000000050000000003887497.m3u8
 淘剧场|枫斗直播,http://ydl.yueyaoxian.top:8686/rtp/239.3.1.95:8001
 深圳电视剧,http://113.65.163.139:4333/rtp/239.77.1.125:5146
@@ -1238,9 +1410,11 @@ Y+剧场,http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=yxGF79&tk=IaRTZBNZkJti
 深圳电视剧,http://113.95.135.148:8188/rtp/239.77.1.125:5146
 深圳电视剧,http://113.95.135.148:8188/rtp/239.77.1.177:5146
 深圳电视剧,http://116.77.33.98:44330/tsfile/live/1000_1.m3u8?key=txiptv&playlive=0&authid=0
+深圳电视剧,http://117.141.162.238:8181/tsfile/live/1013_1.m3u8?key=txiptv&playlive=1&authid=0
 深圳电视剧,http://120.234.44.98:18180/TV00000000000000000041@HHZT
-深圳电视剧,http://121.199.48.54/live1/jsbv1.m3u8?id=gdszdsj&usign=xrpQqRY7X1-x3trbfbrWUA
-深圳电视剧,http://121.199.48.54/live1/jsbv2b.m3u8?id=gdszdsj&usign=xrpQqRY7X1-x3trbfbrWUA
+深圳电视剧,http://120.238.5.44:1698/hls/14/index.m3u8
+深圳电视剧,http://121.199.48.54/live1/jsbv1.m3u8?id=gdszdsj&usign=f2B7nQaEaqqecWqGOW93UQ
+深圳电视剧,http://121.199.48.54/live1/jsbv2b.m3u8?id=gdszdsj&usign=f2B7nQaEaqqecWqGOW93UQ
 深圳电视剧,http://14.145.143.166:14022/rtp/239.77.1.125:5146
 深圳电视剧,http://14.145.143.166:14022/rtp/239.77.1.177:5146
 深圳电视剧,http://14.157.24.38:2345/rtp/239.77.1.125:5146
@@ -1258,18 +1432,19 @@ Y+剧场,http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=yxGF79&tk=IaRTZBNZkJti
 深圳电视剧,http://183.7.19.121:4022/rtp/239.77.1.177:5146
 深圳电视剧,http://218.17.216.102:9901/tsfile/live/1057_1.m3u8
 深圳电视剧,http://223.109.210.41/4403-tx.otvstream.otvcloud.com/otv/skcc/live/channel47/index.m3u8
+深圳电视剧,http://58.63.66.4:8888/udp/239.77.1.125:5146$广东电信
 深圳电视剧,http://nn.7x9d.cn/深圳最新.php?id=szdsj
 深圳电视剧,http://xhyx.gz.cn:1698/hls/68/index.m3u8
 深圳电视剧|枫斗直播,http://47.108.20.161:8866/guangdong/shenzhen.php?id=szdsj
 深圳电视剧|枫斗直播,http://yp.qqqtv.top/1/api.php?id=%E6%B7%B1%E5%9C%B3%E7%94%B5%E8%A7%86%E5%89%A7&auth=666858
 深圳电视剧频道,http://113.101.245.197:9988/udp/239.77.1.177:5146
 深圳电视剧频道,http://116.16.188.218:4022/udp/239.77.1.177:5146
-深圳电视剧频道,http://121.10.7.16:4000/udp/239.77.1.177:5146
 深圳电视剧频道,http://14.154.149.22:4022/udp/239.77.1.177:5146
 深圳电视剧频道,http://14.154.191.45:4022/udp/239.77.1.177:5146
 深圳电视剧频道,http://14.154.192.46:8188/udp/239.77.1.177:5146
 深圳电视剧频道,http://59.35.185.47:8188/udp/239.77.1.177:5146
 深圳电视剧频道,http://61.145.188.90:50055/udp/239.77.1.177:5146
+深圳电视剧频道,http://61.145.188.90:60033/udp/239.77.1.177:5146
 港剧-警犬巴打,https://goodiptv.club/yy/1354932397
 港剧-警犬巴打,https://live.ottiptv.cc/yy/1354932397
 港剧-警犬巴打,https://lunbo.ottiptv.cc/yy/1354932397
@@ -1284,7 +1459,6 @@ Y+剧场,http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=yxGF79&tk=IaRTZBNZkJti
 港剧推荐喵,https://goodiptv.club/huya/23902242
 港剧推荐喵,https://lunbo.ottiptv.cc/huya/23902242
 港剧日记,https://goodiptv.club/huya/23903130
-港剧日记,https://lunbo.ottiptv.cc/huya/23903130
 港剧热爱者,https://goodiptv.club/huya/29465857
 港剧热爱者,https://lunbo.ottiptv.cc/huya/29465857
 港剧经典,http://113.46.232.109:3366/live/lunbo/huya/hy.php?id=11352965
@@ -1294,24 +1468,29 @@ Y+剧场,http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=yxGF79&tk=IaRTZBNZkJti
 港剧职场日记,https://lunbo.ottiptv.cc/huya/23903164
 港剧课代表,https://goodiptv.club/huya/23863895
 港剧课代表,https://lunbo.ottiptv.cc/huya/23863895
+港剧连连看,https://lunbo.ottiptv.cc/huya/23863882
 港剧迷狂热,https://goodiptv.club/huya/29465847
 港剧迷狂热,https://lunbo.ottiptv.cc/huya/29465847
 港剧风云,http://171.213.132.228:4000/udp/239.93.0.143:5140
 港片迷精选剧集,https://goodiptv.club/huya/29465858
 港片迷精选剧集,https://lunbo.ottiptv.cc/huya/29465858
 湖南.湖南电视剧,http://tvbox6.icu/tv/mgtv.php?id=484
-湖南电视剧,http://121.199.48.54/live1/hntv.m3u8?id=hndsj&usign=xrpQqRY7X1-x3trbfbrWUA
-湖南电视剧,http://121.199.48.54/live1/jsbv1.m3u8?id=hndsj&usign=xrpQqRY7X1-x3trbfbrWUA
-湖南电视剧,http://121.199.48.54/live1/jsbv1.m3u8?id=hndsja&usign=xrpQqRY7X1-x3trbfbrWUA
-湖南电视剧,http://121.199.48.54/live1/jsbv2b.m3u8?id=hndsj&usign=xrpQqRY7X1-x3trbfbrWUA
-湖南电视剧,http://121.199.48.54/live1/jsbv2b.m3u8?id=hndsja&usign=xrpQqRY7X1-x3trbfbrWUA
+湖南电视剧,http://116.128.242.83:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0$湖南联通
+湖南电视剧,http://121.199.48.54/live1/hntv.m3u8?id=hndsj&usign=f2B7nQaEaqqecWqGOW93UQ
+湖南电视剧,http://121.199.48.54/live1/jsbv1.m3u8?id=hndsj&usign=f2B7nQaEaqqecWqGOW93UQ
+湖南电视剧,http://121.199.48.54/live1/jsbv1.m3u8?id=hndsja&usign=f2B7nQaEaqqecWqGOW93UQ
+湖南电视剧,http://121.199.48.54/live1/jsbv2b.m3u8?id=hndsj&usign=f2B7nQaEaqqecWqGOW93UQ
+湖南电视剧,http://121.199.48.54/live1/jsbv2b.m3u8?id=hndsja&usign=f2B7nQaEaqqecWqGOW93UQ
 湖南电视剧,http://156.238.253.62:5555/tvbox/公众号好享生活小助手/湖南.php?id=hndsj
 湖南电视剧,http://175.155.106.72:89/live1/live1.m3u8?zsicd 72.会东新闻
+湖南电视剧,http://220.169.100.41:10087/udp/239.76.246.108:1234$湖南电信
 湖南电视剧,http://38.75.136.137:98/gslb/dsdqpub/hndsj.m3u8?auth=testpub
 湖南电视剧,http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=9007&tk=23a9aca1f79f
-湖南电视剧,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9mZiZjZG5leF9pZD1hbF9waG9uZTMmZXM9MTc5ODUzMTI2MiZ1dWlkPThhZTY2ZTNlNzlmNjQ5ZTZiOTk5MTE2ZmVkODQ4OGNjJnM9ZWEzZjg5YTdiZWM0NGUyZWY5YzZmZTI1ODI4M2Y2NmImdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA
+湖南电视剧,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9mZiZjZG5leF9pZD1hbF9waG9uZTMmZXM9MTc5ODYxNzY2MiZ1dWlkPTk3ZWE3M2Q0M2NhYzRhZTk5ZTEzODRjYWU4MWIyNWFmJnM9MWMzYmNjZDM4YmYxZDEyYmE3ZDI2NDIyMTVjNzczZmMmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA
+湖南电视剧,http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9mZiZjZG5leF9pZD1xcV9waG9uZV9saXZlJmVzPTE3OTg1OTk2NjEmdXVpZD04NDk2Y2MwNDg5MWE0YzZkOTBiOGQxYzdiZTI5ZjgwZSZzPWRmZDkyYWYwNjBhMmJiOTc0MDhmZmU5OWQxZWM3ODlmJnVpZD0mbmR2PWlvcy02LjUuMCZ2PTImYXM9MCZfY2FyQ29kZT0w/HNDSJMPP360.m3u8
 湖南电视剧,http://phonetx.qing.mgtv.com/nn_live/nn_x64/8.8&/HNDSJMPP360.m3u8
 湖南电视剧,http://php.jdshipin.com/TVOD/iptv.php?id=hndsj
+湖南电视剧,http://php.jdshipin.com:8880/TVOD/iptv.php?id=hndsj
 湖南电视剧,http://php.jdshipin.com:8880/itv6.php?cid=hnbblive&id=8765482907954673867
 湖南电视剧,http://www.peanutbar.cn:8099/tsfile/live/1004_1.m3u8?key=txiptv
 湖南电视剧,http://zteres.sn.chinamobile.com:6060/000000001000/8765482907954673867/index.m3u8?livemode=1&stbId=test&channel-id=hnbblive&Contentid=8765482907954673867
@@ -1339,8 +1518,8 @@ Y+剧场,http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=yxGF79&tk=IaRTZBNZkJti
 湖南电视剧FHD,http://220.169.100.41:10087/udp/239.76.252.118:9000
 湖南电视剧FHD,http://220.169.109.72:802/udp/239.76.245.118:1234
 湖南电视剧FHD,http://220.169.109.72:802/udp/239.76.252.118:9000
-湖南电视剧FHD,http://58.46.29.63:8188/udp/239.76.245.118:1234
-湖南电视剧FHD,http://58.46.29.63:8188/udp/239.76.252.118:9000
+湖南电视剧FHD,http://58.46.30.58:8188/udp/239.76.245.118:1234
+湖南电视剧FHD,http://58.46.30.58:8188/udp/239.76.252.118:9000
 湖南电视剧|枫斗直播,http://8.138.7.223/tv/mgtv.php?id=484
 湖南电视剧|枫斗直播,http://php.jdshipin.com:8880/iptv.php?id=hndsj
 湖南电视剧频道,http://118.248.155.235:8889/udp/239.76.246.108:1234
@@ -1351,14 +1530,15 @@ Y+剧场,http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=yxGF79&tk=IaRTZBNZkJti
 湖南电视剧频道,http://220.169.100.41:10087/udp/239.76.253.108:9000
 湖南电视剧频道,http://220.169.109.72:802/udp/239.76.246.108:1234
 湖南电视剧频道,http://220.169.109.72:802/udp/239.76.253.108:9000
-湖南电视剧频道,http://58.46.29.63:8188/udp/239.76.246.108:1234
-湖南电视剧频道,http://58.46.29.63:8188/udp/239.76.253.108:9000
+湖南电视剧频道,http://58.46.30.58:8188/udp/239.76.246.108:1234
+湖南电视剧频道,http://58.46.30.58:8188/udp/239.76.253.108:9000
 湖南电视剧高清,http://103.236.69.25:2380/hunanchinamobile/180000001002/00000001000000000007000000001245/main.m3u8
 滨州公共电视剧,http://stream.bzcm.net/1/sd/live.m3u8
 火影剧场,http://cfss.cc/cdn/yy/1459675153.m3u8
 热播剧场,http://120.196.235.42:9901/tsfile/live/1089_1.m3u8?key=txiptv&playlive=1&authid=0
 热播剧场,http://123.112.208.143:4022/rtp/239.3.1.194:9020
-热播剧场,http://14.109.225.8:4022/rtp/235.254.198.113:1728
+热播剧场,http://14.109.224.87:8181/rtp/235.254.198.113:1728
+热播剧场,http://14.109.225.170:8181/rtp/235.254.198.113:1728
 热播剧场,http://171.213.132.228:4000/udp/239.93.0.56:9020
 热播剧场,http://183.222.15.202:4321/rtp/239.11.0.171:5140
 热播剧场,http://222.86.13.51:9999/rtp/235.254.198.113:1728
@@ -1425,49 +1605,52 @@ Y+剧场,http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=yxGF79&tk=IaRTZBNZkJti
 电视剧好看,https://goodiptv.club/huya/29465860
 电视剧好看,https://lunbo.ottiptv.cc/huya/29465860
 电视剧扣人心弦,https://goodiptv.club/huya/29465855
+电视剧扣人心弦,https://lunbo.ottiptv.cc/huya/29465855
 电视剧歌曲合集,https://alimov2.a.kwimgs.com/upic/2022/03/03/00/BMjAyMjAzMDMwMDA1MThfODI4NTk1NTQ0XzY4NzY0NTM0NTk3XzJfMw==_b_B657263864dc4be00e4943c7700e92685.mp4
 电视剧痴迷者,https://goodiptv.club/huya/29465856
 电视剧痴迷者,https://lunbo.ottiptv.cc/huya/29465856
 电视剧频道,http://49.234.202.57:40800/hendx/hd0462c19/PLTV1/660/index.m3u8?icpid=dxrm1&servicetype=1
-电视剧频道,http://tvcdn.stream3.hndt.com/tv/65bd329b017e1000648cd2ed00000000_transios/playlist.m3u8?wsSecret=543cee0b80364e0715a6f5820091c514&wsTime=1798553030
+电视剧频道,http://tvcdn.stream3.hndt.com/tv/65bd329b017e1000648cd2ed00000000_transios/playlist.m3u8?wsSecret=c6d00f82450d4acd1edbd2aed871ac4d&wsTime=1798639431
 电视迷痴迷港剧,https://lunbo.ottiptv.cc/huya/29465851
 男亲女爱-经典港剧,http://8.155.43.98:35455/yy/1382736715
 百视通热播剧场,http://1.56.158.55:4022/rtp/229.58.190.75:5000
-百视通热门剧场,http://171.213.139.149:8188/udp/239.94.1.26:5140
-百视通热门剧场,http://171.213.140.212:4022/udp/239.94.1.26:5140
+百视通热门剧场,http://171.213.141.72:8188/udp/239.94.1.26:5140
 百视通热门剧场,http://171.213.142.240:8188/udp/239.94.1.26:5140
+百视通热门剧场,http://171.213.144.15:4022/udp/239.94.1.26:5140
 百视通热门剧场,http://171.213.181.190:4022/udp/239.94.1.26:5140
 百视通热门剧场,http://171.213.202.1:8188/udp/239.94.1.26:5140
 百视通热门剧场,http://171.213.203.161:4022/udp/239.94.1.26:5140
 百视通热门剧场,http://171.213.207.153:4022/udp/239.94.1.26:5140
 百视通热门剧场,http://171.213.207.216:8188/udp/239.94.1.26:5140
 百视通热门剧场,http://171.213.209.162:8188/udp/239.94.1.26:5140
-百视通热门剧场,http://171.213.211.193:8188/udp/239.94.1.26:5140
+百视通热门剧场,http://171.213.211.101:8188/udp/239.94.1.26:5140
 百视通热门剧场,http://171.213.211.87:8188/udp/239.94.1.26:5140
 百视通热门剧场,http://171.213.220.79:8188/udp/239.94.1.26:5140
 百视通热门剧场,http://171.213.229.39:8188/udp/239.94.1.26:5140
 百视通热门剧场,http://171.213.233.137:8188/udp/239.94.1.26:5140
 百视通热门剧场,http://171.213.234.153:8188/udp/239.94.1.26:5140
-百视通谍战剧场,http://171.213.139.149:8188/udp/239.94.1.28:5140
-百视通谍战剧场,http://171.213.140.212:4022/udp/239.94.1.28:5140
+百视通热门剧场,http://171.213.239.151:8188/udp/239.94.1.26:5140
+百视通谍战剧场,http://171.213.141.72:8188/udp/239.94.1.28:5140
 百视通谍战剧场,http://171.213.142.240:8188/udp/239.94.1.28:5140
+百视通谍战剧场,http://171.213.144.15:4022/udp/239.94.1.28:5140
 百视通谍战剧场,http://171.213.181.190:4022/udp/239.94.1.28:5140
 百视通谍战剧场,http://171.213.202.1:8188/udp/239.94.1.28:5140
 百视通谍战剧场,http://171.213.203.161:4022/udp/239.94.1.28:5140
 百视通谍战剧场,http://171.213.207.153:4022/udp/239.94.1.28:5140
 百视通谍战剧场,http://171.213.207.216:8188/udp/239.94.1.28:5140
 百视通谍战剧场,http://171.213.209.162:8188/udp/239.94.1.28:5140
-百视通谍战剧场,http://171.213.211.193:8188/udp/239.94.1.28:5140
+百视通谍战剧场,http://171.213.211.101:8188/udp/239.94.1.28:5140
 百视通谍战剧场,http://171.213.211.87:8188/udp/239.94.1.28:5140
 百视通谍战剧场,http://171.213.220.79:8188/udp/239.94.1.28:5140
 百视通谍战剧场,http://171.213.229.39:8188/udp/239.94.1.28:5140
 百视通谍战剧场,http://171.213.233.137:8188/udp/239.94.1.28:5140
 百视通谍战剧场,http://171.213.234.153:8188/udp/239.94.1.28:5140
+百视通谍战剧场,http://171.213.239.151:8188/udp/239.94.1.28:5140
 破案港剧,http://8.155.43.98:35455/yy/1350670730
 破案港剧,https://goodiptv.club/yy/1350670730
 破案港剧,https://live.ottiptv.cc/yy/1350670730
 破案港剧,https://lunbo.ottiptv.cc/yy/1350670730
-神乐剧场,https://tc-tc2-interact.douyucdn2.cn/dyliveflv1/85894rmovieChow_900p.m3u8
+神乐剧场✔原,https://tc-tc2-interact.douyucdn2.cn/dyliveflv1/85894rmovieChow_900p.m3u8
 福建电视剧,http://110.86.15.66:9901/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0
 福建电视剧,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=fjds
 福建电视剧,http://8.138.7.223/tv/fjtv1.php?id=fjdsj
@@ -1478,6 +1661,7 @@ Y+剧场,http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=yxGF79&tk=IaRTZBNZkJti
 笑傲江湖-电视剧,https://goodiptv.club/yy/1354936128
 笑傲江湖-电视剧,https://live.ottiptv.cc/yy/1354936128
 第一.剧场,http://[2409:8087:7001:20:2::3]:80/dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226959/index.m3u8
+第一剧场,http://111.26.109.81:9003/hls/62/index.m3u8$吉林移动酒店
 第一剧场,http://113.65.163.139:4333/rtp/239.253.43.15:5146
 第一剧场,http://113.65.163.139:4333/rtp/239.253.43.28:5146
 第一剧场,http://113.83.242.69:6677/rtp/239.253.43.15:5146
@@ -1503,8 +1687,10 @@ Y+剧场,http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=yxGF79&tk=IaRTZBNZkJti
 第一剧场,http://183.7.19.121:4022/rtp/239.253.43.15:5146
 第一剧场,http://183.7.19.121:4022/rtp/239.253.43.28:5146
 第一剧场,http://218.17.143.73:9901/tsfile/live/1008_1.m3u8?key=txiptv&url=tvzb.com广东科教FHD,http://yuming.dsmynas.com:8888/udp/239.20.0.98:3008
+第一剧场,http://221.205.89.249:9003/hls/60/index.m3u8$山西联通酒店
 第一剧场,http://38.75.136.137:98/gslb/dsdqpub/dyjc.m3u8?auth=testpub$【38.75】
 第一剧场,http://49.234.202.57:40001/jilinlt/PLTV/88888888/224/3221225779/10000100000000060000000014254031_0.smil/index.m3u8?fmt=ts2hls
+第一剧场,http://61.184.46.85:85/tsfile/live/1021_1.m3u8?key=txiptv&playlive=1&authid=0$荆州电信
 第一剧场,http://[2409:8087:3869:8021:1001::e5]:6610/PLTV/88888888/224/3221226284/2/index.m3u8$江西移动V6
 第一剧场,http://[2409:8087:7004:20:1000::22]:6610/yinhe/2/ch00000090990000002498/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 第一剧场,http://dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226959/index.m3u8
@@ -1512,13 +1698,14 @@ Y+剧场,http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=yxGF79&tk=IaRTZBNZkJti
 第一剧场,http://ott.mobaibox.com/PLTV/3/224/3221228659/index.m3u8
 第一剧场,http://tonyk.56301232.xyz:3477/rtp/239.37.0.78:5540
 第一剧场,http://tvgslb.hn.chinamobile.com:8089/180000001002/00000001000000000091000000244808/main.m3u8
-第一剧场,http://www.lizhinas.top:1009/rtp/239.252.219.86:5140
 第一剧场,https://5266.kstore.space/k-web/ku9/js/ku9wye5.js?id=https://yangshipin.cn/tv/home?pid=600099655
 第一剧场,rtsp://115.153.232.73:554/PLTV/88888888/224/3221226961/86128891.smil$南昌电信
 第一剧场,rtsp://118.212.169.134/PLTV/88888888/224/3221227225/10000100000000060000000000680077_0.smil$江西联通
 第一剧场高清,rtsp://183.59.56.116:554/PLTV/88888905/224/3221230007/10000100000000060000000011037430_0.smil?0&accountinfo=%7E%7EV2.0%7EpccAWCDK-1830Yc6RZWfcQ%7EzJeEdQQK6GK7r2Q5jZjxjKYhZiHklGs8wg1XyXUSKdk5d8f2s2AYjzO2-qcyDeaExan3Pra4cuU_Whoju6BKGf666OGX7-GKwJrfpZjwyfM~ExtInfoWNHSPSTb+3AG0FnUkYLPMw=-1%2C0%2C1%2C%2C%2C2%2C%2C%2C%2C2%2CEND&GuardEncType=2
-精品剧场,http://121.199.48.54/live1/jsbv1.m3u8?id=hsjpjc&usign=xrpQqRY7X1-x3trbfbrWUA
-精品剧场,http://121.199.48.54/live1/jsbv2b.m3u8?id=hsjpjc&usign=xrpQqRY7X1-x3trbfbrWUA
+粤语剧集轮播,http://cfss.cc/cdn/dyu/10338873.m3u8
+粤语轮播港剧,http://cfss.cc/cdn/dyu/9019945.m3u8
+精品剧场,http://121.199.48.54/live1/jsbv1.m3u8?id=hsjpjc&usign=f2B7nQaEaqqecWqGOW93UQ
+精品剧场,http://121.199.48.54/live1/jsbv2b.m3u8?id=hsjpjc&usign=f2B7nQaEaqqecWqGOW93UQ
 精品剧场,http://ott.mobaibox.com/PLTV/3/224/3221227618/index.m3u8
 红色剧场频道,http://lvbaiducdnct.inter.ptqy.gitv.tv/tslive/c60_fast_1049_1080P_t10/c60_fast_1049_1080P_t10.m3u8?d
 经典剧场,http://1.56.158.55:4022/rtp/229.58.190.94:5000
@@ -1529,21 +1716,22 @@ Y+剧场,http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=yxGF79&tk=IaRTZBNZkJti
 经典剧场,http://zzy789.xyz/douyu1.php?id=4246519
 经典剧场,rtsp://115.153.232.73:554/PLTV/88888888/224/3221227034/86502060.smil$南昌电信
 经典剧场,rtsp://118.212.169.134/PLTV/88888888/224/3221227341/10000100000000060000000001946563_0.smil$江西联通
-经典剧场专区,http://171.213.139.149:8188/udp/239.94.1.49:5140
-经典剧场专区,http://171.213.140.212:4022/udp/239.94.1.49:5140
+经典剧场专区,http://171.213.141.72:8188/udp/239.94.1.49:5140
 经典剧场专区,http://171.213.142.240:8188/udp/239.94.1.49:5140
+经典剧场专区,http://171.213.144.15:4022/udp/239.94.1.49:5140
 经典剧场专区,http://171.213.181.190:4022/udp/239.94.1.49:5140
 经典剧场专区,http://171.213.202.1:8188/udp/239.94.1.49:5140
 经典剧场专区,http://171.213.203.161:4022/udp/239.94.1.49:5140
 经典剧场专区,http://171.213.207.153:4022/udp/239.94.1.49:5140
 经典剧场专区,http://171.213.207.216:8188/udp/239.94.1.49:5140
 经典剧场专区,http://171.213.209.162:8188/udp/239.94.1.49:5140
-经典剧场专区,http://171.213.211.193:8188/udp/239.94.1.49:5140
+经典剧场专区,http://171.213.211.101:8188/udp/239.94.1.49:5140
 经典剧场专区,http://171.213.211.87:8188/udp/239.94.1.49:5140
 经典剧场专区,http://171.213.220.79:8188/udp/239.94.1.49:5140
 经典剧场专区,http://171.213.229.39:8188/udp/239.94.1.49:5140
 经典剧场专区,http://171.213.233.137:8188/udp/239.94.1.49:5140
 经典剧场专区,http://171.213.234.153:8188/udp/239.94.1.49:5140
+经典剧场专区,http://171.213.239.151:8188/udp/239.94.1.49:5140
 经典剧集,http://www.goodiptv.club/douyu/6863367
 缺宅男女-精彩港剧,http://8.155.43.98:35455/yy/1382745088
 缺宅男女-精彩港剧,https://goodiptv.club/yy/1382745088
@@ -1555,8 +1743,11 @@ Y+剧场,http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=yxGF79&tk=IaRTZBNZkJti
 翡翠剧集台,https://cc.123.rr.kg/163189/tvbd
 翡翠剧集台,https://cdn.qd.je/163189/tvbd
 翡翠剧集台,https://cdn6.cc.cd/163189/tvbd
-翡翠剧集台,https://tv123.cc.cd/live.php?ch=2579&sid=a9db3eac76efe4ba69120c73e447ebb8&exp=1798584563&sig=780f397326a98860fed876dcf90343fe36db7f9679fa7e5673b0339a457272a3
-翡翠剧集台,https://tv123.cc.cd/live.php?ch=511&sid=a9db3eac76efe4ba69120c73e447ebb8&exp=1798584563&sig=529dfb276c1106b725fa3f6c06eb13a0d52de4983f518d70f2aab1506c7e1b06
+翡翠剧集台,https://jackcdn6.946985.qzz.io/live/tvbd/stream.m3u8
+翡翠剧集台,https://tv123.cc.cd/live.php?ch=2598&sid=c555eaf7b94d4580af43a91670c9259f&exp=1798670477&sig=c3f7ac52baf8b51caf095545faf2b9e0e2ce07e83ff6d99c4828d3dd2a56b3dd
+翡翠剧集台,https://tv123.cc.cd/live.php?ch=530&sid=c555eaf7b94d4580af43a91670c9259f&exp=1798670477&sig=3b2d84606234b41895ff64714f3f68fea36fc3ce1cf91533519abe91c949f27a
+翡翠剧集台(北美),http://aktv.top/AKTV/live/aktv/null-18/AKTV.m3u8
+翡翠剧集台(北美),http://s1.an94tv.cfd/aktv/CH-18/AKTV.m3u8
 翡翠台版TVBJ1,http://php.jdshipin.com/TVOD/iptv.php?id=j1
 耀舞长安-港剧,http://8.155.43.98:35455/yy/1382741640
 老王追剧吧,https://goodiptv.club/douyu/9937291
@@ -1575,6 +1766,7 @@ Y+剧场,http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=yxGF79&tk=IaRTZBNZkJti
 谍战剧场,http://120.198.95.220:9901/tsfile/live/1041_1.m3u8?key=txiptv&playlive=1&authid=0
 谍战剧场,http://120.198.95.220:9901/tsfile/live/1041_1.m3u8?key=txiptv&playlive=1&down=1
 谍战剧场,http://171.213.132.228:4000/udp/239.93.0.95:5140
+谍战剧场,http://lvbaiducdnct.inter.ptqy.gitv.tv:80/tslive/c57_fast_882_720P_t10/c57_fast_882_720P_t10.m3u8?d
 谍战剧场频道,http://lvbaiducdnct.inter.ptqy.gitv.tv/tslive/c57_fast_882_1080P_t10/c57_fast_882_1080P_t10.m3u8?d
 贺岁合家欢剧场,https://live.metshop.top/huya/11602067
 超级电视剧,http://111.22.153.159:35455/itv/1000000004000024993.m3u8?cdn=ystenlive
@@ -1606,37 +1798,44 @@ Y+剧场,http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=yxGF79&tk=IaRTZBNZkJti
 都市剧场,http://103.236.69.25:2380/zj.chinamobile.com/PLTV/88888888/224/3221229280/1/index.m3u8?fmt=ts2hls
 都市剧场,http://111.29.9.33:6610/000000001000/5000000011000031111/index.m3u8?channel-id=bestzb&Contentid=5000000011000031111&livemode=1&stbId=3
 都市剧场,http://112.46.105.20:8009/hls/72/index.m3u8
+都市剧场,http://116.232.1.47:6000/tsfile/live/0001_28.m3u8?key=txiptv&playlive=1&authid=0$上海电信酒店
 都市剧场,http://123.112.208.143:4022/rtp/239.3.1.196:9012
 都市剧场,http://124.235.218.154:8800/rtp/239.37.0.241:5540
-都市剧场,http://171.213.139.149:8188/udp/239.94.1.133:5140
-都市剧场,http://171.213.140.212:4022/udp/239.94.1.133:5140
+都市剧场,http://139.196.151.191:2051/rtp/239.45.3.136:5140
+都市剧场,http://171.213.141.72:8188/udp/239.94.1.133:5140
 都市剧场,http://171.213.142.240:8188/udp/239.94.1.133:5140
+都市剧场,http://171.213.144.15:4022/udp/239.94.1.133:5140
 都市剧场,http://171.213.181.190:4022/udp/239.94.1.133:5140
 都市剧场,http://171.213.202.1:8188/udp/239.94.1.133:5140
 都市剧场,http://171.213.203.161:4022/udp/239.94.1.133:5140
 都市剧场,http://171.213.207.153:4022/udp/239.94.1.133:5140
 都市剧场,http://171.213.207.216:8188/udp/239.94.1.133:5140
 都市剧场,http://171.213.209.162:8188/udp/239.94.1.133:5140
-都市剧场,http://171.213.211.193:8188/udp/239.94.1.133:5140
+都市剧场,http://171.213.211.101:8188/udp/239.94.1.133:5140
 都市剧场,http://171.213.211.87:8188/udp/239.94.1.133:5140
 都市剧场,http://171.213.220.79:8188/udp/239.94.1.133:5140
 都市剧场,http://171.213.229.39:8188/udp/239.94.1.133:5140
 都市剧场,http://171.213.233.137:8188/udp/239.94.1.133:5140
 都市剧场,http://171.213.234.153:8188/udp/239.94.1.133:5140
+都市剧场,http://171.213.239.151:8188/udp/239.94.1.133:5140
 都市剧场,http://180.154.73.187:58888/rtp/233.18.204.48:5140
 都市剧场,http://180.165.22.192:4022/rtp/233.18.204.48:5140
-都市剧场,http://180.165.43.100:4022/rtp/233.18.204.48:5140
 都市剧场,http://180.165.56.206:4022/rtp/233.18.204.48:5140
 都市剧场,http://180.165.58.191:4022/rtp/233.18.204.48:5140
 都市剧场,http://183.239.236.91:8088/hls/127/index.m3u8
+都市剧场,http://218.1.223.103:4022/rtp/233.18.204.48:5140
+都市剧场,http://222.179.155.21:1935/ch1.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
+都市剧场,http://3501776.xyz:35455/itv/5000000011000031111.m3u8?cdn=bestzb
 都市剧场,http://38.75.136.137:98/gslb/dsdqpub/dsjchd.m3u8?auth=testpub$LR•5•IPV4『线路1』
 都市剧场,http://49.234.202.57:40001/jilinlt/PLTV/88888888/224/3221226219/10000100000000060000000015948521_0.smil/index.m3u8?fmt=ts2hls
 都市剧场,http://49.234.202.57:40800/hendx/hd0462c19/PLTV1/90010/index.m3u8?icpid=dxrm1&servicetype=1
+都市剧场,http://61.173.157.114:5000/udp/239.45.3.136:5140$上海电信
 都市剧场,http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001203/index.m3u8
 都市剧场,http://[2409:8087:3428:20:500::1009]:6610/PLTV/88888888/224/3221227204/index.m3u8?servicetype=1&IASHttpSessionId=RR423820220409134714119178
 都市剧场,http://[2409:8087:3428:20:500::100f]:6610/PLTV/88888888/224/3221227204/index.m3u8?servicetype=1&IASHttpSessionId=RR423820220409134714119178
 都市剧场,http://[2409:8087:4400:20:1:a0f:11:9]/iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226694/index.m3u8
 都市剧场,http://bj-zb-lt.sohu.blog:4000/rtp/239.3.1.196:9012
+都市剧场,http://dassby.qqff.top:99/live/都市剧场/index.m3u8
 都市剧场,http://route.079915.xyz:4022/rtp/239.3.1.203:8001
 都市剧场,http://tvgslb.hn.chinamobile.com:8089/180000001001/32024042210583485808646614571396/main.m3u8
 都市剧场,https://hls-gateway.vpstv.net/streams/708845.m3u8
@@ -1649,15 +1848,14 @@ Y+剧场,http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=yxGF79&tk=IaRTZBNZkJti
 都市剧场,https://satellitepull.cnr.cn/live/wxcqxwgb/playlist.m3u8$LR•5•IPV4『线路2』
 都市剧场,https://zby.130519.xyz/PLTV/11/224/3221225762/index.m3u8
 都市剧场,https://zby.130519.xyz/PLTV/11/224/3221225762/index.m3u8$LR•5•IPV4『线路3』
-都市剧场,https://zby.130519.xyz/PLTV/11/224/3221225771/index.m3u8
 都市剧场,https://zby.130519.xyz/PLTV/11/224/3221226155/index.m3u8
 都市剧场,https://zby.130519.xyz/PLTV/11/224/3221226155/index.m3u8$LR•5•IPV4『线路4』
 都市剧场-HD,http://[2409:8087:7004:20:1000::22]:6610/yinhe/2/ch00000090990000002108/index.m3u8?virtualDomain=yinhe.live_hls.zte.com
 都市剧场HD,http://116.233.67.80:8899/rtp/233.18.204.48:5140
-都市剧场HD,http://121.199.48.54/live1/jsbv1.m3u8?id=dsjchd&usign=xrpQqRY7X1-x3trbfbrWUA
-都市剧场HD,http://121.199.48.54/live1/jsbv2b.m3u8?id=dsjchd&usign=xrpQqRY7X1-x3trbfbrWUA
+都市剧场HD,http://121.199.48.54/live1/jsbv1.m3u8?id=dsjchd&usign=f2B7nQaEaqqecWqGOW93UQ
+都市剧场HD,http://121.199.48.54/live1/jsbv2b.m3u8?id=dsjchd&usign=f2B7nQaEaqqecWqGOW93UQ
+都市剧场HD,http://222.92.158.109:9889/rtp/239.49.0.99:8000
 都市剧场HD,http://222.92.158.110:9889/rtp/239.49.0.99:8000
-都市剧场HD,http://222.92.94.26:9889/rtp/239.49.0.99:8000
 都市剧场HD,http://38.75.136.137:98/gslb/dsdqpub/dsjchd.m3u8?auth=testpub
 都市剧场HD,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dsjchd
 都市剧场HD|枫斗直播,http://yp.qqqtv.top/1/api.php?id=%E9%83%BD%E5%B8%82%E5%89%A7%E5%9C%BAHD&auth=666858
@@ -1675,14 +1873,22 @@ Y+剧场,http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=yxGF79&tk=IaRTZBNZkJti
 非常保镖-经典港剧,https://goodiptv.club/yy/1382736903
 非常保镖-经典港剧,https://live.ottiptv.cc/yy/1382736903
 非常保镖-经典港剧,https://lunbo.ottiptv.cc/yy/1382736903
+韩剧,https://stream.ads.ottera.tv/playlist.m3u8?network_id=622 挂
+韩剧1027,http://cdntv.online/high/ynemik5cl9/1027.mpeg
+韩剧285,http://cdntv.online/high/ynemik5cl9/1992.mpeg
 风云.剧场,http://[2409:8087:7001:20:2::3]:80/dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226950/index.m3u8
 风云剧场,http://111.225.95.13:8800/hls/65/index.m3u8
+风云剧场,http://111.26.109.81:9003/hls/64/index.m3u8$吉林移动酒店
 风云剧场,http://113.65.163.139:4333/rtp/239.253.43.16:5146
 风云剧场,http://113.65.163.139:4333/rtp/239.253.43.26:5146
 风云剧场,http://113.83.242.69:6677/rtp/239.253.43.16:5146
 风云剧场,http://113.83.242.69:6677/rtp/239.253.43.26:5146
 风云剧场,http://113.95.135.148:8188/rtp/239.253.43.16:5146
 风云剧场,http://113.95.135.148:8188/rtp/239.253.43.26:5146
+风云剧场,http://118.81.192.157:9003/hls/61/index.m3u8$山西联通酒店
+风云剧场,http://118.81.192.183:9003/hls/61/index.m3u8$山西太原酒店
+风云剧场,http://118.81.193.192:9003/hls/61/index.m3u8$山西联通酒店
+风云剧场,http://118.81.194.174:9003/hls/61/index.m3u8
 风云剧场,http://120.196.235.42:9901/tsfile/live/1097_1.m3u8?key=txiptv&playlive=1&authid=0
 风云剧场,http://120.87.19.109:80/PLTV/88888973/224/3221226620/10000100000000060000000001611762_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xwBFdn/sWSvUCwtxknxt5OAWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601
 风云剧场,http://120.87.4.26:80/PLTV/88888973/224/3221226620/10000100000000060000000001611762_0.smil/01.m3u8?fmt=ts2hls,383,01.m3u8,0,8597,0,0&accountinfo=7P9/PZjGeZIv+PttGdhw9SUy2v3weVxkOFl4CStfwsm3BmTwjyEukLKuM5iU1lse5k7p803glrlGfvNp9+X4YAWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&GuardEncType=2&tenantId=8601
@@ -1701,6 +1907,7 @@ Y+剧场,http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=yxGF79&tk=IaRTZBNZkJti
 风云剧场,http://183.30.201.84:10002/rtp/239.253.43.26:5146
 风云剧场,http://183.7.19.121:4022/rtp/239.253.43.16:5146
 风云剧场,http://183.7.19.121:4022/rtp/239.253.43.26:5146
+风云剧场,http://221.205.89.249:9003/hls/61/index.m3u8$山西联通酒店
 风云剧场,http://38.75.136.137:98/gslb/dsdqpub/fyjc.m3u8?auth=testpub$【38.75】
 风云剧场,http://49.234.202.57:40001/jilinlt/PLTV/88888888/224/3221225829/10000100000000060000000014313392_0.smil/index.m3u8?fmt=ts2hls
 风云剧场,http://[2409:8087:3869:8021:1001::e5]:6610/PLTV/88888888/224/3221226315/2/index.m3u8$江西移动V6
@@ -1710,7 +1917,6 @@ Y+剧场,http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=yxGF79&tk=IaRTZBNZkJti
 风云剧场,http://ott.mobaibox.com/PLTV/3/224/3221228662/index.m3u8
 风云剧场,http://tonyk.56301232.xyz:3477/rtp/239.37.0.114:5540
 风云剧场,http://tvgslb.hn.chinamobile.com:8089/180000001001/00000001000000000091000000244807/main.m3u8
-风云剧场,http://www.lizhinas.top:1009/rtp/239.252.219.89:5140
 风云剧场,https://5266.kstore.space/k-web/ku9/js/ku9wye5.js?id=https://yangshipin.cn/tv/home?pid=600099658
 风云剧场,https://hls-gateway.vpstv.net/streams/708861.m3u8
 风云剧场,https://live.264788.xyz/channel/fengyunjuchang?streamid=31e7b5b7032d25dd215a4069cdee1a48&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
@@ -1719,11 +1925,17 @@ Y+剧场,http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=yxGF79&tk=IaRTZBNZkJti
 风云剧场,rtsp://118.212.169.134/PLTV/88888888/224/3221227223/10000100000000060000000000680087_0.smil$江西联通
 风云剧场高清,rtsp://183.59.56.116:554/PLTV/88888905/224/3221229941/10000100000000060000000011037428_0.smil?0&accountinfo=%7E%7EV2.0%7En0p5WLOuwVvGl1qIGWWf0g%7EzJeEdQQK6GK7r2Q5jZjxjKYhZiHklGs8wg1XyXUSKdk5d8f2s2AYjzO2-qcyDeaExan3Pra4cuU_Whoju6BKGf666OGX7-GKwJrfpZjwyfM~ExtInfoWNHSPSTb+3AG0FnUkYLPMw=-1%2C0%2C1%2C%2C%2C2%2C%2C%2C%2C2%2CEND&GuardEncType=2
 飞燕剧场,https://goodiptv.club/huya/30705109
+马来西亚|TVB Asia,https://tv543.cc/Smart.php?id=Tvbasia
+马来西亚|TVB Classic,https://tv543.cc/Smart.php?id=Tvbclassic
+马来西亚|TVB Entertainment,https://tv543.cc/Smart.php?id=Tvbentertainment
+马来西亚|TVB Jade,https://tv543.cc/Smart.php?id=Tvbjade
+马来西亚|TVB 星河台 Xing He,https://tv543.cc/Smart.php?id=Xinhe
 高分港剧合集,http://8.155.43.98:35455/yy/1382735542
 高分港剧合集,https://goodiptv.club/yy/1382735542
 高分港剧合集,https://live.ottiptv.cc/yy/1382735542
 高分港剧合集,https://lunbo.ottiptv.cc/yy/1382735542
 鬼片喜剧动作港剧,https://goodiptv.club/yy/1355269576
+鬼片喜剧动作港剧,https://live.ottiptv.cc/yy/1355269576
 鸡皮疙瘩剧场版（日本恐怖片）,https://vip1.lz-cdn6.com/20220726/20073_24878fa2/index.m3u8
 鸡皮疙瘩剧场版2（日本恐怖片）,https://vip1.lz-cdn6.com/20220726/20074_02b47aee/index.m3u8
 鸡皮疙瘩剧场版2外传（日本恐怖片）,https://vip1.lz-cdn6.com/20220726/20076_87698024/index.m3u8
