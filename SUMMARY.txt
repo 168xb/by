@@ -1,4 +1,4 @@
-TVBox 接口抓取报告  20261230_182344
+TVBox 接口抓取报告  20261231_181839
 ==============================================================
 
 [X4更新专用接口] 
@@ -116,7 +116,7 @@ TVBox 接口抓取报告  20261230_182344
   文件: tvbox/王二小.json
   成功URL: https://9280.kstore.vip/aiwex.json
 
-[摸鱼] okhttp/3.15
+[摸鱼] okhttp/4.9.3
   状态: JSON
   文件: tvbox/摸鱼.json
   成功URL: http://我不是.摸鱼儿.top
@@ -281,15 +281,15 @@ TVBox 接口抓取报告  20261230_182344
   文件: tvbox/小脑斧.json
   成功URL: http://cnmb.cc.cd/jk/xnf.json
 
-[真心] okhttp/3.15
-  状态: JSON
-  文件: tvbox/真心.json
-  成功URL: https://www.252035.xyz/z/FongMi.json
+[真心] 
+  状态: FAILED
+  文件: None
+  成功URL: 
 
-[PG] okhttp/3.15
-  状态: JSON
-  文件: tvbox/PG.json
-  成功URL: https://www.252035.xyz/p/jsm.json
+[PG] 
+  状态: FAILED
+  文件: None
+  成功URL: 
 
 [NewBox点播] okhttp/3.15
   状态: JSON
