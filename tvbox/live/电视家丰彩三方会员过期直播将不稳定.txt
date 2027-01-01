@@ -1,0 +1,987 @@
+#EXTM3U url-tvg="http://epg.112114.xyz/pp.xml"
+#EXTINF:-1 tvg-id="cntv-cctv1" tvg-name="CCTV-1综合" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-1%E7%BB%BC%E5%90%88.png",CCTV-1综合
+http://hlszymgsplive.miguvideo.com:8080/wd_r2/cctv/cctv1hd/1200/01.m3u8?msisdn=951cf4341199cb611c71201863a712a1&mdspid=&spid=699004&netType=0&sid=2201057821&pid=2028597139&timestamp=20270101172738&Channel_ID=0116_2600034600-99000-201600010021129&ProgramID=608807420&ParentNodeID=-99&assertID=2201057821&client_ip=112.111.186.36&SecurityKey=20270101172738&promotionId=&mvid=2201057821&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=b808e30b196e6ad3198f6216ff3f0401&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=badad3a3c70b10839e3389b040ea35bc$L$i6
+#EXTINF:-1 tvg-id="cntv-cctv1" tvg-name="CCTV-1综合" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-1%E7%BB%BC%E5%90%88.png",CCTV-1综合
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv1" tvg-name="CCTV-1综合" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-1%E7%BB%BC%E5%90%88.png",CCTV-1综合
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226016/index.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv1" tvg-name="CCTV-1综合" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-1%E7%BB%BC%E5%90%88.png",CCTV-1综合
+http://play.kankanlive.com/live/1698234869325962.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv1" tvg-name="CCTV-1综合" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-1%E7%BB%BC%E5%90%88.png",CCTV-1综合
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227262/index.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv2" tvg-name="CCTV-2财经" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-2%E8%B4%A2%E7%BB%8F.png",CCTV-2财经
+http://pull-hls-f11.douyincdn.com/media/stream-120582480369812140.m3u8?expire=1799309617&sign=7e21472d59e46df6bc52c59e5935f930&exp_hrchy=w1&arch_hrchy=w1&major_anchor_level=common&t_id=037-20261231161337DFF57CE86DB278006E28-lQklPL
+#EXTINF:-1 tvg-id="cntv-cctv2" tvg-name="CCTV-2财经" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-2%E8%B4%A2%E7%BB%8F.png",CCTV-2财经
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/cctv/cctv2hd/1500/01.m3u8?msisdn=0c131b1ba3a299e686af003629dca171&mdspid=&spid=699004&netType=0&sid=5500346945&pid=2028597139&timestamp=20270101164500&Channel_ID=0116_2600034600-99000-201600010095629&ProgramID=631780532&ParentNodeID=-99&assertID=5500346945&client_ip=116.130.185.174&SecurityKey=20270101164500&promotionId=&mvid=5101064231&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=45557fa89fdc1b0cd7605c5e912ccd8f&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=66e91155871b8d4b44265e125cb5f944
+#EXTINF:-1 tvg-id="cntv-cctv2" tvg-name="CCTV-2财经" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-2%E8%B4%A2%E7%BB%8F.png",CCTV-2财经
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv2" tvg-name="CCTV-2财经" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-2%E8%B4%A2%E7%BB%8F.png",CCTV-2财经
+http://39.134.67.108/PLTV/88888888/224/3221225599/1.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv2" tvg-name="CCTV-2财经" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-2%E8%B4%A2%E7%BB%8F.png",CCTV-2财经
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225588/index.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv3" tvg-name="CCTV-3综艺" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-3%E7%BB%BC%E8%89%BA.png",CCTV-3综艺
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/2018/ocn/cctv3hd/2000/01.m3u8?msisdn=b3201a5907d229dfd520c9167fb1e24b&mdspid=&spid=699004&netType=0&sid=5500212864&pid=2028597139&timestamp=20270101165140&Channel_ID=0116_2600034600-99000-201600010038927&ProgramID=624878271&ParentNodeID=-99&assertID=5500212864&client_ip=125.39.93.25&SecurityKey=20270101165140&promotionId=&mvid=5100001683&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=ef4cba762ec848bcf56733ac21155878&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=20c665bdb5c79dd525eda618046c9235$L$i6
+#EXTINF:-1 tvg-id="cntv-cctv3" tvg-name="CCTV-3综艺" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-3%E7%BB%BC%E8%89%BA.png",CCTV-3综艺
+http://hlszymgsplive.miguvideo.com:8080/wd_r2/2018/ocn/cctv3hd/2000/01.m3u8?msisdn=83f89cfa2c14695d8fa6bf6ccc43569c&mdspid=&spid=699004&netType=0&sid=5500212864&pid=2028597139&timestamp=20270101171534&Channel_ID=0116_2600034600-99000-201600010059467&ProgramID=624878271&ParentNodeID=-99&assertID=5500212864&client_ip=36.139.100.49&SecurityKey=20270101171534&promotionId=&mvid=5100001683&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=230b9234d9b7d5a51ae8b39be5193966&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=b030c3c7516506c776e8cb9345513540$D$i6
+#EXTINF:-1 tvg-id="cntv-cctv3" tvg-name="CCTV-3综艺" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-3%E7%BB%BC%E8%89%BA.png",CCTV-3综艺
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv3" tvg-name="CCTV-3综艺" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-3%E7%BB%BC%E8%89%BA.png",CCTV-3综艺
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226614/index.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv3" tvg-name="CCTV-3综艺" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-3%E7%BB%BC%E8%89%BA.png",CCTV-3综艺
+http://39.134.67.108/PLTV/88888888/224/3221225799/1.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv3" tvg-name="CCTV-3综艺" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-3%E7%BB%BC%E8%89%BA.png",CCTV-3综艺
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226021/index.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv4" tvg-name="CCTV-4中文国际" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-4%E4%B8%AD%E6%96%87%E5%9B%BD%E9%99%85.png",CCTV-4中文国际
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/cctv/cctv4hd/1500/01.m3u8?msisdn=99979f724caa4d7ce0145a9495ba44c6&mdspid=&spid=699004&netType=0&sid=5500346947&pid=2028597139&timestamp=20270101165102&Channel_ID=0116_2600034600-99000-201600010097171&ProgramID=631780421&ParentNodeID=-99&assertID=5500346947&client_ip=125.39.93.161&SecurityKey=20270101165102&promotionId=&mvid=5101064235&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=5ffea88420976c21020c34c790a96794&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=940f01f165430cfa57724d79934a7406$L$i6
+#EXTINF:-1 tvg-id="cntv-cctv4" tvg-name="CCTV-4中文国际" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-4%E4%B8%AD%E6%96%87%E5%9B%BD%E9%99%85.png",CCTV-4中文国际
+http://hlszymgsplive.miguvideo.com:8080/wd_r2/cctv/cctv4hd/1500/01.m3u8?msisdn=b0307c712038602114098ca48f985a92&mdspid=&spid=699004&netType=0&sid=5500346947&pid=2028597139&timestamp=20270101171249&Channel_ID=0116_2600034600-99000-201600010013799&ProgramID=631780421&ParentNodeID=-99&assertID=5500346947&client_ip=219.152.90.94&SecurityKey=20270101171249&promotionId=&mvid=5101064235&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=d11f819e30ccaba756cdab52545f6011&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=2561437d0ae24784a5176477b63fe854$D$i6
+#EXTINF:-1 tvg-id="cntv-cctv4" tvg-name="CCTV-4中文国际" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-4%E4%B8%AD%E6%96%87%E5%9B%BD%E9%99%85.png",CCTV-4中文国际
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv4" tvg-name="CCTV-4中文国际" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-4%E4%B8%AD%E6%96%87%E5%9B%BD%E9%99%85.png",CCTV-4中文国际
+http://39.134.67.108/PLTV/88888888/224/3221225797/1.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv4" tvg-name="CCTV-4中文国际" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-4%E4%B8%AD%E6%96%87%E5%9B%BD%E9%99%85.png",CCTV-4中文国际
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226007/index.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv4" tvg-name="CCTV-4中文国际" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-4%E4%B8%AD%E6%96%87%E5%9B%BD%E9%99%85.png",CCTV-4中文国际
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227235/index.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv5" tvg-name="CCTV-5体育" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-5%E4%BD%93%E8%82%B2.png",CCTV-5体育
+http://hlszymgsplive.miguvideo.com:8080/wd_r2/cctv/cctv5hdnew/1200/01.m3u8?msisdn=92b3dc61248062c616d96304d21e0968&mdspid=&spid=699004&netType=0&sid=5500516171&pid=2028597139&timestamp=20270101170635&Channel_ID=0116_2600034600-99000-201600010081980&ProgramID=641886683&ParentNodeID=-99&assertID=5500516171&client_ip=219.152.94.151&SecurityKey=20270101170635&promotionId=&mvid=5102048712&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=882a318868d91a07ddd5a9a3be1b21eb&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=3e97544505101bc5b8cd10b49b281e6b
+#EXTINF:-1 tvg-id="cntv-cctv5" tvg-name="CCTV-5体育" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-5%E4%BD%93%E8%82%B2.png",CCTV-5体育
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5-HQ/G_CCTV-5-HQ.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv5" tvg-name="CCTV-5体育" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-5%E4%BD%93%E8%82%B2.png",CCTV-5体育
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226305/index.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv5" tvg-name="CCTV-5体育" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-5%E4%BD%93%E8%82%B2.png",CCTV-5体育
+http://39.134.67.108/PLTV/88888888/224/3221225818/1.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv5" tvg-name="CCTV-5体育" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-5%E4%BD%93%E8%82%B2.png",CCTV-5体育
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226019/index.m3u8
+#EXTINF:-1 tvg-name="欢乐生活" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/%E6%AC%A2%E4%B9%90%E7%94%9F%E6%B4%BB.png",欢乐生活
+http://live.zhengzhouyunmei.com/playlist/874.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv6" tvg-name="CCTV-6电影" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-6%E7%94%B5%E5%BD%B1.png",CCTV-6电影
+http://hlszymgsplive.miguvideo.com:8080/wd_r2/2018/ocn/cctv6hd/2000/01.m3u8?msisdn=48c6e91f5b19fc95c0120333c6ee24f2&mdspid=&spid=699004&netType=0&sid=5500212872&pid=2028597139&timestamp=20270101170739&Channel_ID=0116_2600034600-99000-201600010097748&ProgramID=624878396&ParentNodeID=-99&assertID=5500212872&client_ip=219.152.93.97&SecurityKey=20270101170739&promotionId=&mvid=5100001694&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=6d0c645bb268fa71915f9ac8dbe00a9a&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=354eeee1ceabb3587b3178fda52a3969
+#EXTINF:-1 tvg-id="cntv-cctv6" tvg-name="CCTV-6电影" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-6%E7%94%B5%E5%BD%B1.png",CCTV-6电影
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv6" tvg-name="CCTV-6电影" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-6%E7%94%B5%E5%BD%B1.png",CCTV-6电影
+http://39.134.67.108/PLTV/88888888/224/3221225814/1.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv6" tvg-name="CCTV-6电影" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-6%E7%94%B5%E5%BD%B1.png",CCTV-6电影
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226010/index.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv7" tvg-name="CCTV-7国防军事" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-7%E5%9B%BD%E9%98%B2%E5%86%9B%E4%BA%8B.png",CCTV-7国防军事
+http://hlszymgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv7hd/51/01.m3u8?msisdn=b6d291674b1c143f8c8884f56a436568&mdspid=&spid=699004&netType=0&sid=5501083622&pid=2028597139&timestamp=20270101170322&Channel_ID=0116_2600034600-99000-201600010045217&ProgramID=673168121&ParentNodeID=-99&assertID=5501083622&client_ip=36.133.195.82&SecurityKey=20270101170322&promotionId=&mvid=5102910278&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=ce9aebce4e45e2fe68a2238f5157a5cc&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=90c36002d05ec9330c7a5c4efc5c25be
+#EXTINF:-1 tvg-id="cntv-cctv7" tvg-name="CCTV-7国防军事" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-7%E5%9B%BD%E9%98%B2%E5%86%9B%E4%BA%8B.png",CCTV-7国防军事
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv7" tvg-name="CCTV-7国防军事" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-7%E5%9B%BD%E9%98%B2%E5%86%9B%E4%BA%8B.png",CCTV-7国防军事
+http://39.134.67.108/PLTV/88888888/224/3221225671/1.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv7" tvg-name="CCTV-7国防军事" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-7%E5%9B%BD%E9%98%B2%E5%86%9B%E4%BA%8B.png",CCTV-7国防军事
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225733/index.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv8" tvg-name="CCTV-8电视剧" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-8%E7%94%B5%E8%A7%86%E5%89%A7.png",CCTV-8电视剧
+http://hlszymgsplive.miguvideo.com:8080/wd_r2/2018/ocn/cctv8hd/2000/01.m3u8?msisdn=86d8f6afef7cf04b70592b730c78e0f6&mdspid=&spid=699004&netType=0&sid=5500212868&pid=2028597139&timestamp=20270101170935&Channel_ID=0116_2600034600-99000-201600010096337&ProgramID=624878356&ParentNodeID=-99&assertID=5500212868&client_ip=113.250.160.56&SecurityKey=20270101170935&promotionId=&mvid=5100001695&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=9021534d2fb3f926feb5cf51d0d98284&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=6590c8445d4a0c4739196f7cf4c2d39c
+#EXTINF:-1 tvg-id="cntv-cctv8" tvg-name="CCTV-8电视剧" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-8%E7%94%B5%E8%A7%86%E5%89%A7.png",CCTV-8电视剧
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv8" tvg-name="CCTV-8电视剧" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-8%E7%94%B5%E8%A7%86%E5%89%A7.png",CCTV-8电视剧
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226484/index.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv8" tvg-name="CCTV-8电视剧" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-8%E7%94%B5%E8%A7%86%E5%89%A7.png",CCTV-8电视剧
+http://39.134.67.108/PLTV/88888888/224/3221225795/1.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv8" tvg-name="CCTV-8电视剧" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-8%E7%94%B5%E8%A7%86%E5%89%A7.png",CCTV-8电视剧
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226008/index.m3u8
+#EXTINF:-1 tvg-id="cntv-cctvjilu" tvg-name="CCTV-9纪录" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-9%E7%BA%AA%E5%BD%95.png",CCTV-9纪录
+http://hlszymgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv9hd/51/01.m3u8?msisdn=b6d291674b1c143f8c8884f56a436568&mdspid=&spid=699004&netType=0&sid=5501083624&pid=2028597139&timestamp=20270101170251&Channel_ID=0116_2600034600-99000-201600010007060&ProgramID=673168140&ParentNodeID=-99&assertID=5501083624&client_ip=36.134.127.131&SecurityKey=20270101170251&promotionId=&mvid=5102910384&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=76ad0630e7593550d9bd8df51ec046a9&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=8e3c500252f664d821e0a75eb86cc9ba
+#EXTINF:-1 tvg-id="cntv-cctvjilu" tvg-name="CCTV-9纪录" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-9%E7%BA%AA%E5%BD%95.png",CCTV-9纪录
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-9-HQ/G_CCTV-9-HQ.m3u8
+#EXTINF:-1 tvg-id="cntv-cctvjilu" tvg-name="CCTV-9纪录" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-9%E7%BA%AA%E5%BD%95.png",CCTV-9纪录
+http://play.kankanlive.com/live/1698423397390920.m3u8
+#EXTINF:-1 tvg-id="cntv-cctvjilu" tvg-name="CCTV-9纪录" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-9%E7%BA%AA%E5%BD%95.png",CCTV-9纪录
+http://39.134.67.108/PLTV/88888888/224/3221225676/1.m3u8
+#EXTINF:-1 tvg-id="cntv-cctvjilu" tvg-name="CCTV-9纪录" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-9%E7%BA%AA%E5%BD%95.png",CCTV-9纪录
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225734/index.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv10" tvg-name="CCTV-10科教" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-10%E7%A7%91%E6%95%99.png",CCTV-10科教
+http://hlszymgsplive.miguvideo.com:8080/wd_r2/2018/ocn/cctv10hd/2000/01.m3u8?msisdn=71ad13a8bbdae913084726d2e9064c5b&mdspid=&spid=699004&netType=0&sid=5500212874&pid=2028597139&timestamp=20270101165948&Channel_ID=0116_2600034600-99000-201600010084297&ProgramID=624878405&ParentNodeID=-99&assertID=5500212874&client_ip=36.134.130.239&SecurityKey=20270101165948&promotionId=&mvid=5100001696&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=8cc995bafe8a33d832a254b18b89e464&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=7e9e1891617e1df2d9fa2a0988eb233d
+#EXTINF:-1 tvg-id="cntv-cctv10" tvg-name="CCTV-10科教" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-10%E7%A7%91%E6%95%99.png",CCTV-10科教
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-10-HQ/G_CCTV-10-HQ.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv10" tvg-name="CCTV-10科教" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-10%E7%A7%91%E6%95%99.png",CCTV-10科教
+http://39.134.67.108/PLTV/88888888/224/3221225677/1.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv10" tvg-name="CCTV-10科教" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-10%E7%A7%91%E6%95%99.png",CCTV-10科教
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225730/index.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv11" tvg-name="CCTV-11戏曲" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-11%E6%88%8F%E6%9B%B2.png",CCTV-11戏曲
+http://hlszymgsplive.miguvideo.com:8080/migu/kailu/cctv11hd/51/20200103/01.m3u8?msisdn=71ad13a8bbdae913084726d2e9064c5b&mdspid=&spid=699004&netType=0&sid=5500988610&pid=2028597139&timestamp=20270101165830&Channel_ID=0116_2600034600-99000-201600010031219&ProgramID=667987558&ParentNodeID=-99&assertID=5500988610&client_ip=27.38.186.179&SecurityKey=20270101165830&promotionId=&mvid=5102751362&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=148527190bd68420073a87667af7e7b7&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=4dfa6f3127e6038ef5586ef25b1b02b7
+#EXTINF:-1 tvg-id="cntv-cctv11" tvg-name="CCTV-11戏曲" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-11%E6%88%8F%E6%9B%B2.png",CCTV-11戏曲
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv11" tvg-name="CCTV-11戏曲" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-11%E6%88%8F%E6%9B%B2.png",CCTV-11戏曲
+http://39.134.67.108/PLTV/88888888/224/3221225517/1.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv11" tvg-name="CCTV-11戏曲" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-11%E6%88%8F%E6%9B%B2.png",CCTV-11戏曲
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225597/index.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv12" tvg-name="CCTV-12社会与法" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-12%E7%A4%BE%E4%BC%9A%E4%B8%8E%E6%B3%95.png",CCTV-12社会与法
+http://hlszymgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv12hd/51/01.m3u8?msisdn=b6d291674b1c143f8c8884f56a436568&mdspid=&spid=699004&netType=0&sid=5501083627&pid=2028597139&timestamp=20270101170220&Channel_ID=0116_2600034600-99000-201600010007194&ProgramID=673168185&ParentNodeID=-99&assertID=5501083627&client_ip=36.138.61.91&SecurityKey=20270101170220&promotionId=&mvid=5102910389&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=b52e3600bf27f5617f29c8d70aa6a584&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=6d9afbf3ac430352ab908b06e287f49a
+#EXTINF:-1 tvg-id="cntv-cctv12" tvg-name="CCTV-12社会与法" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-12%E7%A4%BE%E4%BC%9A%E4%B8%8E%E6%B3%95.png",CCTV-12社会与法
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-12-HQ/G_CCTV-12-HQ.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv12" tvg-name="CCTV-12社会与法" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-12%E7%A4%BE%E4%BC%9A%E4%B8%8E%E6%B3%95.png",CCTV-12社会与法
+http://39.134.67.108/PLTV/88888888/224/3221225669/1.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv12" tvg-name="CCTV-12社会与法" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-12%E7%A4%BE%E4%BC%9A%E4%B8%8E%E6%B3%95.png",CCTV-12社会与法
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225731/index.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv13" tvg-name="CCTV-13新闻" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-13%E6%96%B0%E9%97%BB.png",CCTV-13新闻
+http://pull-hls-f26.douyinliving.com/media/stream-697171293290365778.m3u8?expire=6b400b2e&sign=319136add1a42a691e8528fb7ed0281e&s_anchor=1&arch_hrchy=s2&major_anchor_level=vip&t_id=037-2027010106011791B5A10C69DAB65D4341-GlsSVB
+#EXTINF:-1 tvg-id="cntv-cctv13" tvg-name="CCTV-13新闻" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-13%E6%96%B0%E9%97%BB.png",CCTV-13新闻
+http://pull-hls-f26.douyinliving.com/media/stream-697175545986417490.m3u8?expire=6b40add9&sign=8999d548520959501629455558e965b4&arch_hrchy=s2&s_anchor=1&major_anchor_level=vip&t_id=037-20270101173520E6632C4FE8F878659682-IPaXqh
+#EXTINF:-1 tvg-id="cntv-cctv13" tvg-name="CCTV-13新闻" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-13%E6%96%B0%E9%97%BB.png",CCTV-13新闻
+http://hlszymgsplive.miguvideo.com:8080/envivo_x/2018/SD/cctv13/2000/01.m3u8?msisdn=4c5db6dfa812b52fe4ee60e2beec1417&mdspid=&spid=699004&netType=0&sid=2202208864&pid=2028597139&timestamp=20270101170107&Channel_ID=0116_2600034600-99000-201600010098122&ProgramID=608807423&ParentNodeID=-99&assertID=2202208864&client_ip=36.137.240.225&SecurityKey=20270101170107&promotionId=&mvid=2202208864&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=eff79ceeaecafa345c55a523b48d7493&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=97a51e74db081d9b3afc982cd24a9094
+#EXTINF:-1 tvg-id="cntv-cctv13" tvg-name="CCTV-13新闻" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-13%E6%96%B0%E9%97%BB.png",CCTV-13新闻
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv13" tvg-name="CCTV-13新闻" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-13%E6%96%B0%E9%97%BB.png",CCTV-13新闻
+http://39.134.67.108/PLTV/88888888/224/3221225812/1.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv13" tvg-name="CCTV-13新闻" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-13%E6%96%B0%E9%97%BB.png",CCTV-13新闻
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226011/index.m3u8
+#EXTINF:-1 tvg-id="cntv-cctvchild" tvg-name="CCTV-14少儿" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-14%E5%B0%91%E5%84%BF.png",CCTV-14少儿
+http://hlszymgsplive.miguvideo.com:8080/wd_r2/2018/ocn/cctv14hd/2000/01.m3u8?msisdn=a65fbf16a36730c20be8be7d85f68555&mdspid=&spid=699004&netType=0&sid=5500212875&pid=2028597139&timestamp=20270101170052&Channel_ID=0116_2600034600-99000-201600010001661&ProgramID=624878440&ParentNodeID=-99&assertID=5500212875&client_ip=36.134.130.64&SecurityKey=20270101170052&promotionId=&mvid=5100001697&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=bb3f78e970b212f8f14736ae3693a095&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=8b30d881be27329c24ff8eceab67ace6
+#EXTINF:-1 tvg-id="cntv-cctvchild" tvg-name="CCTV-14少儿" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-14%E5%B0%91%E5%84%BF.png",CCTV-14少儿
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8
+#EXTINF:-1 tvg-id="cntv-cctvchild" tvg-name="CCTV-14少儿" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-14%E5%B0%91%E5%84%BF.png",CCTV-14少儿
+http://39.134.67.108/PLTV/88888888/224/3221225674/1.m3u8
+#EXTINF:-1 tvg-id="cntv-cctvchild" tvg-name="CCTV-14少儿" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-14%E5%B0%91%E5%84%BF.png",CCTV-14少儿
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225732/index.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv15" tvg-name="CCTV-15音乐" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-15%E9%9F%B3%E4%B9%90.png",CCTV-15音乐
+http://hlszymgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv15hd/51/01.m3u8?msisdn=71ad13a8bbdae913084726d2e9064c5b&mdspid=&spid=699004&netType=0&sid=5501083628&pid=2028597139&timestamp=20270101165759&Channel_ID=0116_2600034600-99000-201600010096421&ProgramID=673168223&ParentNodeID=-99&assertID=5501083628&client_ip=36.134.130.180&SecurityKey=20270101165759&promotionId=&mvid=5102910391&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=7e5bae623f1e5cd1b6be3ceb2446558c&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=8d7dc2258f462e813f7d8b6816942b5b
+#EXTINF:-1 tvg-id="cntv-cctv15" tvg-name="CCTV-15音乐" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-15%E9%9F%B3%E4%B9%90.png",CCTV-15音乐
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv15" tvg-name="CCTV-15音乐" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-15%E9%9F%B3%E4%B9%90.png",CCTV-15音乐
+http://39.134.67.108/PLTV/88888888/224/3221225513/1.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv15" tvg-name="CCTV-15音乐" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-15%E9%9F%B3%E4%B9%90.png",CCTV-15音乐
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225601/index.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv16" tvg-name="CCTV-16奥林匹克" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-16%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B.png",CCTV-16奥林匹克
+http://38.75.136.137:98/gslb/dsdqpub/cctv16hd.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="cntv-cctv16" tvg-name="CCTV-16奥林匹克" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-16%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B.png",CCTV-16奥林匹克
+http://39.136.34.83/wh7f454c46tw4208334097_1010666651/gslbserv.iptv.nm.chinamobile.com/PLTV/88888890/224/3221226300/01.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="cntv-cctv16" tvg-name="CCTV-16奥林匹克" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-16%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B.png",CCTV-16奥林匹克
+http://39.136.34.83:80/gslbserv.iptv.nm.chinamobile.com/PLTV/88888890/224/3221226300/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="cntv-cctv16" tvg-name="CCTV-16奥林匹克" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-16%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B.png",CCTV-16奥林匹克
+http://39.136.34.83/gslbserv.iptv.nm.chinamobile.com/PLTV/88888890/224/3221226300/10000100000000060000000000987372_0.smil/01.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="cntv-cctv16" tvg-name="CCTV-16奥林匹克" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-16%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B.png",CCTV-16奥林匹克
+http://39.134.67.108/PLTV/88888888/224/3221225893/1.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv16" tvg-name="CCTV-16奥林匹克" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-16%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B.png",CCTV-16奥林匹克
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226100/index.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv16" tvg-name="CCTV-16奥林匹克" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-16%E5%A5%A5%E6%9E%97%E5%8C%B9%E5%85%8B.png",CCTV-16奥林匹克
+rtsp://124.152.128.50/PLTV/88888910/224/3221225605/10000100000000060000000000566169_0.smil
+#EXTINF:-1 tvg-id="cntv-cctv17" tvg-name="CCTV-17农业农村" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-17%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91.png",CCTV-17农业农村
+http://pull-hls-f11.douyincdn.com/media/stream-697171075590259372.m3u8?expire=1799380214&sign=0794cddd9a0bd94b939bfbaa50e6c6ea&arch_hrchy=w1&exp_hrchy=w1&major_anchor_level=common&t_id=037-20270101115013B84CFC03A4E9535A15AA-BQFS2P
+#EXTINF:-1 tvg-id="cntv-cctv17" tvg-name="CCTV-17农业农村" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-17%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91.png",CCTV-17农业农村
+http://hlszymgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv17hd/51/01.m3u8?msisdn=71ad13a8bbdae913084726d2e9064c5b&mdspid=&spid=699004&netType=0&sid=5501083631&pid=2028597139&timestamp=20270101165728&Channel_ID=0116_2600034600-99000-201600010015313&ProgramID=673168256&ParentNodeID=-99&assertID=5501083631&client_ip=36.134.130.15&SecurityKey=20270101165728&promotionId=&mvid=5102910396&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=d89e0ab8bf746b5fa718a07c4991330d&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=8460e983d1ea48e86ba9e912d0f0f435
+#EXTINF:-1 tvg-id="cntv-cctv17" tvg-name="CCTV-17农业农村" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-17%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91.png",CCTV-17农业农村
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv17" tvg-name="CCTV-17农业农村" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-17%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91.png",CCTV-17农业农村
+http://39.134.67.108/PLTV/88888888/224/3221225708/1.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv17" tvg-name="CCTV-17农业农村" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-17%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91.png",CCTV-17农业农村
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225765/index.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv5plus" tvg-name="CCTV-5+体育赛事" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-5%2B%E4%BD%93%E8%82%B2%E8%B5%9B%E4%BA%8B.png",CCTV-5+体育赛事
+http://hlszymgsplive.miguvideo.com:8080/wd_r2/cctv/cctv5plusnew/1200/01.m3u8?msisdn=b6d291674b1c143f8c8884f56a436568&mdspid=&spid=699004&netType=0&sid=5500516288&pid=2028597139&timestamp=20270101170354&Channel_ID=0116_2600034600-99000-201600010001947&ProgramID=641886773&ParentNodeID=-99&assertID=5500516288&client_ip=36.133.192.232&SecurityKey=20270101170354&promotionId=&mvid=5102048803&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=3cc5533e91eb898406aecef73f56f2b3&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=d5a001aba24033c019cb261b9588e04c
+#EXTINF:-1 tvg-id="cntv-cctv5plus" tvg-name="CCTV-5+体育赛事" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-5%2B%E4%BD%93%E8%82%B2%E8%B5%9B%E4%BA%8B.png",CCTV-5+体育赛事
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226477/index.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv5plus" tvg-name="CCTV-5+体育赛事" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-5%2B%E4%BD%93%E8%82%B2%E8%B5%9B%E4%BA%8B.png",CCTV-5+体育赛事
+http://39.134.67.108/PLTV/88888888/224/3221225507/1.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv5plus" tvg-name="CCTV-5+体育赛事" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-5%2B%E4%BD%93%E8%82%B2%E8%B5%9B%E4%BA%8B.png",CCTV-5+体育赛事
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225603/index.m3u8
+#EXTINF:-1 tvg-id="migu-618955013" tvg-name="CCTV-兵器科技" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-%E5%85%B5%E5%99%A8%E7%A7%91%E6%8A%80.png",CCTV-兵器科技
+http://39.134.18.196/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226975/index.m3u8
+#EXTINF:-1 tvg-id="cntv-shijiedili" tvg-name="CCTV-世界地理" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-%E4%B8%96%E7%95%8C%E5%9C%B0%E7%90%86.png",CCTV-世界地理
+http://38.75.136.137:98/gslb/dsdqpub/sjdl.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="cntv-shijiedili" tvg-name="CCTV-世界地理" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-%E4%B8%96%E7%95%8C%E5%9C%B0%E7%90%86.png",CCTV-世界地理
+http://39.134.18.196/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226947/index.m3u8
+#EXTINF:-1 tvg-id="cntv-cctvfyzq" tvg-name="CCTV-风云足球" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-%E9%A3%8E%E4%BA%91%E8%B6%B3%E7%90%83.png",CCTV-风云足球
+http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="cntv-cctvfyzq" tvg-name="CCTV-风云足球" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-%E9%A3%8E%E4%BA%91%E8%B6%B3%E7%90%83.png",CCTV-风云足球
+http://39.134.18.196/dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226984/index.m3u8
+#EXTINF:-1 tvg-id="cntv-jingpin" tvg-name="CCTV-央视文化精品" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-%E5%A4%AE%E8%A7%86%E6%96%87%E5%8C%96%E7%B2%BE%E5%93%81.png",CCTV-央视文化精品
+http://38.75.136.137:98/gslb/dsdqpub/ysjp.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="cntv-jingpin" tvg-name="CCTV-央视文化精品" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-%E5%A4%AE%E8%A7%86%E6%96%87%E5%8C%96%E7%B2%BE%E5%93%81.png",CCTV-央视文化精品
+http://39.134.18.193/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226981/index.m3u8
+#EXTINF:-1 tvg-id="cntv-taiqiu" tvg-name="CCTV-央视台球" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-%E5%A4%AE%E8%A7%86%E5%8F%B0%E7%90%83.png",CCTV-央视台球
+http://38.75.136.137:98/gslb/dsdqpub/ystq.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="cntv-taiqiu" tvg-name="CCTV-央视台球" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-%E5%A4%AE%E8%A7%86%E5%8F%B0%E7%90%83.png",CCTV-央视台球
+http://39.134.18.195/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226956/index.m3u8
+#EXTINF:-1 tvg-id="cntv-shishang" tvg-name="CCTV-女性时尚" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-%E5%A5%B3%E6%80%A7%E6%97%B6%E5%B0%9A.png",CCTV-女性时尚
+http://38.75.136.137:98/gslb/dsdqpub/nxss.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="cntv-shishang" tvg-name="CCTV-女性时尚" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-%E5%A5%B3%E6%80%A7%E6%97%B6%E5%B0%9A.png",CCTV-女性时尚
+http://39.134.18.193/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226969/index.m3u8
+#EXTINF:-1 tvg-id="cntv-diyijuchang" tvg-name="CCTV-第一剧场" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-%E7%AC%AC%E4%B8%80%E5%89%A7%E5%9C%BA.png",CCTV-第一剧场
+http://38.75.136.137:98/gslb/dsdqpub/dyjc.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="cntv-diyijuchang" tvg-name="CCTV-第一剧场" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-%E7%AC%AC%E4%B8%80%E5%89%A7%E5%9C%BA.png",CCTV-第一剧场
+http://39.134.18.195/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226959/index.m3u8
+#EXTINF:-1 tvg-id="cntv-cctvgaowang" tvg-name="CCTV-高尔夫网球" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-%E9%AB%98%E5%B0%94%E5%A4%AB%E7%BD%91%E7%90%83.png",CCTV-高尔夫网球
+http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="cntv-cctvgaowang" tvg-name="CCTV-高尔夫网球" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-%E9%AB%98%E5%B0%94%E5%A4%AB%E7%BD%91%E7%90%83.png",CCTV-高尔夫网球
+http://39.134.18.196/dbiptv.sn.chinamobile.com/PLTV/88888893/224/3221226978/index.m3u8
+#EXTINF:-1 tvg-name="CCTV-怀旧剧场" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-%E6%80%80%E6%97%A7%E5%89%A7%E5%9C%BA.png",CCTV-怀旧剧场
+http://38.75.136.137:98/gslb/dsdqpub/hjjc.m3u8?auth=testpub
+#EXTINF:-1 tvg-name="CCTV-怀旧剧场" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-%E6%80%80%E6%97%A7%E5%89%A7%E5%9C%BA.png",CCTV-怀旧剧场
+http://39.134.18.196/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226972/index.m3u8
+#EXTINF:-1 tvg-id="migu-623338051" tvg-name="CCTV-风云剧场" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-%E9%A3%8E%E4%BA%91%E5%89%A7%E5%9C%BA.png",CCTV-风云剧场
+http://38.75.136.137:98/gslb/dsdqpub/fyjc.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="migu-623338051" tvg-name="CCTV-风云剧场" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-%E9%A3%8E%E4%BA%91%E5%89%A7%E5%9C%BA.png",CCTV-风云剧场
+http://39.134.18.195:80/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226950/index.m3u8
+#EXTINF:-1 tvg-id="migu-623338072" tvg-name="CCTV-风云音乐" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-%E9%A3%8E%E4%BA%91%E9%9F%B3%E4%B9%90.png",CCTV-风云音乐
+http://38.75.136.137:98/gslb/dsdqpub/fyyy.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="migu-623338072" tvg-name="CCTV-风云音乐" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-%E9%A3%8E%E4%BA%91%E9%9F%B3%E4%B9%90.png",CCTV-风云音乐
+http://39.134.18.196/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226953/index.m3u8
+#EXTINF:-1 tvg-id="cntv-dszn" tvg-name="CCTV-电视指南" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-%E7%94%B5%E8%A7%86%E6%8C%87%E5%8D%97.png",CCTV-电视指南
+http://38.75.136.137:98/gslb/dsdqpub/dszn.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="cntv-dszn" tvg-name="CCTV-电视指南" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-%E7%94%B5%E8%A7%86%E6%8C%87%E5%8D%97.png",CCTV-电视指南
+http://39.134.18.195/dbiptv.sn.chinamobile.com/PLTV/88888890/224/3221226987/index.m3u8
+#EXTINF:-1 tvg-name="书画频道" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/%E4%B9%A6%E7%94%BB%E9%A2%91%E9%81%93.png",书画频道
+http://211.103.180.178:8234/live_hls/hdmi.m3u8
+#EXTINF:-1 tvg-name="CCTV-卫生健康" group-title="央视频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-%E5%8D%AB%E7%94%9F%E5%81%A5%E5%BA%B7.png",CCTV-卫生健康
+http://38.75.136.137:98/gslb/dsdqpub/wsjk.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="cntv-hunan" tvg-name="湖南卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png",湖南卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HUNAN-HQ/G_HUNAN-HQ.m3u8
+#EXTINF:-1 tvg-id="cntv-hunan" tvg-name="湖南卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png",湖南卫视
+http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
+#EXTINF:-1 tvg-id="cntv-hunan" tvg-name="湖南卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png",湖南卫视
+http://112.89.33.6/PLTV/88888973/224/3221225716/10000100000000060000000000334645_0.smil/01.m3u8?fmt=ts2hls,504,01.m3u8,0,7859,0,0&accountinfo=Wti4h1vlszvIgmJ2Rn+JT30YqhIlb959YafU65xwPQuFI6KpBBcFipVQNWSpm9U4cljBwkAKGt2Lq1W8IgjWjgzcX+uhk0/ut3dCvLMCowmYFxT4GHZGgEnkV4czc5R/:20181110091937,END&GuardEncType=2$L
+#EXTINF:-1 tvg-id="cntv-hunan" tvg-name="湖南卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png",湖南卫视
+http://182.150.112.112:2025/hls/57/index.m3u8
+#EXTINF:-1 tvg-id="cntv-hunan" tvg-name="湖南卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png",湖南卫视
+https://hlsbkmgsplive.miguvideo.com/wd-hunanhd-2500/01.m3u8?&HlsSubType=&encrypt=
+#EXTINF:-1 tvg-id="cntv-hunan" tvg-name="湖南卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png",湖南卫视
+https://hlsbkmgsplive.miguvideo.com/wd-hunanhd-1200/01.m3u8?&HlsSubType=&encrypt=
+#EXTINF:-1 tvg-id="cntv-hunan" tvg-name="湖南卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png",湖南卫视
+http://tvgslb.hn.chinamobile.com:8089/180000001001/00000001000000000010000000040382/main.m3u8
+#EXTINF:-1 tvg-id="cntv-hunan" tvg-name="湖南卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png",湖南卫视
+http://gslbserv.taipan.hna.bcs.ottcn.com:8089/000000001000/1000000001000009115/1.m3u8?channel-id=ystenlive&Contentid=1000000001000009115&livemode=1
+#EXTINF:-1 tvg-id="cntv-hunan" tvg-name="湖南卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png",湖南卫视
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225610/index.m3u8
+#EXTINF:-1 tvg-id="cntv-hunan" tvg-name="湖南卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png",湖南卫视
+rtsp://124.152.128.50/PLTV/88888910/224/3221225574/10000100000000060000000000107354_0.smil
+#EXTINF:-1 tvg-id="cztv-26" tvg-name="浙江卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png",浙江卫视
+http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
+#EXTINF:-1 tvg-id="cztv-26" tvg-name="浙江卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png",浙江卫视
+http://ali-xwl.cztv.com/live/channel01720Plxw.m3u8
+#EXTINF:-1 tvg-id="cztv-26" tvg-name="浙江卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png",浙江卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_ZHEJIANG-HQ/G_ZHEJIANG-HQ.m3u8
+#EXTINF:-1 tvg-id="cztv-26" tvg-name="浙江卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png",浙江卫视
+http://124.90.44.40:6060/010/2/00000001000000060000000000000392?virtualDomain=010.live_hls.zte.com$L
+#EXTINF:-1 tvg-id="cztv-26" tvg-name="浙江卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png",浙江卫视
+http://39.134.67.108/PLTV/88888888/224/3221225959/1.m3u8
+#EXTINF:-1 tvg-id="cztv-26" tvg-name="浙江卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png",浙江卫视
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225612/index.m3u8
+#EXTINF:-1 tvg-id="migu-623899368" tvg-name="江苏卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86.png",江苏卫视
+http://hlszymgsplive.miguvideo.com:8080/wd_r2/cctv/jiangsuhd/1200/01.m3u8?msisdn=53015d5e24fa81de5ccac09bba71dad3&mdspid=&spid=699067&netType=0&sid=5500199408&pid=2028597139&timestamp=20270101165559&Channel_ID=0116_2600034600-99000-201600010030657&ProgramID=623899368&ParentNodeID=-99&assertID=5500199408&client_ip=36.134.127.165&SecurityKey=20270101165559&promotionId=&mvid=5100156802&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=a7a4aa13494ddd70ef15385a37effb9e&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=e7ad2ee473dc3dffcd4fc5f318e38cc8
+#EXTINF:-1 tvg-id="migu-623899368" tvg-name="江苏卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86.png",江苏卫视
+https://litchi-play-encrypted-site.jstv.com/applive/jswspro.m3u8
+#EXTINF:-1 tvg-id="migu-623899368" tvg-name="江苏卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86.png",江苏卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGSU-HQ/G_JIANGSU-HQ.m3u8
+#EXTINF:-1 tvg-id="migu-623899368" tvg-name="江苏卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86.png",江苏卫视
+https://hlsbkmgsplive.miguvideo.com/migu/kailu/jswshd265/55/20200407/01.m3u8?&HlsSubType=&encrypt=
+#EXTINF:-1 tvg-id="migu-623899368" tvg-name="江苏卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86.png",江苏卫视
+http://ott.mobaibox.com/PLTV/1/224/3221227585/1.m3u8
+#EXTINF:-1 tvg-id="migu-623899368" tvg-name="江苏卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86.png",江苏卫视
+http://112.86.202.37:8112/JSBC_iptv/C10000015@JSBC$L
+#EXTINF:-1 tvg-id="migu-623899368" tvg-name="江苏卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86.png",江苏卫视
+http://zv6.ott.mobaibox.com:6060/gitv/live1/G_JIANGSU-HD-265-5M/G_JIANGSU-HD-265-5M
+#EXTINF:-1 tvg-id="migu-623899368" tvg-name="江苏卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86.png",江苏卫视
+http://39.134.67.108/PLTV/88888888/224/3221225938/1.m3u8
+#EXTINF:-1 tvg-id="migu-623899368" tvg-name="江苏卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86.png",江苏卫视
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225613/index.m3u8
+#EXTINF:-1 tvg-id="kknews-1" tvg-name="东方卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86.png",东方卫视
+http://hlszymgsplive.miguvideo.com:8080/wd_r4/dfl/dongfangwshd/1200/01.m3u8?msisdn=0bee14df4a5778da5bfa8500397c9a60&mdspid=&spid=600697&netType=0&sid=5910022185&pid=2028597139&timestamp=20270101165446&Channel_ID=0116_2600034600-99000-201600010081403&ProgramID=651632648&ParentNodeID=-99&assertID=5910022185&client_ip=36.133.241.112&SecurityKey=20270101165446&promotionId=&mvid=5100043384&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=4762073456b19c9ebf21bf92c5f515ab&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=d06812e629439f73d6134c4373429679
+#EXTINF:-1 tvg-id="kknews-1" tvg-name="东方卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86.png",东方卫视
+http://by4.nty.tv189.cn/live/tm-xpdfws-4000k.m3u8
+#EXTINF:-1 tvg-id="kknews-1" tvg-name="东方卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86.png",东方卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_DONGFANG-HQ/G_DONGFANG-HQ.m3u8
+#EXTINF:-1 tvg-id="kknews-1" tvg-name="东方卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86.png",东方卫视
+http://39.134.67.108/PLTV/88888888/224/3221225942/1.m3u8
+#EXTINF:-1 tvg-id="kknews-1" tvg-name="东方卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86.png",东方卫视
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225735/index.m3u8
+#EXTINF:-1 tvg-id="migu-608831231" tvg-name="广东卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png",广东卫视
+http://hlszymgsplive.miguvideo.com:8080/ws_w/2018/gdws/gdws711/1000/01.m3u8?msisdn=313e8fcc751c6871fc1422f77df5d137&mdspid=&spid=699054&netType=0&sid=2202428795&pid=2028597139&timestamp=20270101165713&Channel_ID=0116_2600034600-99000-201600010095257&ProgramID=608831231&ParentNodeID=-99&assertID=2202428795&client_ip=36.133.199.187&SecurityKey=20270101165713&promotionId=&mvid=2202428795&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=ca3b85db7176726ec1c1cb2058082c3a&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=55596e4765e80084efb8f62998970b9d
+#EXTINF:-1 tvg-id="migu-608831231" tvg-name="广东卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png",广东卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGDONG-HQ/G_GUANGDONG-HQ.m3u8
+#EXTINF:-1 tvg-id="migu-608831231" tvg-name="广东卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png",广东卫视
+http://by4.nty.tv189.cn/live/tm-ysgdws-4000k.m3u8
+#EXTINF:-1 tvg-id="migu-608831231" tvg-name="广东卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png",广东卫视
+http://112.89.121.21:80/PLTV/88888973/224/3221225766/10000100000000060000000000337111_0.smil/01.m3u8?fmt=ts2hls,504,01.m3u8,0,2420,0,0&accountinfo=Wti4h1vlszvIgmJ2Rn+JT30YqhIlb959YafU65xwPQuFI6KpBBcFipVQNWSpm9U4cljBwkAKGt2Lq1W8IgjWjgzcX+uhk0/ut3dCvLMCowniek5vI5PoY2MhAg+QWDrm:20181110091937,END&GuardEncType=2$L
+#EXTINF:-1 tvg-id="migu-608831231" tvg-name="广东卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png",广东卫视
+http://39.134.67.108/PLTV/88888888/224/3221225966/1.m3u8
+#EXTINF:-1 tvg-id="migu-608831231" tvg-name="广东卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png",广东卫视
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226248/index.m3u8
+#EXTINF:-1 tvg-id="cntv-shenzhen" tvg-name="深圳卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%86.png",深圳卫视
+http://120.87.19.109:80/PLTV/88888973/224/3221225708/10000100000000060000000000334657_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xZox2lUBTeY7VmKWJJTAIBAWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601$L
+#EXTINF:-1 tvg-id="cntv-shenzhen" tvg-name="深圳卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%86.png",深圳卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHENZHEN-HQ/G_SHENZHEN-HQ.m3u8
+#EXTINF:-1 tvg-id="cntv-shenzhen" tvg-name="深圳卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%86.png",深圳卫视
+http://38.75.136.137:98/gslb/dsdqpub/szwshd.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="cntv-shenzhen" tvg-name="深圳卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%86.png",深圳卫视
+http://112.89.33.5/PLTV/88888973/224/3221225692/10000100000000060000000000333949_0.smil/01.m3u8?fmt=ts2hls,744,01.m3u8,0,2540,0,0&accountinfo=qL9TLkIYsZmx/OPSOG6mNAvyKOCScAe4hrX9Vo6puxGXw3qZ5Pmje9vqMpXjLeht0QDDT6IKU9j92Y9VVzXnz1yKE+1kYZFvmxPE4nzwhgOjx35TeM3jTM9MyFsbcVUI:20200814173311,END&GuardEncType=2$L
+#EXTINF:-1 tvg-id="cntv-shenzhen" tvg-name="深圳卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%86.png",深圳卫视
+http://182.150.112.112:2025/hls/59/index.m3u8
+#EXTINF:-1 tvg-id="cntv-shenzhen" tvg-name="深圳卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%86.png",深圳卫视
+http://39.134.67.108/PLTV/88888888/224/3221225943/1.m3u8
+#EXTINF:-1 tvg-id="cntv-shenzhen" tvg-name="深圳卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%86.png",深圳卫视
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225739/index.m3u8
+#EXTINF:-1 tvg-name="欢乐生活" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E6%AC%A2%E4%B9%90%E7%94%9F%E6%B4%BB.png",欢乐生活
+http://live.zhengzhouyunmei.com/playlist/874.m3u8
+#EXTINF:-1 tvg-id="cntv-btv1" tvg-name="北京卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%86.png",北京卫视
+http://hlszymgsplive.miguvideo.com:8080/migu/kailu/bjws/51/20251127/01.m3u8?msisdn=39d295d2535494f8c65d0eff8870512b&mdspid=&spid=600697&netType=0&sid=5910022306&pid=2028597139&timestamp=20270101165345&Channel_ID=0116_2600034600-99000-201600010007062&ProgramID=630287636&ParentNodeID=-99&assertID=5910022306&client_ip=36.133.48.47&SecurityKey=20270101165345&promotionId=&mvid=5101042960&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=aada46e881b2b5aa16d1e770a677761e&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=9dfe3d38886b3e63485b7fd3b3b9da3d
+#EXTINF:-1 tvg-id="cntv-btv1" tvg-name="北京卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%86.png",北京卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_BEIJING-HQ/G_BEIJING-HQ.m3u8
+#EXTINF:-1 tvg-id="cntv-btv1" tvg-name="北京卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%86.png",北京卫视
+http://39.134.67.108/PLTV/88888888/224/3221225931/1.m3u8
+#EXTINF:-1 tvg-id="cntv-btv1" tvg-name="北京卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%86.png",北京卫视
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225728/index.m3u8
+#EXTINF:-1 tvg-id="cntv-btv1" tvg-name="北京卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%86.png",北京卫视
+http://218.68.64.174:34567/bptv/10000100000000050000000003870776.m3u8
+#EXTINF:-1 tvg-id="migu-947472496" tvg-name="湖北卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png",湖北卫视
+http://hlszymgsplive.miguvideo.com:8080/wd_r2/2018/ocn/hubeiwshd/2000/01.m3u8?msisdn=39d295d2535494f8c65d0eff8870512b&mdspid=&spid=600633&netType=0&sid=5910022163&pid=2028597139&timestamp=20270101165313&Channel_ID=0116_2600034600-99000-201600010063697&ProgramID=947472496&ParentNodeID=-99&assertID=5910022163&client_ip=36.133.197.173&SecurityKey=20270101165313&promotionId=&mvid=5900004355&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=ca137fde5cce595847883af3a53ef0c9&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=c2d2a936a6ef2f52503c335a0e0c9ca4
+#EXTINF:-1 tvg-id="migu-947472496" tvg-name="湖北卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png",湖北卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HUBEI-HQ/G_HUBEI-HQ.m3u8
+#EXTINF:-1 tvg-id="migu-947472496" tvg-name="湖北卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png",湖北卫视
+http://by4.nty.tv189.cn/live/tm-dxhbws-4000k.m3u8
+#EXTINF:-1 tvg-id="migu-947472496" tvg-name="湖北卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png",湖北卫视
+http://39.134.67.108/PLTV/88888888/224/3221225975/1.m3u8
+#EXTINF:-1 tvg-id="migu-947472496" tvg-name="湖北卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png",湖北卫视
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225627/index.m3u8
+#EXTINF:-1 tvg-id="cntv-anhui" tvg-name="安徽卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png",安徽卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_ANHUI-HQ/G_ANHUI-HQ.m3u8
+#EXTINF:-1 tvg-id="cntv-anhui" tvg-name="安徽卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png",安徽卫视
+http://114.242.62.109:888/hls/31/index.m3u8
+#EXTINF:-1 tvg-id="cntv-anhui" tvg-name="安徽卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png",安徽卫视
+http://38.75.136.137:98/gslb/dsdqpub/ahwshd.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="cntv-anhui" tvg-name="安徽卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png",安徽卫视
+http://39.134.67.108/PLTV/88888888/224/3221225925/1.m3u8
+#EXTINF:-1 tvg-id="cntv-anhui" tvg-name="安徽卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png",安徽卫视
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226391/index.m3u8
+#EXTINF:-1 tvg-id="cntv-tianjin" tvg-name="天津卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png",天津卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_TIANJIN-HQ/G_TIANJIN-HQ.m3u8
+#EXTINF:-1 tvg-id="cntv-tianjin" tvg-name="天津卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png",天津卫视
+http://38.75.136.137:98/gslb/dsdqpub/tjwshd.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="cntv-tianjin" tvg-name="天津卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png",天津卫视
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225740/index.m3u8
+#EXTINF:-1 tvg-id="iql-24" tvg-name="山东卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png",山东卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANDONG-HQ/G_SHANDONG-HQ.m3u8
+#EXTINF:-1 tvg-id="iql-24" tvg-name="山东卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png",山东卫视
+http://119.187.121.178:8091/PLTV/88888888/224/3221225869/10000100000000060000000000219044_0.smil/01.m3u8?fmt=ts2hls,0,01.m3u8
+#EXTINF:-1 tvg-id="iql-24" tvg-name="山东卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png",山东卫视
+http://39.134.67.108/PLTV/88888888/224/3221225952/1.m3u8
+#EXTINF:-1 tvg-id="iql-24" tvg-name="山东卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png",山东卫视
+https://hlsbkmgsplive.miguvideo.com/wd-shandonghd-1200/01.m3u8?&HlsSubType=&encrypt=
+#EXTINF:-1 tvg-id="iql-24" tvg-name="山东卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png",山东卫视
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226456/index.m3u8
+#EXTINF:-1 tvg-id="iql-24" tvg-name="山东卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png",山东卫视
+rtsp://223.99.188.13/PLTV/88888888/224/3221225847/10000100000000060000000001379675_0.smil
+#EXTINF:-1 tvg-id="iql-24" tvg-name="山东卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png",山东卫视
+rtsp://60.212.114.219:1554/iptv/import/Tvod/iptv/001/001/ch15050916441119736372.rsc/48066_Uni.sdp$L
+#EXTINF:-1 tvg-id="cntv-liaoning" tvg-name="辽宁卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E8%BE%BD%E5%AE%81%E5%8D%AB%E8%A7%86.png",辽宁卫视
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/2018/ocn/liaoningwshd/2000/01.m3u8?msisdn=057fdeaaa26d8ea594e429c9f5b01b3b&mdspid=&spid=600572&netType=0&sid=5910022198&pid=2028597139&timestamp=20270101163847&Channel_ID=0116_2600034600-99000-201600010096193&ProgramID=630291707&ParentNodeID=-99&assertID=5910022198&client_ip=61.240.29.29&SecurityKey=20270101163847&promotionId=&mvid=5101043014&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=5633c804714863a09f4415730f6e7db0&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=f3858d418f4beb82cb3ee6b52bd78709
+#EXTINF:-1 tvg-id="cntv-liaoning" tvg-name="辽宁卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E8%BE%BD%E5%AE%81%E5%8D%AB%E8%A7%86.png",辽宁卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_LIAONING-HQ/G_LIAONING-HQ.m3u8
+#EXTINF:-1 tvg-id="cntv-liaoning" tvg-name="辽宁卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E8%BE%BD%E5%AE%81%E5%8D%AB%E8%A7%86.png",辽宁卫视
+https://hlsbkmgsplive.miguvideo.com/migu/kailu/lnwshd265/54/20200407/01.m3u8?&HlsSubType=&encrypt=
+#EXTINF:-1 tvg-id="cntv-liaoning" tvg-name="辽宁卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E8%BE%BD%E5%AE%81%E5%8D%AB%E8%A7%86.png",辽宁卫视
+http://39.134.67.108/PLTV/88888888/224/3221225944/1.m3u8
+#EXTINF:-1 tvg-id="cntv-heilongjiang" tvg-name="黑龙江卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png",黑龙江卫视
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/nxjj/51/20251225/01.m3u8?msisdn=057fdeaaa26d8ea594e429c9f5b01b3b&mdspid=&spid=600697&netType=0&sid=5910022409&pid=2028597139&timestamp=20270101163920&Channel_ID=0116_2600034600-99000-201600010095033&ProgramID=738906901&ParentNodeID=-99&assertID=5910022409&client_ip=61.240.29.162&SecurityKey=20270101163920&promotionId=&mvid=5900004349&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=af1b315b4a33c5648895bd1648354ae2&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=3de18e9248ee22fb297aad991b56ace0
+#EXTINF:-1 tvg-id="cntv-heilongjiang" tvg-name="黑龙江卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png",黑龙江卫视
+https://idclive.hljtv.com:4430/live/hljws_own.m3u8
+#EXTINF:-1 tvg-id="cntv-heilongjiang" tvg-name="黑龙江卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png",黑龙江卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEILONGJIANG-HQ/G_HEILONGJIANG-HQ.m3u8
+#EXTINF:-1 tvg-id="cntv-heilongjiang" tvg-name="黑龙江卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png",黑龙江卫视
+http://182.150.112.112:2025/hls/66/index.m3u8
+#EXTINF:-1 tvg-id="cntv-heilongjiang" tvg-name="黑龙江卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png",黑龙江卫视
+http://39.134.67.108/PLTV/88888888/224/3221226327/index.m3u8
+#EXTINF:-1 tvg-id="cntv-heilongjiang" tvg-name="黑龙江卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png",黑龙江卫视
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226327/index.m3u8
+#EXTINF:-1 tvg-id="cntv-guizhou" tvg-name="贵州卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png",贵州卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUIZHOU-HQ/G_GUIZHOU-HQ.m3u8
+#EXTINF:-1 tvg-id="cntv-guizhou" tvg-name="贵州卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png",贵州卫视
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226474/index.m3u8
+#EXTINF:-1 tvg-id="cntv-dongnan" tvg-name="东南卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png",东南卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_DONGNAN-HQ/G_DONGNAN-HQ.m3u8
+#EXTINF:-1 tvg-id="cntv-dongnan" tvg-name="东南卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png",东南卫视
+rtsp://112.111.36.140/PLTV/88888909/224/3221225774/10000100000000060000000001423288_0.smil?rrsip=220.200.30.136,rrsip=112.111.36.140,rrsip=220.200.30.136&zoneoffset=480&icpid=113&limitflux=-1&limitdur=-1&tenantId=8601&GuardEncType=2&accountinfo=%7E%7EV2.0%7EL4dCrxX0kObW9IvBbekoOA1651f1550fb3b33d5705b34e0be41378%7EK5htgoe84g7T8OZem7TbEJZekwJKcbDucLaZF1gVRz9hBzgnu9I0ItXHdBmYO3cv272PGXCH0sD_HPMW7HgMFnry3bhe7VcAV-_gHbfHLM448af63856f583bbff529cf9c2625679c%7EExtInfogGrI6ORmt0nE8dlyZNriywf13d7fcac6767a759e40936f6a91c0e6%3A20260311225515%2C312115%2C175.42.248.124%2C20260311225515%2CBESTV002000000050000000000004989%2C312115%2C-1%2C0%2C1%2C%2C%2C7%2C%2C%2C%2C4%2C%2C10000100000000060000000001423288_0%2CEND$L
+#EXTINF:-1 tvg-id="cntv-dongnan" tvg-name="东南卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png",东南卫视
+http://27.148.240.185/PLTV/88888888/224/3221226835/1.m3u8$D
+#EXTINF:-1 tvg-id="cntv-dongnan" tvg-name="东南卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png",东南卫视
+http://ott.fj.chinamobile.com/PLTV/88888888/224/3221227156/index.m3u8
+#EXTINF:-1 tvg-id="cntv-dongnan" tvg-name="东南卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png",东南卫视
+http://by4.nty.tv189.cn/live/tm-dxdnws-4000k.m3u8
+#EXTINF:-1 tvg-id="cntv-dongnan" tvg-name="东南卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png",东南卫视
+rtsp://183.252.166.199/PLTV/88888888/224/3221226121/10000100000000060000000002358085_0.smil
+#EXTINF:-1 tvg-id="cntv-dongnan" tvg-name="东南卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png",东南卫视
+rtsp://36.250.89.20:554/PLTV/88888909/224/3221225774/10000100000000060000000001423288_0.smil?rrsip=220.200.30.136,rrsip=112.111.36.140,rrsip=220.200.30.136&zoneoffset=480&icpid=113&limitflux=-1&limitdur=-1&tenantId=8601&GuardEncType=2&accountinfo=~~V2.0~8bA4PUrQjpahxwA4z1NOgg6e1506a28988fe456e4468176cd63b01~hFpYIqvhB_EJM7wGicaTsH3DJZNLWnG1Ca2E5HVTniOviYdX1RX_kYxVEWjkwDzjyaXEN8PaVBENy_VR_yjCSn3BZbTshzIGjqIIQ9pIgEM65d6abaf97b1e98bd9880286e90121bf~ExtInfonHA1qshwm7lqMlQ1H0R5YQ7d11914305d309f1f4583e8d4bcfa22c:20250711205707,233716,36.251.134.180,20250711205707,BESTV002000000050000000000004989,233716,-1,0,1,,,7,,,,4,,10000100000000060000000001423288_0,END$L
+#EXTINF:-1 tvg-id="cntv-dongnan" tvg-name="东南卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png",东南卫视
+https://hlsbkmgsplive.miguvideo.com/migu/kailu/dongnanws/51/20230724/01.m3u8?&HlsSubType=&encrypt=
+#EXTINF:-1 tvg-id="cntv-dongnan" tvg-name="东南卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png",东南卫视
+http://39.134.67.108/PLTV/88888888/224/3221225950/1.m3u8
+#EXTINF:-1 tvg-id="cntv-dongnan" tvg-name="东南卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png",东南卫视
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226341/index.m3u8
+#EXTINF:-1 tvg-id="cntv-hebei" tvg-name="河北卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png",河北卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEBEI-HQ/G_HEBEI-HQ.m3u8
+#EXTINF:-1 tvg-id="cntv-hebei" tvg-name="河北卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png",河北卫视
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226406/index.m3u8
+#EXTINF:-1 tvg-id="cntv-shan1xi" tvg-name="山西卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png",山西卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/SXWS/SXWS.m3u8
+#EXTINF:-1 tvg-id="cntv-chongqing" tvg-name="重庆卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png",重庆卫视
+https://cqonsitecdn.cbgcloud.com/qf6jl2/m5a04n.m3u8
+#EXTINF:-1 tvg-id="cntv-chongqing" tvg-name="重庆卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png",重庆卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CHONGQING-HQ/G_CHONGQING-HQ.m3u8
+#EXTINF:-1 tvg-id="cntv-chongqing" tvg-name="重庆卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png",重庆卫视
+http://38.75.136.137:98/gslb/dsdqpub/cqwshd.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="cntv-chongqing" tvg-name="重庆卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png",重庆卫视
+rtsp://123.147.112.150:554/04000001/01000000004000000000000000000365?AuthInfo=xxx&userid=$L
+#EXTINF:-1 tvg-id="cntv-chongqing" tvg-name="重庆卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png",重庆卫视
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225618/index.m3u8
+#EXTINF:-1 tvg-id="cntv-chongqing" tvg-name="重庆卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png",重庆卫视
+https://hlsbkmgsplive.miguvideo.com/envivo_x/2018/SD/chongqing/1000/01.m3u8?&HlsSubType=&encrypt=
+#EXTINF:-1 tvg-id="cntv-chongqing" tvg-name="重庆卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png",重庆卫视
+http://39.134.67.108/PLTV/88888888/224/3221225963/1.m3u8
+#EXTINF:-1 tvg-id="cntv-sichuan" tvg-name="四川卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png",四川卫视
+http://live2.rxip.sc96655.com/live/scwsH265_4000.m3u8?E=1705159521&U=8ef008e8-6af1-4126-88d6-ab2793cb12da&A=1&K=9&P=011&S=
+#EXTINF:-1 tvg-id="cntv-sichuan" tvg-name="四川卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png",四川卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SICHUAN-HQ/G_SICHUAN-HQ.m3u8
+#EXTINF:-1 tvg-id="cntv-sichuan" tvg-name="四川卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png",四川卫视
+http://sc.rrs.169ol.com:80/PLTV/88888888/224/3221227417/index.m3u8$L
+#EXTINF:-1 tvg-id="cntv-sichuan" tvg-name="四川卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png",四川卫视
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226338/index.m3u8
+#EXTINF:-1 tvg-id="migu-947472500" tvg-name="吉林卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86.png",吉林卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JILIN-HQ/G_JILIN-HQ.m3u8
+#EXTINF:-1 tvg-id="migu-947472500" tvg-name="吉林卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86.png",吉林卫视
+https://hlsbkmgsplive.miguvideo.com/envivo_v/2018/SD/jilin/1000/01.m3u8?&HlsSubType=&encrypt=
+#EXTINF:-1 tvg-id="migu-947472500" tvg-name="吉林卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86.png",吉林卫视
+rtsp://139.215.98.88/PLTV/88888888/224/3221225835/10000100000000060000000014698360_0.smil$L
+#EXTINF:-1 tvg-id="migu-947472500" tvg-name="吉林卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86.png",吉林卫视
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226397/index.m3u8
+#EXTINF:-1 tvg-id="migu-947472506" tvg-name="青海卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png",青海卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_QINGHAI/G_QINGHAI.m3u8
+#EXTINF:-1 tvg-id="migu-947472506" tvg-name="青海卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png",青海卫视
+http://stream.qhbtv.com/qhws/sd/live.m3u8
+#EXTINF:-1 tvg-id="cntv-gansu" tvg-name="甘肃卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E7%94%98%E8%82%83%E5%8D%AB%E8%A7%86.png",甘肃卫视
+https://hls.gstv.com.cn/skt649/p9xpey.m3u8
+#EXTINF:-1 tvg-id="cntv-gansu" tvg-name="甘肃卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E7%94%98%E8%82%83%E5%8D%AB%E8%A7%86.png",甘肃卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GANSU-HQ/G_GANSU-HQ.m3u8
+#EXTINF:-1 tvg-id="cntv-gansu" tvg-name="甘肃卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E7%94%98%E8%82%83%E5%8D%AB%E8%A7%86.png",甘肃卫视
+https://hls.gstv.com.cn/skt649/m4u6sq.m3u8
+#EXTINF:-1 tvg-id="cntv-gansu" tvg-name="甘肃卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E7%94%98%E8%82%83%E5%8D%AB%E8%A7%86.png",甘肃卫视
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225633/index.m3u8
+#EXTINF:-1 tvg-id="migu-783847495" tvg-name="江西卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png",江西卫视
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/jxwshd/51/20190820/01.m3u8?msisdn=c68c35d07d4016a630add90969c9596f&mdspid=&spid=600633&netType=0&sid=5910021492&pid=2028597139&timestamp=20270101164111&Channel_ID=0116_2600034600-99000-201600010007122&ProgramID=783847495&ParentNodeID=-99&assertID=5910021492&client_ip=61.240.29.16&SecurityKey=20270101164111&promotionId=&mvid=5900004351&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=b0a2625f26ce42e9300ff6af4aa0fd64&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=eeb65f87c3bc017df8f32fe00a479cda
+#EXTINF:-1 tvg-id="migu-783847495" tvg-name="江西卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png",江西卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGXI-HQ/G_JIANGXI-HQ.m3u8
+#EXTINF:-1 tvg-id="migu-783847495" tvg-name="江西卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png",江西卫视
+http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221225492/01.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="migu-783847495" tvg-name="江西卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png",江西卫视
+http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221225746/01.m3u8
+#EXTINF:-1 tvg-id="migu-783847495" tvg-name="江西卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png",江西卫视
+rtsp://115.153.245.70/PLTV/88888888/224/3221226656/46275837.smil$D
+#EXTINF:-1 tvg-id="migu-783847495" tvg-name="江西卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png",江西卫视
+rtsp://118.212.169.207:554/PLTV/88888888/224/3221226961/10000100000000060000000000543478_0.smil$L
+#EXTINF:-1 tvg-id="migu-783847495" tvg-name="江西卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png",江西卫视
+rtsp://118.212.169.134/PLTV/88888888/224/3221226961/10000100000000060000000000543478_0.smil?zoneoffset=480&icpid=112&limitflux=-1&limitdur=-1&tenantId=8601&accountinfo=%2C10500000847383%2C111.77.228.98%2C20250722160051%2C10000100000000050000000000518643%2C10001000271668%2C-1%2C0%2C1%2C%2C%2C2%2C%2C%2C%2C2%2C%2C10000100000000060000000000543478_0%2CEND&GuardEncType=2$L
+#EXTINF:-1 tvg-id="migu-783847495" tvg-name="江西卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png",江西卫视
+http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221225705/01.m3u8
+#EXTINF:-1 tvg-id="migu-783847495" tvg-name="江西卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png",江西卫视
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226344/index.m3u8
+#EXTINF:-1 tvg-id="cntv-guangxi" tvg-name="广西卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86.png",广西卫视
+https://mobilelive.gxtv.cn/live/nn_live1004/playlist.m3u8
+#EXTINF:-1 tvg-id="cntv-guangxi" tvg-name="广西卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86.png",广西卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGXI-HQ/G_GUANGXI-HQ.m3u8
+#EXTINF:-1 tvg-id="cntv-guangxi" tvg-name="广西卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86.png",广西卫视
+rtsp://103.251.96.219/PLTV/88888888/224/3221225666/10000100000000060000000000091590_0.smil?zoneoffset=480&icpid=GXGDXMT&limitflux=-1&limitdur=-1&tenantId=8601&GuardEncType=2&accountinfo=%7E%7EV2.0%7EX8FCnMRNLy-OecRrOaSfxg7d20380b48241d6ce19137b616691d2a%7E1AF1l9qiUjDA2KFiHk4VAyZ2AECTClMyEI5aRIuoJ6Q_akYwzaBjJKlJEJB5fDKz0gFBWr7pSE95JVwB1fKVAmYLWR2KjXnNZANUn629X_Ycf5a3082787742b71063ba60a693f1c6%7EExtInfo9_rkphFJPuz3RcQ_FbLr7w562df2a2ba7a991e31369c2dcaa9df8e%3A20260725101738%2C10500000246961%2C10.241.85.216%2C20260725101738%2C00000021000000022014042200000013%2C10001000308497%2C-1%2C0%2C1%2C%2C%2C7%2C%2C%2C%2C4%2C%2C10000100000000060000000000091590_0%2CEND$L
+#EXTINF:-1 tvg-id="cntv-guangxi" tvg-name="广西卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86.png",广西卫视
+http://mobilelive.gxtv.cn/live/nn_live1004/playlist.m3u8
+#EXTINF:-1 tvg-id="cntv-guangxi" tvg-name="广西卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86.png",广西卫视
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226380/index.m3u8
+#EXTINF:-1 tvg-id="cntv-henan" tvg-name="河南卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B2%B3%E5%8D%97%E5%8D%AB%E8%A7%86.png",河南卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HENAN-HQ/G_HENAN-HQ.m3u8
+#EXTINF:-1 tvg-id="cntv-henan" tvg-name="河南卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B2%B3%E5%8D%97%E5%8D%AB%E8%A7%86.png",河南卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226463/index.m3u8
+#EXTINF:-1 tvg-id="cntv-henan" tvg-name="河南卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B2%B3%E5%8D%97%E5%8D%AB%E8%A7%86.png",河南卫视
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226639/index.m3u8
+#EXTINF:-1 tvg-id="cntv-henan" tvg-name="河南卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B2%B3%E5%8D%97%E5%8D%AB%E8%A7%86.png",河南卫视
+http://222.85.69.6/PLTV/88888888/224/3221226984/index.m3u8$D
+#EXTINF:-1 tvg-id="cntv-henan" tvg-name="河南卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B2%B3%E5%8D%97%E5%8D%AB%E8%A7%86.png",河南卫视
+http://222.85.69.6/PLTV/88888888/224/3221227056/index.m3u8?icpid=88888888&servicetype=1$D
+#EXTINF:-1 tvg-id="cntv-henan" tvg-name="河南卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B2%B3%E5%8D%97%E5%8D%AB%E8%A7%86.png",河南卫视
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226480/index.m3u8
+#EXTINF:-1 tvg-id="cntv-xizang" tvg-name="西藏卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86.png",西藏卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XIZANG/G_XIZANG.m3u8
+#EXTINF:-1 tvg-id="cntv-xizang" tvg-name="西藏卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86.png",西藏卫视
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225638/index.m3u8
+#EXTINF:-1 tvg-id="migu-738910838" tvg-name="陕西卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png",陕西卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANXI-HQ/G_SHANXI-HQ.m3u8
+#EXTINF:-1 tvg-id="migu-738910838" tvg-name="陕西卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png",陕西卫视
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226457/index.m3u8
+#EXTINF:-1 tvg-id="cntv-ningxia" tvg-name="宁夏卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png",宁夏卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_NINGXIA/G_NINGXIA.m3u8
+#EXTINF:-1 tvg-id="cntv-ningxia" tvg-name="宁夏卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png",宁夏卫视
+http://iptv.huuc.edu.cn/hls/nxtv.m3u8
+#EXTINF:-1 tvg-id="cntv-ningxia" tvg-name="宁夏卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png",宁夏卫视
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226454/index.m3u8
+#EXTINF:-1 tvg-id="cntv-xinjiang" tvg-name="新疆卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E6%96%B0%E7%96%86%E5%8D%AB%E8%A7%86.png",新疆卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XINJIANG/G_XINJIANG.m3u8
+#EXTINF:-1 tvg-id="cntv-xinjiang" tvg-name="新疆卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E6%96%B0%E7%96%86%E5%8D%AB%E8%A7%86.png",新疆卫视
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225635/index.m3u8
+#EXTINF:-1 tvg-id="cntv-neimenggu" tvg-name="内蒙古卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png",内蒙古卫视
+http://play1-qk.nmtv.cn/live/3621481general.m3u8
+#EXTINF:-1 tvg-id="cntv-neimenggu" tvg-name="内蒙古卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png",内蒙古卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_NEIMENGGU/G_NEIMENGGU.m3u8
+#EXTINF:-1 tvg-id="cntv-travel" tvg-name="海南卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png",海南卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HAINAN-HQ/G_HAINAN-HQ.m3u8
+#EXTINF:-1 tvg-id="cntv-travel" tvg-name="海南卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png",海南卫视
+http://www.hiiptv.cn:6060/200000001898/460000089800010083/1.m3u8
+#EXTINF:-1 tvg-id="cntv-travel" tvg-name="海南卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png",海南卫视
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226465/index.m3u8
+#EXTINF:-1 tvg-id="cntv-xiamen" tvg-name="厦门卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E5%8E%A6%E9%97%A8%E5%8D%AB%E8%A7%86.png",厦门卫视
+http://27.148.240.185/PLTV/88888888/224/3221226744/1.m3u8$D
+#EXTINF:-1 tvg-id="cntv-xiamen" tvg-name="厦门卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E5%8E%A6%E9%97%A8%E5%8D%AB%E8%A7%86.png",厦门卫视
+rtsp://112.111.36.140/PLTV/88888909/224/3221225706/10000100000000060000000000391859_0.smil?rrsip=220.200.30.136,rrsip=112.111.36.140,rrsip=220.200.30.136&zoneoffset=480&icpid=113&limitflux=-1&limitdur=-1&tenantId=8601&GuardEncType=2&accountinfo=%7E%7EV2.0%7EBD8PlN1QzI1z95u2BPKE7Q305fd1a2aea98853b60bca0ce509a284%7EK5htgoe84g7T8OZem7TbEJZekwJKcbDucLaZF1gVRz9hBzgnu9I0ItXHdBmYO3cv272PGXCH0sD_HPMW7HgMFnry3bhe7VcAV-_gHbfHLM448af63856f583bbff529cf9c2625679c%7EExtInfogGrI6ORmt0nE8dlyZNriywf13d7fcac6767a759e40936f6a91c0e6%3A20260311225515%2C312115%2C175.42.248.124%2C20260311225515%2C00005000000000000000000000000244%2C312115%2C-1%2C0%2C1%2C%2C%2C7%2C%2C%2C%2C4%2C%2C10000100000000060000000000391859_0%2CEND$L
+#EXTINF:-1 tvg-id="cntv-yunnan" tvg-name="云南卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png",云南卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_YUNNAN-HQ/G_YUNNAN-HQ.m3u8
+#EXTINF:-1 tvg-id="cntv-yunnan" tvg-name="云南卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png",云南卫视
+https://hwapi.yntv.net/62hdvf/41hse3.m3u8
+#EXTINF:-1 tvg-id="cntv-yunnan" tvg-name="云南卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png",云南卫视
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226444/index.m3u8
+#EXTINF:-1 tvg-id="cntv-yunnan" tvg-name="云南卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png",云南卫视
+http://14.204.32.194:6410/00000003/2/H_YNWS?virtualDomain=00000003.live_hls.zte.com$L
+#EXTINF:-1 tvg-id="cntv-yunnan" tvg-name="云南卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png",云南卫视
+http://14.204.32.182:6610/00000002/2/G_YUNNAN-HD/index.m3u8?AuthInfo=%2Flu3M2hgmvQRBhId%2B8s4VMJvTeN67tDER%2Foca4CuyI0%2FXjjXZJoVSNEyME%2FR5%2BL6HyqV5NXG%2BQLnf5hU2I%2FiEQ%3D%3D&version=1.0&virtualDomain=00000002.live_hls.zte.com&programid=G_YUNNAN-HD&stbid=21000453001352000000185E0B961F6A&userid=9087100026829&IASHttpSessionId=RR3859920250611041123770925&ispcode=27&$L
+#EXTINF:-1 tvg-id="cntv-yunnan" tvg-name="云南卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png",云南卫视
+http://116.52.233.90:30080/01000200/01000000000000000000000001827021/index.m3u8?zoneoffset=0&servicetype=1&icpid=&tenantId=8601&AuthInfo=f4NJ00s3s9CynmsCKY7dNux2rloWnwgvr%2Bn7%2FA0KReq54l%2Bqs3yYt%2FxEki3nst7x2InCGfGkJd01KIOrqYoZJQ%3D%3D&accountinfo=%2C%2C222.219.143.132%2C20260810102457%2C90000001000000050000000000000263%2C%2C-1%2C0%2C1%2C%2C%2C2%2C%2C%2C%2C2%2C-1%2C%2C-1%2C%2C%2C%2C1%2C%2C01000000000000000000000001827021%2CEND&GuardEncType=2&Playtype=1$D
+#EXTINF:-1 tvg-id="cntv-yunnan" tvg-name="云南卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png",云南卫视
+http://hwvod.yn.chinamobile.com/PLTV/88888894/224/3221225821/1.m3u8?
+#EXTINF:-1 tvg-id="cntv-bingtuan" tvg-name="兵团卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86.png",兵团卫视
+https://liveout.btzx.com.cn/62ds9e/yil08g.m3u8
+#EXTINF:-1 tvg-id="cntv-bingtuan" tvg-name="兵团卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86.png",兵团卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_BINGTUAN/G_BINGTUAN.m3u8
+#EXTINF:-1 tvg-id="cntv-bingtuan" tvg-name="兵团卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86.png",兵团卫视
+https://hlsbkmgsplive.miguvideo.com/migu/kailu/btws/51/20250804/01.m3u8?&HlsSubType=&encrypt=
+#EXTINF:-1 tvg-id="cntv-bingtuan" tvg-name="兵团卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86.png",兵团卫视
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226439/index.m3u8
+#EXTINF:-1 tvg-id="cntv-bingtuan" tvg-name="兵团卫视" group-title="卫视频道" tvg-logo="http://epg.112114.xyz/logo/%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86.png",兵团卫视
+http://test5.btzx.com.cn/live/2023bt.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv1" tvg-name="CCTV-1超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-1%E8%B6%85%E6%B8%85.png",CCTV-1超清
+http://hlszymgsplive.miguvideo.com:8080/wd_r2/cctv/cctv1hd/1200/01.m3u8?msisdn=0d34b9f397fbf89321bfbd8524a2a207&mdspid=&spid=699004&netType=0&sid=2201057821&pid=2028597139&timestamp=20270101171913&Channel_ID=0116_2600034600-99000-201600010009102&ProgramID=608807420&ParentNodeID=-99&assertID=2201057821&client_ip=36.133.235.52&SecurityKey=20270101171913&promotionId=&mvid=2201057821&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=3c6f1e5b28e1906dd0c4592ad5bfe7b9&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=442ee3050dfe2d7ea768741c366f69f6$L$i6
+#EXTINF:-1 tvg-id="cntv-cctv1" tvg-name="CCTV-1超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-1%E8%B6%85%E6%B8%85.png",CCTV-1超清
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv1" tvg-name="CCTV-1超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-1%E8%B6%85%E6%B8%85.png",CCTV-1超清
+http://39.134.67.108/PLTV/88888888/224/3221225816/1.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv1" tvg-name="CCTV-1超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-1%E8%B6%85%E6%B8%85.png",CCTV-1超清
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226016/index.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv1" tvg-name="CCTV-1超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-1%E8%B6%85%E6%B8%85.png",CCTV-1超清
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227262/index.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv2" tvg-name="CCTV-2超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-2%E8%B6%85%E6%B8%85.png",CCTV-2超清
+http://pull-hls-f11.douyincdn.com/media/stream-120582480369812140.m3u8?expire=1799309617&sign=7e21472d59e46df6bc52c59e5935f930&exp_hrchy=w1&arch_hrchy=w1&major_anchor_level=common&t_id=037-20261231161337DFF57CE86DB278006E28-lQklPL
+#EXTINF:-1 tvg-id="cntv-cctv2" tvg-name="CCTV-2超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-2%E8%B6%85%E6%B8%85.png",CCTV-2超清
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/cctv/cctv2hd/1500/01.m3u8?msisdn=0c131b1ba3a299e686af003629dca171&mdspid=&spid=699004&netType=0&sid=5500346945&pid=2028597139&timestamp=20270101164500&Channel_ID=0116_2600034600-99000-201600010095629&ProgramID=631780532&ParentNodeID=-99&assertID=5500346945&client_ip=116.130.185.174&SecurityKey=20270101164500&promotionId=&mvid=5101064231&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=45557fa89fdc1b0cd7605c5e912ccd8f&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=66e91155871b8d4b44265e125cb5f944
+#EXTINF:-1 tvg-id="cntv-cctv2" tvg-name="CCTV-2超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-2%E8%B6%85%E6%B8%85.png",CCTV-2超清
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv2" tvg-name="CCTV-2超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-2%E8%B6%85%E6%B8%85.png",CCTV-2超清
+http://39.134.67.108/PLTV/88888888/224/3221225599/1.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv2" tvg-name="CCTV-2超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-2%E8%B6%85%E6%B8%85.png",CCTV-2超清
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225588/index.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv3" tvg-name="CCTV-3超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-3%E8%B6%85%E6%B8%85.png",CCTV-3超清
+http://hlszymgsplive.miguvideo.com:8080/wd_r2/2018/ocn/cctv3hd/2000/01.m3u8?msisdn=6aff79100161d7089531633d7ea2f1fd&mdspid=&spid=699004&netType=0&sid=5500212864&pid=2028597139&timestamp=20270101171547&Channel_ID=0116_2600034600-99000-201600010095934&ProgramID=624878271&ParentNodeID=-99&assertID=5500212864&client_ip=36.138.37.25&SecurityKey=20270101171547&promotionId=&mvid=5100001683&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=1dae266b15c2774729a7a18f6974c65b&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=8dbba3519e4c1b86837c498cf17d162a
+#EXTINF:-1 tvg-id="cntv-cctv3" tvg-name="CCTV-3超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-3%E8%B6%85%E6%B8%85.png",CCTV-3超清
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv3" tvg-name="CCTV-3超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-3%E8%B6%85%E6%B8%85.png",CCTV-3超清
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226614/index.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv3" tvg-name="CCTV-3超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-3%E8%B6%85%E6%B8%85.png",CCTV-3超清
+http://39.134.67.108/PLTV/88888888/224/3221225799/1.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv3" tvg-name="CCTV-3超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-3%E8%B6%85%E6%B8%85.png",CCTV-3超清
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226021/index.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv4" tvg-name="CCTV-4超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-4%E8%B6%85%E6%B8%85.png",CCTV-4超清
+http://hlszymgsplive.miguvideo.com:8080/wd_r2/cctv/cctv4hd/1500/01.m3u8?msisdn=aca6cb528b3e006bb40715effacdedf6&mdspid=&spid=699004&netType=0&sid=5500346947&pid=2028597139&timestamp=20270101171117&Channel_ID=0116_2600034600-99000-201600010006214&ProgramID=631780421&ParentNodeID=-99&assertID=5500346947&client_ip=219.152.90.243&SecurityKey=20270101171117&promotionId=&mvid=5101064235&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=b16b7851b884acd031d3ff43b851c6ce&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=869b83382b08839e85ca2034f440a8ae
+#EXTINF:-1 tvg-id="cntv-cctv4" tvg-name="CCTV-4超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-4%E8%B6%85%E6%B8%85.png",CCTV-4超清
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv4" tvg-name="CCTV-4超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-4%E8%B6%85%E6%B8%85.png",CCTV-4超清
+http://39.134.67.108/PLTV/88888888/224/3221225797/1.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv4" tvg-name="CCTV-4超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-4%E8%B6%85%E6%B8%85.png",CCTV-4超清
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226007/index.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv4" tvg-name="CCTV-4超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-4%E8%B6%85%E6%B8%85.png",CCTV-4超清
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227235/index.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv5" tvg-name="CCTV-5超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-5%E8%B6%85%E6%B8%85.png",CCTV-5超清
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/cctv/cctv5hdnew/1200/01.m3u8?msisdn=7de54e5bc6b1ad0a43c9cd42f89e9f3a&mdspid=&spid=699004&netType=0&sid=5500516171&pid=2028597139&timestamp=20270101164847&Channel_ID=0116_2600034600-99000-201600010017952&ProgramID=641886683&ParentNodeID=-99&assertID=5500516171&client_ip=116.130.185.15&SecurityKey=20270101164847&promotionId=&mvid=5102048712&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=52cc24ef6818cd979d64e90e3b75a800&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=9221f9902b6e7c5f9f8d1937b5acc9aa
+#EXTINF:-1 tvg-id="cntv-cctv5" tvg-name="CCTV-5超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-5%E8%B6%85%E6%B8%85.png",CCTV-5超清
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5-HQ/G_CCTV-5-HQ.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv5" tvg-name="CCTV-5超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-5%E8%B6%85%E6%B8%85.png",CCTV-5超清
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226305/index.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv5" tvg-name="CCTV-5超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-5%E8%B6%85%E6%B8%85.png",CCTV-5超清
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226019/index.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv5" tvg-name="CCTV-5超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-5%E8%B6%85%E6%B8%85.png",CCTV-5超清
+http://39.134.67.108/PLTV/88888888/224/3221225818/1.m3u8
+#EXTINF:-1 tvg-name="欢乐生活" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%AC%A2%E4%B9%90%E7%94%9F%E6%B4%BB.png",欢乐生活
+http://live.zhengzhouyunmei.com/playlist/874.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv6" tvg-name="CCTV-6超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-6%E8%B6%85%E6%B8%85.png",CCTV-6超清
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/2018/ocn/cctv6hd/2000/01.m3u8?msisdn=7de54e5bc6b1ad0a43c9cd42f89e9f3a&mdspid=&spid=699004&netType=0&sid=5500212872&pid=2028597139&timestamp=20270101165004&Channel_ID=0116_2600034600-99000-201600010040578&ProgramID=624878396&ParentNodeID=-99&assertID=5500212872&client_ip=125.39.93.12&SecurityKey=20270101165004&promotionId=&mvid=5100001694&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=9a1f2d9028c13cc9901a87996a10afc3&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=6bcdfc980c2f0daf06519fa80bd48cda
+#EXTINF:-1 tvg-id="cntv-cctv6" tvg-name="CCTV-6超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-6%E8%B6%85%E6%B8%85.png",CCTV-6超清
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv6" tvg-name="CCTV-6超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-6%E8%B6%85%E6%B8%85.png",CCTV-6超清
+http://39.134.67.108/PLTV/88888888/224/3221225814/1.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv6" tvg-name="CCTV-6超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-6%E8%B6%85%E6%B8%85.png",CCTV-6超清
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226010/index.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv7" tvg-name="CCTV-7超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-7%E8%B6%85%E6%B8%85.png",CCTV-7超清
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv7hd/51/01.m3u8?msisdn=7de54e5bc6b1ad0a43c9cd42f89e9f3a&mdspid=&spid=699004&netType=0&sid=5501083622&pid=2028597139&timestamp=20270101164732&Channel_ID=0116_2600034600-99000-201600010074036&ProgramID=673168121&ParentNodeID=-99&assertID=5501083622&client_ip=116.130.185.147&SecurityKey=20270101164732&promotionId=&mvid=5102910278&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=0ac149b976231502408408bb749524c8&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=38b9a5af053472859f234b2404d9e776
+#EXTINF:-1 tvg-id="cntv-cctv7" tvg-name="CCTV-7超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-7%E8%B6%85%E6%B8%85.png",CCTV-7超清
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv7" tvg-name="CCTV-7超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-7%E8%B6%85%E6%B8%85.png",CCTV-7超清
+http://39.134.67.108/PLTV/88888888/224/3221225671/1.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv7" tvg-name="CCTV-7超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-7%E8%B6%85%E6%B8%85.png",CCTV-7超清
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225733/index.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv8" tvg-name="CCTV-8超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-8%E8%B6%85%E6%B8%85.png",CCTV-8超清
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/2018/ocn/cctv8hd/2000/01.m3u8?msisdn=7de54e5bc6b1ad0a43c9cd42f89e9f3a&mdspid=&spid=699004&netType=0&sid=5500212868&pid=2028597139&timestamp=20270101164923&Channel_ID=0116_2600034600-99000-201600010025166&ProgramID=624878356&ParentNodeID=-99&assertID=5500212868&client_ip=125.39.93.183&SecurityKey=20270101164923&promotionId=&mvid=5100001695&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=d4ce0e1beebf6a883da8657eb5e0210c&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=c69269617e9f46703c062be6b4bcba7f
+#EXTINF:-1 tvg-id="cntv-cctv8" tvg-name="CCTV-8超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-8%E8%B6%85%E6%B8%85.png",CCTV-8超清
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv8" tvg-name="CCTV-8超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-8%E8%B6%85%E6%B8%85.png",CCTV-8超清
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226484/index.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv8" tvg-name="CCTV-8超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-8%E8%B6%85%E6%B8%85.png",CCTV-8超清
+http://39.134.67.108/PLTV/88888888/224/3221225795/1.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv8" tvg-name="CCTV-8超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-8%E8%B6%85%E6%B8%85.png",CCTV-8超清
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226008/index.m3u8
+#EXTINF:-1 tvg-id="cntv-cctvjilu" tvg-name="CCTV-9超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-9%E8%B6%85%E6%B8%85.png",CCTV-9超清
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv9hd/51/01.m3u8?msisdn=7de54e5bc6b1ad0a43c9cd42f89e9f3a&mdspid=&spid=699004&netType=0&sid=5501083624&pid=2028597139&timestamp=20270101164646&Channel_ID=0116_2600034600-99000-201600010078475&ProgramID=673168140&ParentNodeID=-99&assertID=5501083624&client_ip=116.130.185.40&SecurityKey=20270101164646&promotionId=&mvid=5102910384&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=ddd0ac583b66f304adc88f3309c5f270&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=93c6a2c967bcef4286e74327df129689
+#EXTINF:-1 tvg-id="cntv-cctvjilu" tvg-name="CCTV-9超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-9%E8%B6%85%E6%B8%85.png",CCTV-9超清
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-9-HQ/G_CCTV-9-HQ.m3u8
+#EXTINF:-1 tvg-id="cntv-cctvjilu" tvg-name="CCTV-9超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-9%E8%B6%85%E6%B8%85.png",CCTV-9超清
+http://39.134.67.108/PLTV/88888888/224/3221225676/1.m3u8
+#EXTINF:-1 tvg-id="cntv-cctvjilu" tvg-name="CCTV-9超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-9%E8%B6%85%E6%B8%85.png",CCTV-9超清
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225734/index.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv10" tvg-name="CCTV-10超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-10%E8%B6%85%E6%B8%85.png",CCTV-10超清
+http://hlszymgsplive.miguvideo.com:8080/wd_r2/2018/ocn/cctv10hd/2000/01.m3u8?msisdn=71ad13a8bbdae913084726d2e9064c5b&mdspid=&spid=699004&netType=0&sid=5500212874&pid=2028597139&timestamp=20270101165948&Channel_ID=0116_2600034600-99000-201600010084297&ProgramID=624878405&ParentNodeID=-99&assertID=5500212874&client_ip=36.134.130.239&SecurityKey=20270101165948&promotionId=&mvid=5100001696&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=8cc995bafe8a33d832a254b18b89e464&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=7e9e1891617e1df2d9fa2a0988eb233d
+#EXTINF:-1 tvg-id="cntv-cctv10" tvg-name="CCTV-10超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-10%E8%B6%85%E6%B8%85.png",CCTV-10超清
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-10-HQ/G_CCTV-10-HQ.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv10" tvg-name="CCTV-10超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-10%E8%B6%85%E6%B8%85.png",CCTV-10超清
+http://39.134.67.108/PLTV/88888888/224/3221225677/1.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv10" tvg-name="CCTV-10超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-10%E8%B6%85%E6%B8%85.png",CCTV-10超清
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225603/index.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv11" tvg-name="CCTV-11超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-11%E8%B6%85%E6%B8%85.png",CCTV-11超清
+http://hlszymgsplive.miguvideo.com:8080/migu/kailu/cctv11hd/51/20200103/01.m3u8?msisdn=71ad13a8bbdae913084726d2e9064c5b&mdspid=&spid=699004&netType=0&sid=5500988610&pid=2028597139&timestamp=20270101165830&Channel_ID=0116_2600034600-99000-201600010031219&ProgramID=667987558&ParentNodeID=-99&assertID=5500988610&client_ip=27.38.186.179&SecurityKey=20270101165830&promotionId=&mvid=5102751362&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=148527190bd68420073a87667af7e7b7&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=4dfa6f3127e6038ef5586ef25b1b02b7
+#EXTINF:-1 tvg-id="cntv-cctv11" tvg-name="CCTV-11超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-11%E8%B6%85%E6%B8%85.png",CCTV-11超清
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv11" tvg-name="CCTV-11超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-11%E8%B6%85%E6%B8%85.png",CCTV-11超清
+http://39.134.67.108/PLTV/88888888/224/3221225517/1.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv11" tvg-name="CCTV-11超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-11%E8%B6%85%E6%B8%85.png",CCTV-11超清
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225597/index.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv12" tvg-name="CCTV-12超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-12%E8%B6%85%E6%B8%85.png",CCTV-12超清
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv12hd/51/01.m3u8?msisdn=7de54e5bc6b1ad0a43c9cd42f89e9f3a&mdspid=&spid=699004&netType=0&sid=5501083627&pid=2028597139&timestamp=20270101164614&Channel_ID=0116_2600034600-99000-201600010083086&ProgramID=673168185&ParentNodeID=-99&assertID=5501083627&client_ip=116.130.185.198&SecurityKey=20270101164614&promotionId=&mvid=5102910389&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=1194e0d8bcbdd95d367bde7531e07e77&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=3fcf0365385bca8618dd554a633375d4
+#EXTINF:-1 tvg-id="cntv-cctv12" tvg-name="CCTV-12超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-12%E8%B6%85%E6%B8%85.png",CCTV-12超清
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-12-HQ/G_CCTV-12-HQ.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv12" tvg-name="CCTV-12超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-12%E8%B6%85%E6%B8%85.png",CCTV-12超清
+http://39.134.67.108/PLTV/88888888/224/3221225669/1.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv12" tvg-name="CCTV-12超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-12%E8%B6%85%E6%B8%85.png",CCTV-12超清
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225731/index.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv13" tvg-name="CCTV-13超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-13%E8%B6%85%E6%B8%85.png",CCTV-13超清
+http://pull-hls-f26.douyinliving.com/media/stream-697171293290365778.m3u8?expire=6b400b2e&sign=319136add1a42a691e8528fb7ed0281e&s_anchor=1&arch_hrchy=s2&major_anchor_level=vip&t_id=037-2027010106011791B5A10C69DAB65D4341-GlsSVB
+#EXTINF:-1 tvg-id="cntv-cctv13" tvg-name="CCTV-13超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-13%E8%B6%85%E6%B8%85.png",CCTV-13超清
+http://pull-hls-f26.douyinliving.com/media/stream-697175545986417490.m3u8?expire=6b40add9&sign=8999d548520959501629455558e965b4&arch_hrchy=s2&s_anchor=1&major_anchor_level=vip&t_id=037-20270101173520E6632C4FE8F878659682-IPaXqh
+#EXTINF:-1 tvg-id="cntv-cctv13" tvg-name="CCTV-13超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-13%E8%B6%85%E6%B8%85.png",CCTV-13超清
+http://hlszymgsplive.miguvideo.com:8080/envivo_x/2018/SD/cctv13/2000/01.m3u8?msisdn=b6d291674b1c143f8c8884f56a436568&mdspid=&spid=699004&netType=0&sid=2202208864&pid=2028597139&timestamp=20270101170149&Channel_ID=0116_2600034600-99000-201600010033544&ProgramID=608807423&ParentNodeID=-99&assertID=2202208864&client_ip=36.133.192.251&SecurityKey=20270101170149&promotionId=&mvid=2202208864&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=7f9dc85b2a4f23c5b03d83238aca02c8&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=fb880096a6db646419039ad94ef4cbec
+#EXTINF:-1 tvg-id="cntv-cctv13" tvg-name="CCTV-13超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-13%E8%B6%85%E6%B8%85.png",CCTV-13超清
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv13" tvg-name="CCTV-13超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-13%E8%B6%85%E6%B8%85.png",CCTV-13超清
+http://39.134.67.108/PLTV/88888888/224/3221225812/1.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv13" tvg-name="CCTV-13超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-13%E8%B6%85%E6%B8%85.png",CCTV-13超清
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226011/index.m3u8
+#EXTINF:-1 tvg-id="cntv-cctvchild" tvg-name="CCTV-14超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-14%E8%B6%85%E6%B8%85.png",CCTV-14超清
+http://hlszymgsplive.miguvideo.com:8080/wd_r2/2018/ocn/cctv14hd/2000/01.m3u8?msisdn=a65fbf16a36730c20be8be7d85f68555&mdspid=&spid=699004&netType=0&sid=5500212875&pid=2028597139&timestamp=20270101170052&Channel_ID=0116_2600034600-99000-201600010001661&ProgramID=624878440&ParentNodeID=-99&assertID=5500212875&client_ip=36.134.130.64&SecurityKey=20270101170052&promotionId=&mvid=5100001697&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=bb3f78e970b212f8f14736ae3693a095&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=8b30d881be27329c24ff8eceab67ace6
+#EXTINF:-1 tvg-id="cntv-cctvchild" tvg-name="CCTV-14超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-14%E8%B6%85%E6%B8%85.png",CCTV-14超清
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8
+#EXTINF:-1 tvg-id="cntv-cctvchild" tvg-name="CCTV-14超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-14%E8%B6%85%E6%B8%85.png",CCTV-14超清
+http://39.134.67.108/PLTV/88888888/224/3221225674/1.m3u8
+#EXTINF:-1 tvg-id="cntv-cctvchild" tvg-name="CCTV-14超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-14%E8%B6%85%E6%B8%85.png",CCTV-14超清
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225732/index.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv15" tvg-name="CCTV-15超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-15%E8%B6%85%E6%B8%85.png",CCTV-15超清
+http://hlszymgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv15hd/51/01.m3u8?msisdn=71ad13a8bbdae913084726d2e9064c5b&mdspid=&spid=699004&netType=0&sid=5501083628&pid=2028597139&timestamp=20270101165759&Channel_ID=0116_2600034600-99000-201600010096421&ProgramID=673168223&ParentNodeID=-99&assertID=5501083628&client_ip=36.134.130.180&SecurityKey=20270101165759&promotionId=&mvid=5102910391&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=7e5bae623f1e5cd1b6be3ceb2446558c&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=8d7dc2258f462e813f7d8b6816942b5b
+#EXTINF:-1 tvg-id="cntv-cctv15" tvg-name="CCTV-15超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-15%E8%B6%85%E6%B8%85.png",CCTV-15超清
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv15" tvg-name="CCTV-15超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-15%E8%B6%85%E6%B8%85.png",CCTV-15超清
+http://39.134.67.108/PLTV/88888888/224/3221225513/1.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv15" tvg-name="CCTV-15超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-15%E8%B6%85%E6%B8%85.png",CCTV-15超清
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225601/index.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv16" tvg-name="CCTV-16超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-16%E8%B6%85%E6%B8%85.png",CCTV-16超清
+http://38.75.136.137:98/gslb/dsdqpub/cctv16hd.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="cntv-cctv16" tvg-name="CCTV-16超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-16%E8%B6%85%E6%B8%85.png",CCTV-16超清
+http://39.136.34.83/wh7f454c46tw4208334097_1010666651/gslbserv.iptv.nm.chinamobile.com/PLTV/88888890/224/3221226300/01.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="cntv-cctv16" tvg-name="CCTV-16超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-16%E8%B6%85%E6%B8%85.png",CCTV-16超清
+http://39.136.34.83:80/gslbserv.iptv.nm.chinamobile.com/PLTV/88888890/224/3221226300/1.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="cntv-cctv16" tvg-name="CCTV-16超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-16%E8%B6%85%E6%B8%85.png",CCTV-16超清
+http://39.136.34.83/gslbserv.iptv.nm.chinamobile.com/PLTV/88888890/224/3221226300/10000100000000060000000000987372_0.smil/01.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="cntv-cctv16" tvg-name="CCTV-16超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-16%E8%B6%85%E6%B8%85.png",CCTV-16超清
+http://39.134.67.108/PLTV/88888888/224/3221225893/1.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv16" tvg-name="CCTV-16超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-16%E8%B6%85%E6%B8%85.png",CCTV-16超清
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226100/index.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv17" tvg-name="CCTV-17超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-17%E8%B6%85%E6%B8%85.png",CCTV-17超清
+http://pull-hls-f11.douyincdn.com/media/stream-697171075590259372.m3u8?expire=1799380214&sign=0794cddd9a0bd94b939bfbaa50e6c6ea&arch_hrchy=w1&exp_hrchy=w1&major_anchor_level=common&t_id=037-20270101115013B84CFC03A4E9535A15AA-BQFS2P
+#EXTINF:-1 tvg-id="cntv-cctv17" tvg-name="CCTV-17超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-17%E8%B6%85%E6%B8%85.png",CCTV-17超清
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv17hd/51/01.m3u8?msisdn=0c131b1ba3a299e686af003629dca171&mdspid=&spid=699004&netType=0&sid=5501083631&pid=2028597139&timestamp=20270101164531&Channel_ID=0116_2600034600-99000-201600010077722&ProgramID=673168256&ParentNodeID=-99&assertID=5501083631&client_ip=116.130.185.58&SecurityKey=20270101164531&promotionId=&mvid=5102910396&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=b5a0cedb6995e3d592f1bd4bbc288e58&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=3577d3d77357e473183e40ac68d97feb
+#EXTINF:-1 tvg-id="cntv-cctv17" tvg-name="CCTV-17超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-17%E8%B6%85%E6%B8%85.png",CCTV-17超清
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv17" tvg-name="CCTV-17超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-17%E8%B6%85%E6%B8%85.png",CCTV-17超清
+http://39.134.67.108/PLTV/88888888/224/3221225708/1.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv17" tvg-name="CCTV-17超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-17%E8%B6%85%E6%B8%85.png",CCTV-17超清
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225765/index.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv5plus" tvg-name="CCTV-5+超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-5%2B%E8%B6%85%E6%B8%85.png",CCTV-5+超清
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/cctv/cctv5plusnew/1200/01.m3u8?msisdn=7de54e5bc6b1ad0a43c9cd42f89e9f3a&mdspid=&spid=699004&netType=0&sid=5500516288&pid=2028597139&timestamp=20270101164813&Channel_ID=0116_2600034600-99000-201600010003997&ProgramID=641886773&ParentNodeID=-99&assertID=5500516288&client_ip=116.130.185.6&SecurityKey=20270101164813&promotionId=&mvid=5102048803&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=5641b206999558f97013887c9cb73084&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=d3bbdf43f2ab211115d7602da7c5242d
+#EXTINF:-1 tvg-id="cntv-cctv5plus" tvg-name="CCTV-5+超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-5%2B%E8%B6%85%E6%B8%85.png",CCTV-5+超清
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226477/index.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv5plus" tvg-name="CCTV-5+超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-5%2B%E8%B6%85%E6%B8%85.png",CCTV-5+超清
+http://39.134.67.108/PLTV/88888888/224/3221225507/1.m3u8
+#EXTINF:-1 tvg-id="cntv-cctv5plus" tvg-name="CCTV-5+超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/CCTV-5%2B%E8%B6%85%E6%B8%85.png",CCTV-5+超清
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225603/index.m3u8
+#EXTINF:-1 tvg-id="cntv-hunan" tvg-name="湖南卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",湖南卫视超清
+http://112.89.33.6/PLTV/88888973/224/3221225716/10000100000000060000000000334645_0.smil/01.m3u8?fmt=ts2hls,504,01.m3u8,0,7859,0,0&accountinfo=Wti4h1vlszvIgmJ2Rn+JT30YqhIlb959YafU65xwPQuFI6KpBBcFipVQNWSpm9U4cljBwkAKGt2Lq1W8IgjWjgzcX+uhk0/ut3dCvLMCowmYFxT4GHZGgEnkV4czc5R/:20181110091937,END&GuardEncType=2$L
+#EXTINF:-1 tvg-id="cntv-hunan" tvg-name="湖南卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",湖南卫视超清
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HUNAN-HQ/G_HUNAN-HQ.m3u8
+#EXTINF:-1 tvg-id="cntv-hunan" tvg-name="湖南卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",湖南卫视超清
+http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
+#EXTINF:-1 tvg-id="cntv-hunan" tvg-name="湖南卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",湖南卫视超清
+http://182.150.112.112:2025/hls/57/index.m3u8
+#EXTINF:-1 tvg-id="cntv-hunan" tvg-name="湖南卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",湖南卫视超清
+https://hlsbkmgsplive.miguvideo.com/wd-hunanhd-2500/01.m3u8?&HlsSubType=&encrypt=
+#EXTINF:-1 tvg-id="cntv-hunan" tvg-name="湖南卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",湖南卫视超清
+https://hlsbkmgsplive.miguvideo.com/wd-hunanhd-1200/01.m3u8?&HlsSubType=&encrypt=
+#EXTINF:-1 tvg-id="cntv-hunan" tvg-name="湖南卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",湖南卫视超清
+http://tvgslb.hn.chinamobile.com:8089/180000001002/00000001000000000064000000308827/main.m3u8
+#EXTINF:-1 tvg-id="cntv-hunan" tvg-name="湖南卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",湖南卫视超清
+http://tvgslb.hn.chinamobile.com:8089/180000001001/00000001000000000010000000040382/main.m3u8
+#EXTINF:-1 tvg-id="cntv-hunan" tvg-name="湖南卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",湖南卫视超清
+http://gslbserv.taipan.hna.bcs.ottcn.com:8089/000000001000/1000000001000009115/1.m3u8?channel-id=ystenlive&Contentid=1000000001000009115&livemode=1
+#EXTINF:-1 tvg-id="cntv-hunan" tvg-name="湖南卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",湖南卫视超清
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225610/index.m3u8
+#EXTINF:-1 tvg-id="cntv-hunan" tvg-name="湖南卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",湖南卫视超清
+rtsp://124.152.128.50/PLTV/88888910/224/3221225574/10000100000000060000000000107354_0.smil
+#EXTINF:-1 tvg-id="cztv-26" tvg-name="浙江卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",浙江卫视超清
+http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
+#EXTINF:-1 tvg-id="cztv-26" tvg-name="浙江卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",浙江卫视超清
+http://ali-xwl.cztv.com/live/channel01720Plxw.m3u8
+#EXTINF:-1 tvg-id="cztv-26" tvg-name="浙江卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",浙江卫视超清
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_ZHEJIANG-HQ/G_ZHEJIANG-HQ.m3u8
+#EXTINF:-1 tvg-id="cztv-26" tvg-name="浙江卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",浙江卫视超清
+http://124.90.44.40:6060/010/2/00000001000000060000000000000392?virtualDomain=010.live_hls.zte.com$L
+#EXTINF:-1 tvg-id="cztv-26" tvg-name="浙江卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",浙江卫视超清
+http://39.134.67.108/PLTV/88888888/224/3221225959/1.m3u8
+#EXTINF:-1 tvg-id="cztv-26" tvg-name="浙江卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",浙江卫视超清
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225612/index.m3u8
+#EXTINF:-1 tvg-id="migu-623899368" tvg-name="江苏卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",江苏卫视超清
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/cctv/jiangsuhd/1200/01.m3u8?msisdn=384a546350d6b1868c3b6d3991b3b60f&mdspid=&spid=699067&netType=0&sid=5500199408&pid=2028597139&timestamp=20270101164358&Channel_ID=0116_2600034600-99000-201600010096770&ProgramID=623899368&ParentNodeID=-99&assertID=5500199408&client_ip=61.240.29.101&SecurityKey=20270101164358&promotionId=&mvid=5100156802&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=484ba644bbd7de446d5a7b76fb2a8062&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=1720eb6fba762227de4515b9bf375870
+#EXTINF:-1 tvg-id="migu-623899368" tvg-name="江苏卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",江苏卫视超清
+https://litchi-play-encrypted-site.jstv.com/applive/jswspro.m3u8
+#EXTINF:-1 tvg-id="migu-623899368" tvg-name="江苏卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",江苏卫视超清
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGSU-HQ/G_JIANGSU-HQ.m3u8
+#EXTINF:-1 tvg-id="migu-623899368" tvg-name="江苏卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",江苏卫视超清
+https://hlsbkmgsplive.miguvideo.com/migu/kailu/jswshd265/55/20200407/01.m3u8?&HlsSubType=&encrypt=
+#EXTINF:-1 tvg-id="migu-623899368" tvg-name="江苏卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",江苏卫视超清
+http://ott.mobaibox.com/PLTV/1/224/3221227585/1.m3u8
+#EXTINF:-1 tvg-id="migu-623899368" tvg-name="江苏卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",江苏卫视超清
+http://112.86.202.37:8112/JSBC_iptv/C10000015@JSBC$L
+#EXTINF:-1 tvg-id="migu-623899368" tvg-name="江苏卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",江苏卫视超清
+http://39.134.67.108/PLTV/88888888/224/3221225938/1.m3u8
+#EXTINF:-1 tvg-id="migu-623899368" tvg-name="江苏卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",江苏卫视超清
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225613/index.m3u8
+#EXTINF:-1 tvg-id="migu-623899368" tvg-name="江苏卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",江苏卫视超清
+http://zv6.ott.mobaibox.com:6060/gitv/live1/G_JIANGSU-HD-265-5M/G_JIANGSU-HD-265-5M
+#EXTINF:-1 tvg-id="cntv-btv1" tvg-name="北京卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",北京卫视超清
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/bjws/51/20251127/01.m3u8?msisdn=384a546350d6b1868c3b6d3991b3b60f&mdspid=&spid=600697&netType=0&sid=5910022306&pid=2028597139&timestamp=20270101164244&Channel_ID=0116_2600034600-99000-201600010071131&ProgramID=630287636&ParentNodeID=-99&assertID=5910022306&client_ip=61.240.29.4&SecurityKey=20270101164244&promotionId=&mvid=5101042960&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=e8d3f04d79ff533358a947e28a45b8e6&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=f957580d96ff51e0c4cb42f7bad00312
+#EXTINF:-1 tvg-id="cntv-btv1" tvg-name="北京卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",北京卫视超清
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_BEIJING-HQ/G_BEIJING-HQ.m3u8
+#EXTINF:-1 tvg-id="cntv-btv1" tvg-name="北京卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",北京卫视超清
+http://39.134.67.108/PLTV/88888888/224/3221225931/1.m3u8
+#EXTINF:-1 tvg-id="cntv-btv1" tvg-name="北京卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",北京卫视超清
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225728/index.m3u8
+#EXTINF:-1 tvg-id="cntv-shenzhen" tvg-name="深圳卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",深圳卫视超清
+http://120.87.19.109:80/PLTV/88888973/224/3221225708/10000100000000060000000000334657_0.smil/01.m3u8?fmt=ts2hls,244,01.m3u8&accountinfo=UoQbCSdhOfs+Fhzpjb+WON1faRQ9pU15SBx6EULzJM/q63EjPL5/UXSVfEKzDq3xZox2lUBTeY7VmKWJJTAIBAWZ1F4+6A1eDkDeh5XZlpvpn23wIF+ldb6dnBPa8zHj,END&tenantId=8601$L
+#EXTINF:-1 tvg-id="cntv-shenzhen" tvg-name="深圳卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",深圳卫视超清
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHENZHEN-HQ/G_SHENZHEN-HQ.m3u8
+#EXTINF:-1 tvg-id="cntv-shenzhen" tvg-name="深圳卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",深圳卫视超清
+http://38.75.136.137:98/gslb/dsdqpub/szwshd.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="cntv-shenzhen" tvg-name="深圳卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",深圳卫视超清
+http://39.134.67.108/PLTV/88888888/224/3221225943/1.m3u8
+#EXTINF:-1 tvg-id="cntv-shenzhen" tvg-name="深圳卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",深圳卫视超清
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225739/index.m3u8
+#EXTINF:-1 tvg-id="migu-947472496" tvg-name="湖北卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",湖北卫视超清
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/2018/ocn/hubeiwshd/2000/01.m3u8?msisdn=c68c35d07d4016a630add90969c9596f&mdspid=&spid=600633&netType=0&sid=5910022163&pid=2028597139&timestamp=20270101164152&Channel_ID=0116_2600034600-99000-201600010018593&ProgramID=947472496&ParentNodeID=-99&assertID=5910022163&client_ip=61.240.29.204&SecurityKey=20270101164152&promotionId=&mvid=5900004355&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=4c37875e6061f8fcd91885f90c8cbdab&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=033998236fbdf16468ab5718f94f5d17
+#EXTINF:-1 tvg-id="migu-947472496" tvg-name="湖北卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",湖北卫视超清
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HUBEI-HQ/G_HUBEI-HQ.m3u8
+#EXTINF:-1 tvg-id="migu-947472496" tvg-name="湖北卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",湖北卫视超清
+http://by4.nty.tv189.cn/live/tm-dxhbws-4000k.m3u8
+#EXTINF:-1 tvg-id="migu-947472496" tvg-name="湖北卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",湖北卫视超清
+http://39.134.67.108/PLTV/88888888/224/3221225975/1.m3u8
+#EXTINF:-1 tvg-id="migu-947472496" tvg-name="湖北卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",湖北卫视超清
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225627/index.m3u8
+#EXTINF:-1 tvg-id="migu-608831231" tvg-name="广东卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",广东卫视超清
+http://hlsztemgsplive.miguvideo.com:8080/ws_w/2018/gdws/gdws711/1000/01.m3u8?msisdn=384a546350d6b1868c3b6d3991b3b60f&mdspid=&spid=699054&netType=0&sid=2202428795&pid=2028597139&timestamp=20270101164431&Channel_ID=0116_2600034600-99000-201600010024479&ProgramID=608831231&ParentNodeID=-99&assertID=2202428795&client_ip=116.130.185.162&SecurityKey=20270101164431&promotionId=&mvid=2202428795&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=fdc88d73f00dde20e331b32fc6fedd22&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=21905eb8e7712c2b41d8bf24267f1d8c
+#EXTINF:-1 tvg-id="migu-608831231" tvg-name="广东卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",广东卫视超清
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGDONG-HQ/G_GUANGDONG-HQ.m3u8
+#EXTINF:-1 tvg-id="migu-608831231" tvg-name="广东卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",广东卫视超清
+http://by4.nty.tv189.cn/live/tm-ysgdws-4000k.m3u8
+#EXTINF:-1 tvg-id="migu-608831231" tvg-name="广东卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",广东卫视超清
+http://39.134.67.108/PLTV/88888888/224/3221225966/1.m3u8
+#EXTINF:-1 tvg-id="migu-608831231" tvg-name="广东卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",广东卫视超清
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226248/index.m3u8
+#EXTINF:-1 tvg-id="cntv-tianjin" tvg-name="天津卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",天津卫视超清
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_TIANJIN-HQ/G_TIANJIN-HQ.m3u8
+#EXTINF:-1 tvg-id="cntv-tianjin" tvg-name="天津卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",天津卫视超清
+http://38.75.136.137:98/gslb/dsdqpub/tjwshd.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="cntv-tianjin" tvg-name="天津卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",天津卫视超清
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225740/index.m3u8
+#EXTINF:-1 tvg-id="iql-24" tvg-name="山东卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",山东卫视超清
+http://119.187.121.178:8091/PLTV/88888888/224/3221225869/10000100000000060000000000219044_0.smil/01.m3u8?fmt=ts2hls,0,01.m3u8
+#EXTINF:-1 tvg-id="iql-24" tvg-name="山东卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",山东卫视超清
+rtsp://223.99.188.13/PLTV/88888888/224/3221225847/10000100000000060000000001379675_0.smil
+#EXTINF:-1 tvg-id="iql-24" tvg-name="山东卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",山东卫视超清
+http://39.134.67.108/PLTV/88888888/224/3221226456/index.m3u8
+#EXTINF:-1 tvg-id="iql-24" tvg-name="山东卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",山东卫视超清
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226456/index.m3u8
+#EXTINF:-1 tvg-id="iql-24" tvg-name="山东卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",山东卫视超清
+rtsp://60.212.114.219:1554/iptv/import/Tvod/iptv/001/001/ch15050916441119736372.rsc/48066_Uni.sdp$L
+#EXTINF:-1 tvg-id="kknews-1" tvg-name="东方卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",东方卫视超清
+http://hlsztemgsplive.miguvideo.com:8080/wd_r4/dfl/dongfangwshd/1200/01.m3u8?msisdn=384a546350d6b1868c3b6d3991b3b60f&mdspid=&spid=600697&netType=0&sid=5910022185&pid=2028597139&timestamp=20270101164322&Channel_ID=0116_2600034600-99000-201600010098176&ProgramID=651632648&ParentNodeID=-99&assertID=5910022185&client_ip=61.240.29.244&SecurityKey=20270101164322&promotionId=&mvid=5100043384&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=a9dea31a5b27f3c242a1741311273de6&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=2b59ebf1f4fcd56f0dea6af205cda41a
+#EXTINF:-1 tvg-id="kknews-1" tvg-name="东方卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",东方卫视超清
+http://by4.nty.tv189.cn/live/tm-xpdfws-4000k.m3u8
+#EXTINF:-1 tvg-id="kknews-1" tvg-name="东方卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",东方卫视超清
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_DONGFANG-HQ/G_DONGFANG-HQ.m3u8
+#EXTINF:-1 tvg-id="kknews-1" tvg-name="东方卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",东方卫视超清
+http://39.134.67.108/PLTV/88888888/224/3221225942/1.m3u8
+#EXTINF:-1 tvg-id="kknews-1" tvg-name="东方卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",东方卫视超清
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225735/index.m3u8
+#EXTINF:-1 tvg-id="cntv-anhui" tvg-name="安徽卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",安徽卫视超清
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_ANHUI-HQ/G_ANHUI-HQ.m3u8
+#EXTINF:-1 tvg-id="cntv-anhui" tvg-name="安徽卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",安徽卫视超清
+http://114.242.62.109:888/hls/31/index.m3u8
+#EXTINF:-1 tvg-id="cntv-anhui" tvg-name="安徽卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",安徽卫视超清
+http://38.75.136.137:98/gslb/dsdqpub/ahwshd.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="cntv-anhui" tvg-name="安徽卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",安徽卫视超清
+http://39.134.67.108/PLTV/88888888/224/3221225925/1.m3u8
+#EXTINF:-1 tvg-id="cntv-anhui" tvg-name="安徽卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",安徽卫视超清
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226391/index.m3u8
+#EXTINF:-1 tvg-id="cntv-liaoning" tvg-name="辽宁卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E8%BE%BD%E5%AE%81%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",辽宁卫视超清
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/2018/ocn/liaoningwshd/2000/01.m3u8?msisdn=057fdeaaa26d8ea594e429c9f5b01b3b&mdspid=&spid=600572&netType=0&sid=5910022198&pid=2028597139&timestamp=20270101163847&Channel_ID=0116_2600034600-99000-201600010096193&ProgramID=630291707&ParentNodeID=-99&assertID=5910022198&client_ip=61.240.29.29&SecurityKey=20270101163847&promotionId=&mvid=5101043014&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=5633c804714863a09f4415730f6e7db0&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=f3858d418f4beb82cb3ee6b52bd78709
+#EXTINF:-1 tvg-id="cntv-liaoning" tvg-name="辽宁卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E8%BE%BD%E5%AE%81%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",辽宁卫视超清
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_LIAONING-HQ/G_LIAONING-HQ.m3u8
+#EXTINF:-1 tvg-id="cntv-liaoning" tvg-name="辽宁卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E8%BE%BD%E5%AE%81%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",辽宁卫视超清
+https://hlsbkmgsplive.miguvideo.com/migu/kailu/lnwshd265/54/20200407/01.m3u8?&HlsSubType=&encrypt=
+#EXTINF:-1 tvg-id="cntv-heilongjiang" tvg-name="黑龙江卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",黑龙江卫视超清
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/nxjj/51/20251225/01.m3u8?msisdn=057fdeaaa26d8ea594e429c9f5b01b3b&mdspid=&spid=600697&netType=0&sid=5910022409&pid=2028597139&timestamp=20270101163920&Channel_ID=0116_2600034600-99000-201600010095033&ProgramID=738906901&ParentNodeID=-99&assertID=5910022409&client_ip=61.240.29.162&SecurityKey=20270101163920&promotionId=&mvid=5900004349&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=af1b315b4a33c5648895bd1648354ae2&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=3de18e9248ee22fb297aad991b56ace0
+#EXTINF:-1 tvg-id="cntv-heilongjiang" tvg-name="黑龙江卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",黑龙江卫视超清
+https://idclive.hljtv.com:4430/live/hljws_own.m3u8
+#EXTINF:-1 tvg-id="cntv-heilongjiang" tvg-name="黑龙江卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",黑龙江卫视超清
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEILONGJIANG-HQ/G_HEILONGJIANG-HQ.m3u8
+#EXTINF:-1 tvg-id="cntv-heilongjiang" tvg-name="黑龙江卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",黑龙江卫视超清
+http://182.150.112.112:2025/hls/66/index.m3u8
+#EXTINF:-1 tvg-id="cntv-heilongjiang" tvg-name="黑龙江卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",黑龙江卫视超清
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226327/index.m3u8
+#EXTINF:-1 tvg-id="migu-738906889" tvg-name="吉林卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",吉林卫视超清
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JILIN-HQ/G_JILIN-HQ.m3u8
+#EXTINF:-1 tvg-id="migu-738906889" tvg-name="吉林卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",吉林卫视超清
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226397/index.m3u8
+#EXTINF:-1 tvg-id="migu-738906889" tvg-name="吉林卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",吉林卫视超清
+rtsp://139.215.98.88/PLTV/88888888/224/3221225835/10000100000000060000000014698360_0.smil$L
+#EXTINF:-1 tvg-id="cntv-sichuan" tvg-name="四川卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",四川卫视超清
+http://live2.rxip.sc96655.com/live/scwsH265_4000.m3u8?E=1705159521&U=8ef008e8-6af1-4126-88d6-ab2793cb12da&A=1&K=9&P=011&S=
+#EXTINF:-1 tvg-id="cntv-sichuan" tvg-name="四川卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",四川卫视超清
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SICHUAN-HQ/G_SICHUAN-HQ.m3u8
+#EXTINF:-1 tvg-id="cntv-sichuan" tvg-name="四川卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",四川卫视超清
+http://39.134.67.108/PLTV/88888888/224/3221225970/1.m3u8
+#EXTINF:-1 tvg-id="cntv-sichuan" tvg-name="四川卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",四川卫视超清
+http://60.255.240.247:8090/live/scwsH265_4000.m3u8
+#EXTINF:-1 tvg-id="cntv-sichuan" tvg-name="四川卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",四川卫视超清
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226338/index.m3u8
+#EXTINF:-1 tvg-id="cntv-chongqing" tvg-name="重庆卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",重庆卫视超清
+https://cqonsitecdn.cbgcloud.com/qf6jl2/m5a04n.m3u8
+#EXTINF:-1 tvg-id="cntv-chongqing" tvg-name="重庆卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",重庆卫视超清
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CHONGQING-HQ/G_CHONGQING-HQ.m3u8
+#EXTINF:-1 tvg-id="cntv-chongqing" tvg-name="重庆卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",重庆卫视超清
+http://38.75.136.137:98/gslb/dsdqpub/cqwshd.m3u8?auth=testpub
+#EXTINF:-1 tvg-id="cntv-chongqing" tvg-name="重庆卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",重庆卫视超清
+rtsp://123.147.112.150:554/04000001/01000000004000000000000000000365?AuthInfo=xxx&userid=$L
+#EXTINF:-1 tvg-id="cntv-chongqing" tvg-name="重庆卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",重庆卫视超清
+http://39.134.67.108/PLTV/88888888/224/3221225963/1.m3u8
+#EXTINF:-1 tvg-id="cntv-chongqing" tvg-name="重庆卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",重庆卫视超清
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225618/index.m3u8
+#EXTINF:-1 tvg-id="cntv-chongqing" tvg-name="重庆卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",重庆卫视超清
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226409/index.m3u8
+#EXTINF:-1 tvg-id="cntv-hebei" tvg-name="河北卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",河北卫视超清
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEBEI-HQ/G_HEBEI-HQ.m3u8
+#EXTINF:-1 tvg-id="cntv-hebei" tvg-name="河北卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",河北卫视超清
+http://39.134.67.108/PLTV/88888888/224/3221225961/1.m3u8
+#EXTINF:-1 tvg-id="cntv-hebei" tvg-name="河北卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",河北卫视超清
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226406/index.m3u8
+#EXTINF:-1 tvg-id="cntv-guizhou" tvg-name="贵州卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",贵州卫视超清
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUIZHOU-HQ/G_GUIZHOU-HQ.m3u8
+#EXTINF:-1 tvg-id="cntv-guizhou" tvg-name="贵州卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",贵州卫视超清
+http://39.134.67.108/PLTV/88888888/224/3221225974/1.m3u8
+#EXTINF:-1 tvg-id="cntv-guizhou" tvg-name="贵州卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",贵州卫视超清
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226474/index.m3u8
+#EXTINF:-1 tvg-id="cntv-dongnan" tvg-name="东南卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",东南卫视超清
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_DONGNAN-HQ/G_DONGNAN-HQ.m3u8
+#EXTINF:-1 tvg-id="cntv-dongnan" tvg-name="东南卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",东南卫视超清
+rtsp://112.111.36.140/PLTV/88888909/224/3221225774/10000100000000060000000001423288_0.smil?rrsip=220.200.30.136,rrsip=112.111.36.140,rrsip=220.200.30.136&zoneoffset=480&icpid=113&limitflux=-1&limitdur=-1&tenantId=8601&GuardEncType=2&accountinfo=%7E%7EV2.0%7EL4dCrxX0kObW9IvBbekoOA1651f1550fb3b33d5705b34e0be41378%7EK5htgoe84g7T8OZem7TbEJZekwJKcbDucLaZF1gVRz9hBzgnu9I0ItXHdBmYO3cv272PGXCH0sD_HPMW7HgMFnry3bhe7VcAV-_gHbfHLM448af63856f583bbff529cf9c2625679c%7EExtInfogGrI6ORmt0nE8dlyZNriywf13d7fcac6767a759e40936f6a91c0e6%3A20260311225515%2C312115%2C175.42.248.124%2C20260311225515%2CBESTV002000000050000000000004989%2C312115%2C-1%2C0%2C1%2C%2C%2C7%2C%2C%2C%2C4%2C%2C10000100000000060000000001423288_0%2CEND$L
+#EXTINF:-1 tvg-id="cntv-dongnan" tvg-name="东南卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",东南卫视超清
+http://27.148.240.185/PLTV/88888888/224/3221226835/1.m3u8$D
+#EXTINF:-1 tvg-id="cntv-dongnan" tvg-name="东南卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",东南卫视超清
+http://ott.fj.chinamobile.com/PLTV/88888888/224/3221227156/index.m3u8
+#EXTINF:-1 tvg-id="cntv-dongnan" tvg-name="东南卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",东南卫视超清
+http://by4.nty.tv189.cn/live/tm-dxdnws-4000k.m3u8
+#EXTINF:-1 tvg-id="cntv-dongnan" tvg-name="东南卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",东南卫视超清
+rtsp://36.250.89.20:554/PLTV/88888909/224/3221225774/10000100000000060000000001423288_0.smil?rrsip=220.200.30.136,rrsip=112.111.36.140,rrsip=220.200.30.136&zoneoffset=480&icpid=113&limitflux=-1&limitdur=-1&tenantId=8601&GuardEncType=2&accountinfo=~~V2.0~8bA4PUrQjpahxwA4z1NOgg6e1506a28988fe456e4468176cd63b01~hFpYIqvhB_EJM7wGicaTsH3DJZNLWnG1Ca2E5HVTniOviYdX1RX_kYxVEWjkwDzjyaXEN8PaVBENy_VR_yjCSn3BZbTshzIGjqIIQ9pIgEM65d6abaf97b1e98bd9880286e90121bf~ExtInfonHA1qshwm7lqMlQ1H0R5YQ7d11914305d309f1f4583e8d4bcfa22c:20250711205707,233716,36.251.134.180,20250711205707,BESTV002000000050000000000004989,233716,-1,0,1,,,7,,,,4,,10000100000000060000000001423288_0,END$L
+#EXTINF:-1 tvg-id="cntv-dongnan" tvg-name="东南卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",东南卫视超清
+rtsp://183.252.166.199/PLTV/88888888/224/3221226121/10000100000000060000000002358085_0.smil
+#EXTINF:-1 tvg-id="cntv-dongnan" tvg-name="东南卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",东南卫视超清
+https://hlsbkmgsplive.miguvideo.com/migu/kailu/dongnanws/51/20230724/01.m3u8?&HlsSubType=&encrypt=
+#EXTINF:-1 tvg-id="cntv-dongnan" tvg-name="东南卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",东南卫视超清
+http://39.134.67.108/PLTV/88888888/224/3221225950/1.m3u8
+#EXTINF:-1 tvg-id="cntv-dongnan" tvg-name="东南卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",东南卫视超清
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226341/index.m3u8
+#EXTINF:-1 tvg-id="migu-783847495" tvg-name="江西卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",江西卫视超清
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/jxwshd/51/20190820/01.m3u8?msisdn=c68c35d07d4016a630add90969c9596f&mdspid=&spid=600633&netType=0&sid=5910021492&pid=2028597139&timestamp=20270101164111&Channel_ID=0116_2600034600-99000-201600010007122&ProgramID=783847495&ParentNodeID=-99&assertID=5910021492&client_ip=61.240.29.16&SecurityKey=20270101164111&promotionId=&mvid=5900004351&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=b0a2625f26ce42e9300ff6af4aa0fd64&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=eeb65f87c3bc017df8f32fe00a479cda
+#EXTINF:-1 tvg-id="migu-783847495" tvg-name="江西卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",江西卫视超清
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGXI-HQ/G_JIANGXI-HQ.m3u8
+#EXTINF:-1 tvg-id="migu-783847495" tvg-name="江西卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",江西卫视超清
+rtsp://115.153.245.70/PLTV/88888888/224/3221226656/46275837.smil$D
+#EXTINF:-1 tvg-id="migu-783847495" tvg-name="江西卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",江西卫视超清
+http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221225705/01.m3u8
+#EXTINF:-1 tvg-id="migu-783847495" tvg-name="江西卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",江西卫视超清
+http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221225492/01.m3u8?fmt=ts2hls
+#EXTINF:-1 tvg-id="migu-783847495" tvg-name="江西卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",江西卫视超清
+http://hwrr.jx.chinamobile.com:8080/PLTV/88888888/224/3221225746/01.m3u8
+#EXTINF:-1 tvg-id="migu-783847495" tvg-name="江西卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",江西卫视超清
+rtsp://118.212.169.207:554/PLTV/88888888/224/3221226961/10000100000000060000000000543478_0.smil$L
+#EXTINF:-1 tvg-id="migu-783847495" tvg-name="江西卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",江西卫视超清
+rtsp://118.212.169.134/PLTV/88888888/224/3221226961/10000100000000060000000000543478_0.smil?zoneoffset=480&icpid=112&limitflux=-1&limitdur=-1&tenantId=8601&accountinfo=%2C10500000847383%2C111.77.228.98%2C20250722160051%2C10000100000000050000000000518643%2C10001000271668%2C-1%2C0%2C1%2C%2C%2C2%2C%2C%2C%2C2%2C%2C10000100000000060000000000543478_0%2CEND&GuardEncType=2$L
+#EXTINF:-1 tvg-id="migu-783847495" tvg-name="江西卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",江西卫视超清
+http://39.134.67.108/PLTV/88888888/224/3221225935/1.m3u8
+#EXTINF:-1 tvg-id="migu-783847495" tvg-name="江西卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",江西卫视超清
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226344/index.m3u8
+#EXTINF:-1 tvg-id="cntv-guangxi" tvg-name="广西卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",广西卫视超清
+rtsp://103.251.96.219/PLTV/88888888/224/3221225666/10000100000000060000000000091590_0.smil?zoneoffset=480&icpid=GXGDXMT&limitflux=-1&limitdur=-1&tenantId=8601&GuardEncType=2&accountinfo=%7E%7EV2.0%7EX8FCnMRNLy-OecRrOaSfxg7d20380b48241d6ce19137b616691d2a%7E1AF1l9qiUjDA2KFiHk4VAyZ2AECTClMyEI5aRIuoJ6Q_akYwzaBjJKlJEJB5fDKz0gFBWr7pSE95JVwB1fKVAmYLWR2KjXnNZANUn629X_Ycf5a3082787742b71063ba60a693f1c6%7EExtInfo9_rkphFJPuz3RcQ_FbLr7w562df2a2ba7a991e31369c2dcaa9df8e%3A20260725101738%2C10500000246961%2C10.241.85.216%2C20260725101738%2C00000021000000022014042200000013%2C10001000308497%2C-1%2C0%2C1%2C%2C%2C7%2C%2C%2C%2C4%2C%2C10000100000000060000000000091590_0%2CEND$L
+#EXTINF:-1 tvg-id="cntv-guangxi" tvg-name="广西卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",广西卫视超清
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGXI-HQ/G_GUANGXI-HQ.m3u8
+#EXTINF:-1 tvg-id="cntv-guangxi" tvg-name="广西卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",广西卫视超清
+http://mobilelive.gxtv.cn/live/nn_live1004/playlist.m3u8
+#EXTINF:-1 tvg-id="cntv-henan" tvg-name="河南卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B2%B3%E5%8D%97%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",河南卫视超清
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HENAN-HQ/G_HENAN-HQ.m3u8
+#EXTINF:-1 tvg-id="cntv-henan" tvg-name="河南卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B2%B3%E5%8D%97%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",河南卫视超清
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226463/index.m3u8
+#EXTINF:-1 tvg-id="cntv-henan" tvg-name="河南卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B2%B3%E5%8D%97%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",河南卫视超清
+http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226639/index.m3u8
+#EXTINF:-1 tvg-id="cntv-henan" tvg-name="河南卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B2%B3%E5%8D%97%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",河南卫视超清
+http://222.85.69.6/PLTV/88888888/224/3221226984/index.m3u8$D
+#EXTINF:-1 tvg-id="cntv-henan" tvg-name="河南卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B2%B3%E5%8D%97%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",河南卫视超清
+http://222.85.69.6/PLTV/88888888/224/3221227056/index.m3u8?icpid=88888888&servicetype=1$D
+#EXTINF:-1 tvg-id="cntv-henan" tvg-name="河南卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B2%B3%E5%8D%97%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",河南卫视超清
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226480/index.m3u8
+#EXTINF:-1 tvg-id="cntv-travel" tvg-name="海南卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",海南卫视超清
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HAINAN-HQ/G_HAINAN-HQ.m3u8
+#EXTINF:-1 tvg-id="cntv-travel" tvg-name="海南卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",海南卫视超清
+http://www.hiiptv.cn:6060/200000001898/460000089800010083/1.m3u8
+#EXTINF:-1 tvg-id="cntv-travel" tvg-name="海南卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",海南卫视超清
+http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226465/index.m3u8
+#EXTINF:-1 tvg-id="cntv-shan1xi" tvg-name="山西卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",山西卫视超清
+http://liveflash.sxrtv.com/live/sxwshd.m3u8?sub_m3u8=true&edge_slice=true
+#EXTINF:-1 tvg-id="cntv-neimenggu" tvg-name="内蒙古卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",内蒙古卫视超清
+http://play1-qk.nmtv.cn/live/3621481general.m3u8
+#EXTINF:-1 tvg-id="cntv-neimenggu" tvg-name="内蒙古卫视超清" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86%E8%B6%85%E6%B8%85.png",内蒙古卫视超清
+http://play1-qk.nmtv.cn/live/3623978general.flv
+#EXTINF:-1 tvg-id="cntv-hunan" tvg-name="湖南卫视4K" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%864K.png",湖南卫视4K
+http://tvgslb.hn.chinamobile.com:8089/180000001002/00000001000000000064000000308827/main.m3u8
+#EXTINF:-1 tvg-id="cntv-hunan" tvg-name="湖南卫视4K" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%864K.png",湖南卫视4K
+http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
+#EXTINF:-1 tvg-id="cntv-hunan" tvg-name="湖南卫视4K" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%864K.png",湖南卫视4K
+http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
+#EXTINF:-1 tvg-id="cntv-zhejiang" tvg-name="浙江卫视4K" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%864K.png",浙江卫视4K
+http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
+#EXTINF:-1 tvg-id="cntv-zhejiang" tvg-name="浙江卫视4K" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%864K.png",浙江卫视4K
+https://bd-xwl.cztv.com/live/channel4k2160p.m3u8
+#EXTINF:-1 tvg-name="江苏卫视4K" group-title="超清频道" tvg-logo="http://epg.112114.xyz/logo/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%864K.png",江苏卫视4K
+https://litchi-play-encrypted-site.jstv.com/4klive/jsws4kpro.m3u8

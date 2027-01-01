@@ -9,17 +9,17 @@ A Musa de São Conrado,http://91.218.50.136/live/brunoceccarelli/brunoceccarelli
 BBC,http://fl2.moveonjoy.com/BBC_WORLD_NEWS/index.m3u8
 BBC,https://d3pxo1qcgzxtxs.cloudfront.net/10005/99951298/hls/playlist.m3u8?ads.xumo_channelId=99951298
 BBC,https://stream1.freetv.fun/bbc-news-5.m3u8
-BBC,https://tv123.cc.cd/live.php?ch=2399&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=282999fdb72eeeded2ea6f0cbda07c7ef9d0ba49d324d88e3fe69afaaa909bd9
+BBC,https://tv123.cc.cd/live.php?ch=2202&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=5b67ffe7be38d54c55211b5e81d6f582243c5b8717e30bb8969b8621d4c21c59
 BBC 1,https://smart.dxjc.pp.ua/smart.php?id=bbc1_antik&token=tmxk
 BBC 2,https://smart.dxjc.pp.ua/smart.php?id=bbc2_antik&token=tmxk
 BBC_AMERICA,https://fl1.moveonjoy.com/BBC_AMERICA/index.m3u8
 BBC_Earth,http://stream-ali1.csslcloud.net/live/RTGbfYkvdn3MPIj79qxVJP7g3bETISm6Z4De6iN8TJ9RRTVHjV.flv
 BBC_Earth,https://tv543.cc/Smart.php?id=bbcearth_twn
 BBC_WORLD,https://fl1.moveonjoy.com/BBC_WORLD_NEWS/index.m3u8
-BBC Antiques Roadshow UK,https://tv123.cc.cd/live.php?ch=1937&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=c7b688c6d3c1c21871f4608cb4ef347d67d7b5929eb68dbf914848656f13a767
+BBC Antiques Roadshow UK,https://tv123.cc.cd/live.php?ch=1740&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=672f77e23d4ed86352ca559c4c28befb58c58136b101e0c618e66682265436b2
 BBC Cbeebies,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709102.m3u8
-BBC Comedy,https://tv123.cc.cd/live.php?ch=1966&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=79b68505d21d554b70b0bd3a24612efeb7c1c960e765aeb8aa9d2d205ec52a66
-BBC Drama,https://tv123.cc.cd/live.php?ch=1967&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=e85942ca4547936a9a28341467840bcda430dfb3cdb8fbe9931ef37479c2c44e
+BBC Comedy,https://tv123.cc.cd/live.php?ch=1769&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=a9fc37e656cc68e0b64c6549f6a61e3750dd7b45831e7eb2cbb1b36525d80d95
+BBC Drama,https://tv123.cc.cd/live.php?ch=1770&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=bc6ae398613b4e27fb8bbe9fb70efe93d4654f98aa30ef726f149058886a1ee9
 BBC EARTH,http://31.43.191.125:8080/restream/restream/34622
 BBC EARTH,https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/playlist540p.m3u8
 BBC Earth,http://42.117.12.25:1111/udp/225.1.2.24:30120
@@ -30,23 +30,23 @@ BBC Earth,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/60509
 BBC Earth,https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/58366634-aa54-41fa-8923-4938bc769f8a/0.m3u8
 BBC Earth,https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/91f66dd6-f06c-4386-8452-5befcbd4c77f/0.m3u8
 BBC Earth,https://hls.iill.top/api/BBC-Earth/index.m3u8
-BBC Earth,https://tv123.cc.cd/live.php?ch=1899&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=fdfab18e685eda49eccd8a49efda1a4fde502a2fba4fa6badef751354a749c48
+BBC Earth,https://tv123.cc.cd/live.php?ch=1702&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=ca25c4a891b91a7af08e3318b4507ce5443fbbc8704c5cf41361d44f861fef72
 BBC Earth HD,http://42.117.12.25:1111/udp/225.1.2.25:30120
 BBC Earth HD,https://smart.dxjc.pp.ua/smart.php?id=bbcearth_twn&token=tmxk
 BBC Earth Lifestyle,https://smart.dxjc.pp.ua/smart.php?id=bbclifestyle_twn&token=tmxk
 BBCEarthUK,https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/4f4fa83d-b516-44fb-b501-1f1e1f575d97/0.m3u8
-BBC Food,https://tv123.cc.cd/live.php?ch=1945&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=ec5953ed608013d5a3968dc7ff89b3c68fbb8db40461b98c0284b8faa33ed96b
-BBC History DE,https://tv123.cc.cd/live.php?ch=1922&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=bbf759bb143f2b9fcce397cec633474063cf686c80cec8329de304fd146a9bd4
-BBC Home & Garden,https://tv123.cc.cd/live.php?ch=1944&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=c7e80c4ea259dcf1408ab252d16e662841c5ba1c09ec67989d345a5a99fbe464
+BBC Food,https://tv123.cc.cd/live.php?ch=1748&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=434791c9f5410799ef47c49ca25555eb06a98d2df9d6fe7d1cd06cba601b48f3
+BBC History DE,https://tv123.cc.cd/live.php?ch=1725&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=0c109ef887970278d11c94238b533e95edf2512ed62a63c983b593899a445352
+BBC Home & Garden,https://tv123.cc.cd/live.php?ch=1747&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=9760e46ee8f5a9e398c6874a7c13db730bbcae189dcacece249e7e192814a9f8
 BBC LIFESTYLE,http://31.43.191.125:8080/restream/restream/34623
 BBC Lifestyle,https://hls.iill.top/api/BBC-Lifestyle/index.m3u8
 BBC Lifestyle HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476671.m3u8
 BBC ONE,http://41.205.93.154/BBCONE/tracks-v1a1/mono.m3u8
-BBC Series FR,https://tv123.cc.cd/live.php?ch=2015&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=9351ab40673192d0fb09536a988d77f214d0f1bf5034074ac7b30e77aca6a98f
-BBC Travel DE,https://tv123.cc.cd/live.php?ch=1958&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=77d0f773cfb87baa85bd4246cbce6d710ffc583c1b8e65e946225519ae6926c6
+BBC Series FR,https://tv123.cc.cd/live.php?ch=1818&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=aecddfc2e0d2ecf556fc340af4cb26aaa2b639e01462f166958e3d516213028f
+BBC Travel DE,https://tv123.cc.cd/live.php?ch=1761&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=e577030111725187d11dabfb0988cc28f0112e356cf64f4f21be8eeafa75d6c3
 BBC TWO,http://41.205.93.154/BBCTWO/tracks-v1a1/mono.m3u8
 BBC TWO,https://0145451975a64b35866170fd2e8fa486.mediatailor.eu-west-1.amazonaws.com/v1/manifest/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-5987/52449019-c378-4e85-b20e-1f51e0d5bb4a/4.m3u8
-BritBox Mysteries UK,https://tv123.cc.cd/live.php?ch=1960&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=8155fb7c8c71423f0c56b0e5c800efb4d6e0a3b4e26ff69886e3d5e4d96e40f3
+BritBox Mysteries UK,https://tv123.cc.cd/live.php?ch=1763&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=7acc04ad5f9590c04883ea1bd160a6a35aaa5f09a4a0dc70325579f9ec2e3041
 BritBoxMysteriesUK,https://1d7f286dfb844497ac68dd9d6eeb6ea6.mediatailor.us-west-2.amazonaws.com/v1/manifest/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-796-BRITBOXMYSTERIES-LG_US/a623a951-0765-40f6-83dd-307e7c64a4f5/0.m3u8
 BRTV国际频道,http://route.079915.xyz:4022/rtp/239.3.1.235:8000
 CBBC,https://smart.dxjc.pp.ua/smart.php?id=cbbc_antik&token=tmxk
@@ -90,8 +90,8 @@ CNN,https://jmp2.uk/stvp-CHBD800001D0
 CNN,https://jmp2.uk/stvp-DEBD800001S4
 CNN,https://jmp2.uk/stvp-ESBD190000137
 CNN,https://jmp2.uk/stvp-GBBD8000016N
-CNN,https://tv123.cc.cd/live.php?ch=2208&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=fb548d3c1971bdd528a9792e7c36ff1cb55dd278ae5c8a827cdab48cddf0ae3f
-CNN,https://tv123.cc.cd/live.php?ch=2397&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=696a30f903e67bd81c02289f415542458a205d23bc4fca0b4afc1129aeb065ce
+CNN,https://tv123.cc.cd/live.php?ch=2011&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=988bf94d125901a4e02086ab87e3f255b0ccc1aca91700a638e9339c4523cb52
+CNN,https://tv123.cc.cd/live.php?ch=2200&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=1574da768323b72fa741d4ebd9f9cd50e9ef670e4321a2925ecd4a657f368a5c
 CNN backup,https://smart.dxjc.pp.ua/smart.php?id=cnn_twn&token=tmxk
 CNN Brasil,https://cdn-6.nxplay.com.br/CNN_BRASIL/index.m3u8
 CNN brazil,https://d25usgadhphvwi.cloudfront.net/hls/main.m3u8
@@ -102,12 +102,12 @@ CNN H,https://d3hnx79nr9mhdw.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b
 CNN HD,http://ysift55.xyz/live/Papis0605/4ZVG7R5/72329.ts
 CNN HD,https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnn_slate/VIDEO_0_3564000.m3u8
 CNN HD,https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnn_slate/VIDEO_3_1464000.m3u8
-CNN Headlines,https://jmp2.uk/stvp-DEBD19000012M
+CNN Headlines,https://jmp2.uk/stvp-DEBD19000012M#https://jmp2.uk/stvp-ATBD190000101#https://jmp2.uk/stvp-FRBD190001055#https://jmp2.uk/stvp-CHBD1900001JB#https://jmp2.uk/stvp-ITBD19000097D#https://jmp2.uk/stvp-GBBD1900008O3
 CNN International,http://31.43.191.125:8080/restream/restream/34673
 CNN International,http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/220901
 CNN International,https://ds2c506obo7m8.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-7zjq3tdqasbg8/index.m3u8
 CNN International,https://smart.dxjc.pp.ua/smart.php?id=Cnn&token=tmxk
-CNN International,https://tv123.cc.cd/live.php?ch=2207&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=b6d150671804db3aaaa91afdf30e31070812a05c60c2a0eae336b8bb023d7987
+CNN International,https://tv123.cc.cd/live.php?ch=2010&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=ccb74606be8afeab68094ce823e62adae6f11d178a0b7a4ccd56f92b90d118be
 CNN International (1080p),https://ds2c506obo7m8.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-7zjq3tdqasbg8/51afc09f-23c7-44d8-b866-8c4669d00460/0.m3u8
 CNN International (720p),https://ds2c506obo7m8.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-7zjq3tdqasbg8/51afc09f-23c7-44d8-b866-8c4669d00460/1.m3u8
 CNN INTERNATIONAL HD,http://ysift55.xyz/live/Papis0605/4ZVG7R5/71486.ts
@@ -128,102 +128,96 @@ CNN INTL,https://dqmhiwgbe98iq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c
 CNN J,http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=cs16
 CNN Max,http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/220983
 CNN MONEY,https://amg01391-sbtinfast-amg01391c11-lg-br-9982.playouts.now.amagi.tv/playlist/amg01391-addigital-cnnmoneyhevc-lgbr/playlist.m3u8
-CNN Originals,https://tv123.cc.cd/live.php?ch=1908&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=fd0267183ee236206972fcaf70105d5e74423f02fc9d00203b0efa862088dc5a
+CNN Originals,https://tv123.cc.cd/live.php?ch=1711&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=7396bc5f2d4770b49d84e2f498f9f46f0325d81384773e1ceafd6c0968edee9d
 CNN UHD,http://ysift55.xyz/live/Papis0605/4ZVG7R5/71493.ts
 CNN UHD+,http://ysift55.xyz/live/Papis0605/4ZVG7R5/76564.ts
-GCN24 Korean,https://tv123.cc.cd/live.php?ch=405&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=03ee50f71cc3b7fbb5c66cd58179ec3c749cd2b5a32d88a3cb5298b5f28f30f3
+GCN24 Korean,https://tv123.cc.cd/live.php?ch=208&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=40fd7991a31d34563901bcaec5716a77a6cbf42fa54f8050246ab26de62ba83e
 GCN24 Korean (720p),http://liveko24-manminglobal3.ktcdn.co.kr/liveko24/gcnko_1300k.stream/playlist.m3u8
 GCTN英语,http://121.237.244.68:8888/rtp/239.49.0.9:8064
 GCTN英语,http://122.189.103.42:8010/rtp/228.0.0.16:6108
-GCTN英语,http://180.114.245.203:8800/rtp/239.49.0.9:8064
-GCTN英语,http://180.114.247.225:8800/rtp/239.49.0.9:8064
-GCTN英语,http://180.114.247.52:8800/rtp/239.49.0.9:8064
-GCTN英语,http://222.92.158.109:9889/rtp/239.49.0.9:8064
-GCTN英语,http://222.92.94.26:9889/rtp/239.49.0.9:8064
 GCTN英语,http://58.253.171.52:8188/udp/239.0.1.76:8056
 GolTV USA,http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/221268
 Go USA,https://brandusa-gousa-1-in.samsung.wurl.tv/playlist.m3u8
-Great! Romance UK,https://tv123.cc.cd/live.php?ch=2013&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=6c4b0658790d84a5da143bcee8e3e52749fb3dc13de0a09ebe1f598d4abfb3fc
+Great! Romance UK,https://tv123.cc.cd/live.php?ch=1816&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=3f926f6590ae85268d97fafd2a1387f3d4ed9aa7a25fca244befe9ce542e1521
 japanhdv,http://88b9da48.kazmazpaz.ru/iptv/4NDXR85ZWUWFP87QTZKGY7S8/6225/manifest.m3u8
 Japanim TV,https://foxkidstv.be:3369/stream/play.m3u8
 JDKR005.冰室梨花.我射了我的日语语老师,https://t33.cdn2020.com/video/m3u8/2022/11/18/d35c2c74/index.m3u8
 KBS1,https://backup.760515.xyz/playlist/KBS1-playlist.m3u8
-KBS1,https://tv123.cc.cd/live.php?ch=2338&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=d63adf62ead5dc5d3f9dd5aae10d31c9134c802d850c1902b332623b816e6698
+KBS1,https://tv123.cc.cd/live.php?ch=2141&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=b971e959508e07211cfb15e8d5895abfdd48c45fb4d4c4de900d7992a80917cf
 KBS 1TV [Not 24/7],http://mytv.dothome.co.kr/ch/public/1.php
 KBS2,https://backup.760515.xyz/playlist/KBS2-playlist.m3u8
-KBS2,https://tv123.cc.cd/live.php?ch=2339&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=f7f9a750b270655c61443df2a5400df2e498d954fea6cfcd4c03f3918d9671e5
+KBS2,https://tv123.cc.cd/live.php?ch=2142&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=5d50c59696cd6e7aa8f70db9556f363bd472bba628700ff6d118b2097b736d9b
 KBS 2TV [Not 24/7],http://mytv.dothome.co.kr/ch/public/3.php
 KBS Drama (480p),http://mytv.dothome.co.kr/ch/catv/2.php
 KBShinya,https://goodiptv.club/douyu/8970851
 KBShinya,https://live.ottiptv.cc/douyu/8970851
-KBShinya,https://lunbo.ottiptv.cc/douyu/8970851
-KBS LIFE,https://tv123.cc.cd/live.php?ch=2343&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=180fc8b1566e0cd612789b6cc86c5bdb1678ee605a76008ff74bdbffda8808d4
+KBS LIFE,https://tv123.cc.cd/live.php?ch=2146&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=b227415ee19268ba46c96ebd07d018a70334f689dbef3761ce9e16348ad2dba4
 KBS Life (480p),http://mytv.dothome.co.kr/ch/catv/5.php
 KBS LiveCam DokDo (540p),http://kbs-dokdo.gscdn.com/dokdo_300/dokdo_300.stream/playlist.m3u8
 KBS N 스포츠,http://167.88.62.43:64005/0.ts
-KBS Story,https://tv123.cc.cd/live.php?ch=2344&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=838109df91b9ad15ea2cf635fcf5fbb9b52a10796c333528e9f88e31eab7d371
+KBS Story,https://tv123.cc.cd/live.php?ch=2147&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=be975e27929cf49434a9818bed43c144f00a878b5bc42179a110d8e725d5c5a3
 KBS WORLD,http://31.43.191.125:8080/restream/restream/34567
 KBS WORLD,http://ysift55.xyz/live/Papis0605/4ZVG7R5/543274.ts
-KBS WORLD,https://tv123.cc.cd/live.php?ch=2345&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=b0cc6fc6ca27e39669615927087e357b3719ec3aad63e9a2127f248f7c9ab6f0
+KBS WORLD,https://tv123.cc.cd/live.php?ch=2148&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=f86e8771e91da620fcc3dff94b60bacc7cfd0d1297a7eb21603c88f83c919128
 KBS World,https://smart.dxjc.pp.ua/smart.php?id=KBS&token=tmxk
-KBS World,https://tv123.cc.cd/live.php?ch=1671&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=b434e5b89bc3496cbe2b1791d9864215084deab3c289ff1cfb5b3a7d0e2ae1c1
+KBS World,https://tv123.cc.cd/live.php?ch=1474&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=c26f24286cc1a47f365cd51905d72560098ed81fe8890a0f4667b0341e918d23
 KBS world,https://kbsworld-ott.akamaized.net/hls/live/2002341/kbsworld/master.m3u8
 KBS World HD,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/605077.m3u8
 KBS世界,https://wms4-kortv.akamaized.net/a_live/63719963/smil:20ch011.smil/playlist.m3u8
-KBS뉴스,https://tv123.cc.cd/live.php?ch=2346&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=3b2d3ce02c0554a2408259c1a4938b9e10cd248c06d16a754684fe32c230f44f
-KBS드라마,https://tv123.cc.cd/live.php?ch=2340&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=89e9d7115aaff7f78bea778a020869f08178b1073a6478d525364fe8baa004a4
+KBS뉴스,https://tv123.cc.cd/live.php?ch=2149&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=27be00230feab6c956bf69a583bc16a7d5e5f22e13f463b48bfe51544b081a32
+KBS드라마,https://tv123.cc.cd/live.php?ch=2143&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=ab792a35f692fedbcdc35c0fd1580eb338e33c24b00b90f3e7eb2aa8baa48a33
 KBS 월드,https://stream8.cinerama.uz/1448/tracks-v1a1/mono.m3u8
-KBS조이,https://tv123.cc.cd/live.php?ch=2341&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=b9248234f82813078b358b35f24a9d1b5b3ef5eeabf8d7da28f8a5c08e0c1d91
-KBS키즈,https://tv123.cc.cd/live.php?ch=2342&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=47bc87a5f18c9353b7c1e0160f717184677ba0ad3c460dbeec8724947a178499
+KBS조이,https://tv123.cc.cd/live.php?ch=2144&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=fa7bb22f61b155da2e712cef9f746c19d51a5020347145168613ab131a4a8117
+KBS키즈,https://tv123.cc.cd/live.php?ch=2145&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=751c39f2ce9f4d21ac8e23134530f78c0435f7760808237e075fa9918e999d6a
 KLT-靖天国际,http://4gtv.cnlive.club/channel/n481b36ac/index.m3u8?q=1782639885837
 Korean Song Channel (720p),http://live.kytv.co.kr:8080/hls/stream.m3u8 挂
 Korea TV,https://mlive.ktv.go.kr/live/klive_m.stream/playlist.m3u8
-Korea TV,https://tv123.cc.cd/live.php?ch=396&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=398d84bbda19ae24bea6172823b7606455ff30d442012b8ef9899349a67d1a5d
+Korea TV,https://tv123.cc.cd/live.php?ch=199&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=867c8428650b61f57b54f7a70adb1adb7769d21e62c5ab9920887aeb5d1891fd
 KoreaTV,https://hlive.ktv.go.kr/live/klive_h.stream/chunklist_w287072402.m3u8
 KuKu鲨鲨,https://lunbo.ottiptv.cc/huya/23865086
+kyouko - HAPPY NEW YEARS ♡,https://pull-f5-tt01.fcdn.eu.tiktokcdn.com/stage/stream-3579479924560626608_hd.flv?expire=1800010371&sign=3df24a8011352dfec1d4c7331789c6f7
 LiveABC互动英语频道,http://4gtv.cnlive.club/channel/2a571abf/index.m3u8?q=1782639885837
-maxim - Zusammen mit @Broeki putzen! | !pmm !razer !snocks !koro !holzkern #Werbung,https://nmsllll.pages.dev/twitch/maxim
+Lukey  Dookie - happy holidays 🎉 ⛄🎄,https://pull-f5-tt02.fcdn.eu.tiktokcdn.com/stage/stream-3867710226824954818_hd.flv?expire=1800010371&sign=28a4175007aebfe76d4519d562d4ea8a
 Minika Cocuk,https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8
-Nature Time UK,https://tv123.cc.cd/live.php?ch=1938&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=f0a91309e745bd97e5934a888c5b17492074b30509494c3a181f222ea70d79cb
-NBS Korea Agricultural Broadcasting,https://tv123.cc.cd/live.php?ch=402&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=99721029484eb65d4a9128b09ab06469ab567ed3efbc5418babbe9a49151bb94
+Nature Time UK,https://tv123.cc.cd/live.php?ch=1741&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=27b7eb5f38246340925ecdf9965248ef9c5bc54448d5b3a45ee3921b70cc1c4a
+NBS Korea Agricultural Broadcasting,https://tv123.cc.cd/live.php?ch=205&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=0ccf575dc9e605b47720808dcb6f3e8a8fdc6c8cb28e4884a6bc40b7481dc626
 NHK,http://61.221.215.25:8800/hls/51/index.m3u8
 NHK,https://nhk4.mov3.co/hls/nhk.m3u8
 NHK_World,https://cdn4.skygo.mn/live/disk1/NHK_World_Premium/HLSv3-FTA/NHK_World_Premium.m3u8
 NHK BS,http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs11
-NHKBS,https://tv123.cc.cd/live.php?ch=1580&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=c89ecfee0360d570edea69b1da6cb44e0e604bee6e026576c3856cc8f54f541a
-NHKBSP,https://tv123.cc.cd/live.php?ch=1581&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=0472fad4dbf77c2c929ee984762b7c2ede8f706dd9d59d6d3a0d46d114e8d377
+NHKBS,https://tv123.cc.cd/live.php?ch=1383&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=1e10f6ed5681900aeb978029b72dec3ebc6aedf5d306ddf5c057f75a02ac909c
+NHKBSP,https://tv123.cc.cd/live.php?ch=1384&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=eeac34fe6885db3a4b432ba8520cfc7ace3475c46d66cb2af021f5605376f73b
 NHK BSP4K,http://cdns.jp-primehome.com:8000/zhongying/live/playlist.m3u8?cid=bs01
-NHKE,https://tv123.cc.cd/live.php?ch=1565&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=4d91f6b22521d6cdddbfacf441e9c6facd3749d9bbb31f19f1953a83f1983b73
-NHK G,https://tv123.cc.cd/live.php?ch=1553&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=9d04f32f6773cbecefd19f488dcce1b71d592aba34d9cf1e35aab6d90f052a3a
-NHK G,https://tv123.cc.cd/live.php?ch=499&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=340e16c86e5466145733e461da3cd1d6a1a724c55e98e6e4e8f524d98a8d4ca2
-NHKG,https://tv123.cc.cd/live.php?ch=1564&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=353da23dc25eb2824c0279c8807f7ec6e99217d4db2352cc5d8fedb2cd0848a8
-NHK G (Osaka),https://tv123.cc.cd/live.php?ch=1578&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=0ac08159cef081418166677426dc1dd9ce8d8255d938bd76c2663b3a6adea6e9
-NHK Premium,https://tv123.cc.cd/live.php?ch=1708&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=96ef7cdc0353e74357763f79bd8565f135bbe32afbd71be46a2e09c2fa13f9d2
+NHKE,https://tv123.cc.cd/live.php?ch=1368&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=c4e84fd5ffedd7496dd9999977bf40b88d9ba99efd3606bf68ad3b45f049d1c2
+NHK G,https://tv123.cc.cd/live.php?ch=1356&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=8d12257f1c1ee643f0a79a5d33d01585b043e3ed3183fcd4292cdc9b5e730af3
+NHK G,https://tv123.cc.cd/live.php?ch=302&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=e81182c517c32ee436d230af408f6e64ccf9e42c57ca7918da63e3bf25af4c26
+NHKG,https://tv123.cc.cd/live.php?ch=1367&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=5f721efc9345d7a912f7962370989986eb00eba835baf6365e802cae51e87126
+NHK G (Osaka),https://tv123.cc.cd/live.php?ch=1381&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=0aa1ca8a7c3e025d0e728f8a7e09b97131a1fd75e03109e280e9306ce0e519e7
+NHK Premium,https://tv123.cc.cd/live.php?ch=1511&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=7122e119abc06dbff42865a01b4001471bac5fad69ad09dc942aa0f6fd758666
 NHK WORLD,http://ysift55.xyz/live/Papis0605/4ZVG7R5/1003472.ts
 NHK World,http://42.117.12.25:1111/udp/225.1.1.196:30120
 NHK World,https://nhkwlive-ojp.akamaized.net/hls/live/2003459/nhkwlive-ojp-en/index.m3u8
 NHK World,https://smart.dxjc.pp.ua/smart.php?id=nhkworld_japan&token=tmxk
-NHKWorld,https://tv123.cc.cd/live.php?ch=2402&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=dcd489aea9a51f199c0183aea2edb23be47d6d44caafa25d4db1bee6e4d01f8a
-NHK WORLD-JAPAN,https://tv123.cc.cd/live.php?ch=1046&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=7d617d660b31be23efbba2a058c9d62ab950a8519c6f1a599c9c1a8f3439c483
+NHKWorld,https://tv123.cc.cd/live.php?ch=2205&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=ad60c49a4c12d4c65654b44718ee030e88593f7aa41e49a1268b8324bf2ce593
+NHK WORLD-JAPAN,https://tv123.cc.cd/live.php?ch=849&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=bd76c02efa81659bdaefcb4e765eb2bd0f80b0447e09e2bd5e5ae0573bc49138
 NHK World-Japan,http://aktv.top/AKTV/live/aktv3/nhkworldjapan/AKTV.m3u8
 NHK World-Japan,https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8
-NHK World-Japan,https://tv123.cc.cd/live.php?ch=1563&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=1dfbb044b473f0de86068ffbadfde841e7d4b72d3a6ded12fc2eda72e03940c0
-NHK World-Japan,https://tv123.cc.cd/live.php?ch=503&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=270b4ed871136ee195ddb4985de3f6e16f6ccde62e6933f5443e677c3d5abe86
-NHK World-Japan,https://tv123.cc.cd/live.php?ch=718&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=553eae8fff7863dccc7265c63b1f469f961e512f92dd87fc932f698c54cd9767
-NHK World-Japan,https://tv123.cc.cd/live.php?ch=874&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=03e3c5644fa4606ee7a338abb09b7c08c579607ecc24a7ca7efc0688ea3e4381
+NHK World-Japan,https://tv123.cc.cd/live.php?ch=1366&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=2d7f14d2fdb92ca4f27085daf0707c885efc47c9ea0d99a8b50650e9beeb64bf
+NHK World-Japan,https://tv123.cc.cd/live.php?ch=306&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=e06d58990284be773ac94431641d0ff7dc8530fea91662e742bd500c3ca3b459
+NHK World-Japan,https://tv123.cc.cd/live.php?ch=521&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=1e66d035b14cba0f701fe8c7cc0a48990a17cb72d337fd25287dcf0aadcc8957
+NHK World-Japan,https://tv123.cc.cd/live.php?ch=677&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=475255ad6c3da3dda4d991d4c5640b33a562b55a77e32ffc0c1810927a30d348
 NHK World HD,http://42.117.12.25:1111/udp/225.1.1.47:30120
-NHK WORLD JAPAN,https://tv123.cc.cd/live.php?ch=1559&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=ddf71b7e265ff4359e85bd94e289b93612924de028b848d51dd9769da5999b50
+NHK WORLD JAPAN,https://tv123.cc.cd/live.php?ch=1362&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=edaecc570048e7bb260137c53f6ed516b0ea54678f335e1f02ebc892ebf2cf4a
 NHK WORLD PREMIUM,http://ysift55.xyz/live/Papis0605/4ZVG7R5/1003470.ts
 NHK综合频道,https://tsb-mega.i9.ee/stream/nhkg_hevc_1080p
-NOW 70s UK,https://tv123.cc.cd/live.php?ch=2076&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=d2772e24b08cde0e1406463401e6210f616efd235e088c779305796bce3c8f09
-NOW 80s UK,https://tv123.cc.cd/live.php?ch=2077&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=0030d51ab5ab12d6d7d52f7a7f16ba9f492bdd3b2b500c8d62ff118004e1166a
-NOW 90s00s UK,https://tv123.cc.cd/live.php?ch=2078&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=075df7b757277c9adeb57ad1e19911c9f50730292f9ec09391ca62a1fa6f7dd1
+NOW 70s UK,https://tv123.cc.cd/live.php?ch=1879&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=331b2e5a05e501671f862345f810a00dbe27b4ef3a945a405828415e64fb8bb1
+NOW 80s UK,https://tv123.cc.cd/live.php?ch=1880&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=4037af206fef7bcea0c825fb608fe420d2515395cccf487584c6df7b72756877
+NOW 90s00s UK,https://tv123.cc.cd/live.php?ch=1881&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=71f1dfb88c93b2a5f9945516772d08e609ab1d7c72e8f9bf631740f28847a11b
 Now紫金国际台,http://hls-pull-wicketpw.speedws.com/live/k6bfbXwls4gDvwuzXM1D4wI4h1r2TYzMljRckRMJ0nU5YV9170.flv
 Now紫金国际台,http://rihou.cc:555/tv/[Hk]Now紫金
 Persiana Korea,https://korhls.persiana.live/hls/stream.m3u8
 QVC UK,https://qvcuk-live.akamaized.net/hls/live/2097112/qvc/1/1.m3u8
-Red Bull TV UK (1080p),https://tv123.cc.cd/live.php?ch=1400&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=77384e78fdd1e51688eb2fbaad6791332036f90b9e8ac7e6c4adf8526410447a
-robcdee - Busan | NYE countdown / First Sunrise! | !yt !esim !vpn,https://nmsllll.pages.dev/twitch/robcdee
+Red Bull TV UK (1080p),https://tv123.cc.cd/live.php?ch=1203&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=c9408809649b1bb2314964e834afe400b7f3631010a04ea7413ff03f06893f03
 SA国际传媒SAQP001外送员复仇送上比萨屌打,https://t21.cdn2020.com/video/m3u8/2023/01/24/15830caa/index.m3u8
 SA国际传媒SAQP002清纯女友的另一个人格竟然是荡妇,https://t21.cdn2020.com/video/m3u8/2023/01/24/56c2775d/index.m3u8
 SA国际传媒SAQP003美女销售产品附送人肉飞机杯,https://t21.cdn2020.com/video/m3u8/2023/01/26/08df1759/index.m3u8
@@ -263,41 +257,42 @@ SA国际传媒SAT0081十二星座的性爱开关06处女座,https://t21.cdn2020.
 SA国际传媒SAT0087狂飙之正义警官深陷大嫂桃色陷阱,https://t21.cdn2020.com/video/m3u8/2023/03/19/87d8a962/index.m3u8
 SA国际传媒SAT0088凡人修仙传,https://t21.cdn2020.com/video/m3u8/2023/03/31/021de17c/index.m3u8
 SA国际传媒SATX006约炮约到以前学校暗恋对象,https://t21.cdn2020.com/video/m3u8/2023/01/31/d059ee38/index.m3u8
-Sony One Action HITS UK,https://tv123.cc.cd/live.php?ch=1965&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=a0cb636403dea38f250c241412bfcbb33020baa1ced68aade0a81facd1147db0
+Sony One Action HITS UK,https://tv123.cc.cd/live.php?ch=1768&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=bde0c0e426af4c5e53c9d55604975ddb81620e5d03e01cea0cac1c51c0a1daba
 SonyOneActionHITSUK,https://89514e758f814907be6d14bbc0aa66b7.mediatailor.us-west-2.amazonaws.com/v1/manifest/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-800-UK-SONYONEACTIONHITS-LG_UK/af2459de-b2ca-47eb-8435-5e6998ec22dc/0.m3u8
-Sony One Comedy HITS UK,https://tv123.cc.cd/live.php?ch=1964&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=ab4754871f5be022d54b5257c036e28c2da36ea91ea417368f46a03afffb1b0c
+Sony One Comedy HITS UK,https://tv123.cc.cd/live.php?ch=1767&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=110e9f5b2bf4e7a8301eaa9520d08c080a4324a40dc22f96240c216dc12f39ef
 SonyOneComedyHITSUK,https://9f8e2ffcd87f4c469be7194e48f84874.mediatailor.us-west-2.amazonaws.com/v1/manifest/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-802-UK-SONYONECOMEDYHITS-LG_UK/cc1d2891-3e9b-4e4c-a518-383d37092998/0.m3u8
-Sony One Comedy TV UK,https://tv123.cc.cd/live.php?ch=1963&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=27a9c799f1085fd749d68008414c44a4144238ad7bbcfae301451e200e0abb6f
+Sony One Comedy TV UK,https://tv123.cc.cd/live.php?ch=1766&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=40a7f41dc10fd22bea5e8605047d8c7657adaf02effc9e022062c47f41c639bd
 SonyOneComedyTVUK,https://ec613694ee5049d3b8f30913b619662e.mediatailor.us-west-2.amazonaws.com/v1/manifest/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-804-UK-SONYONECOMEDYTV-LG_UK/09055582-32bf-4ef3-a52d-c2396416feb2/0.m3u8
-Sony One FAVES UK,https://tv123.cc.cd/live.php?ch=1961&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=b72e68e3aea003114c7d215364eb37a3656687b0d5672a8c8838ca02d92027f1
+Sony One FAVES UK,https://tv123.cc.cd/live.php?ch=1764&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=c634563569dd9e941edca943d248cdd21153c4ab5a82190f6ebe1c5e0115904d
 SonyOneFAVESUK,https://8a4805800dac428ebbf1d3cde0cdcf87.mediatailor.us-west-2.amazonaws.com/v1/manifest/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-806-UK-SONYONEFAVES-LG_UK/f3dfc4d0-f5ec-4ea8-b4b0-d0db3982bd9c/0.m3u8
-Sony One Thriller TV UK,https://tv123.cc.cd/live.php?ch=1962&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=5826343021568431f122fce8d3d974d5900b76906ec6208279b1213c4fb43349
+Sony One Thriller TV UK,https://tv123.cc.cd/live.php?ch=1765&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=7bbd5aad8fa66986931ea2324c351091f5b6b8a787210ca811d933add71f48cc
 SonyOneThrillerTVUK,https://52aad07d9d4f4d479d9b27e08ddf9e8b.mediatailor.us-west-2.amazonaws.com/v1/manifest/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-808-UK-SONYONETHRILLERTV-LG_UK/02d6917b-e5da-46e2-82d5-c3b3103bfd0e/0.m3u8
-Strongman UK (720p),https://tv123.cc.cd/live.php?ch=1476&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=3f7ebf0f75297c0ce957eac992b07f31b9fcc16c46d5e36cc50b6a8d8e23d6da
-Sukan RTM (1080p) [Geo-blocked],https://tv123.cc.cd/live.php?ch=1478&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=eccb32d6fceac1e4774854b0b4bdb53f5a53d66ed61df11e8baa91401ec79376
-Takarazuka Sky Stage,https://tv123.cc.cd/live.php?ch=506&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=b6a0bddeaab15e257e20c41427dac100c116968630a34bbd7f8e9bfa7b4eb95b
-Team USA TV,https://tv123.cc.cd/live.php?ch=433&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=529e9712b2d6e5590c8e0d56b171c9452127ee91866fd641b820e8c34738776c
-That's 70s UK,https://tv123.cc.cd/live.php?ch=2079&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=7bad56d6fae4ff14bd810cb589e14b150fec8dbafb90b92257474f6ec307c35f
-That's 80s UK,https://tv123.cc.cd/live.php?ch=2080&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=c7f1e321fbb4b14bfb46af049f624475a207439a5e8c1ad9e031b1d334c9ca14
-That's 90s00s UK,https://tv123.cc.cd/live.php?ch=2081&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=6fb5e0b63c9e949f37540c53fa62614a15b4986c01ed6748ee12800e947cd232
-That's ROCK UK,https://tv123.cc.cd/live.php?ch=2082&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=e4fc4f9eae5f71187765b2d17211eee831ff1280bc83b9a87f86a5462db312b6
-Trace UK UK,https://tv123.cc.cd/live.php?ch=2083&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=8df8e19f43a7a909c693100a18c7b78093f307563c4418140c16c1d0ce55d580
-Trace Urban UK,https://tv123.cc.cd/live.php?ch=2072&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=d1e08632a98e3c7a4b7840b2a2fd78262c510bc3c63be264176a155d59d8e11a
+Strongman UK (720p),https://tv123.cc.cd/live.php?ch=1279&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=ffb4a6b225ef43920d614b62a1032479914af7cc664b33f14b4c67d44cb64ff7
+Suk - 虎牙直播,https://nmsllll.pages.dev/huya/791120
+Sukan RTM (1080p) [Geo-blocked],https://tv123.cc.cd/live.php?ch=1281&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=e554cee5c6a78bd42448f28c36e2d7e70da07578061af14f9d62434e389a0725
+Takarazuka Sky Stage,https://tv123.cc.cd/live.php?ch=309&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=d19ecadcd93c80e650de66dfe14281b7ec170f89891d1224a65e278216343e7d
+Team USA TV,https://tv123.cc.cd/live.php?ch=236&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=fa3be6f641761cf4e3832de5f98ed3254e48ea2064841c92a17328299475c179
+That's 70s UK,https://tv123.cc.cd/live.php?ch=1882&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=556553f8c7570aa75c0559a0bcc3c29edf280a2a0b435450bb3898b12233ac20
+That's 80s UK,https://tv123.cc.cd/live.php?ch=1883&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=8e72e6e2639a78dada0f55ec710421e9e00783a669798de5d7d440fdddc18b03
+That's 90s00s UK,https://tv123.cc.cd/live.php?ch=1884&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=bdcabf4e4d3fd8b684451b831788f247bc2df876f20c1ec0c30ce6a5f8a19cff
+That's ROCK UK,https://tv123.cc.cd/live.php?ch=1885&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=31085058288183a54c1c2d3beeb5424dfdabcd6d7a4ca3898532695fdd51e692
+Trace UK UK,https://tv123.cc.cd/live.php?ch=1886&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=2a02a9454946240e6f39689cca5b3dd81c08d88b0b3252812ff656a10bbf3c63
+Trace Urban UK,https://tv123.cc.cd/live.php?ch=1875&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=d4824d280e55a1317df59535b896355c292fe53ce386c7cd2088138b145b0fd3
 TraceUrbanUK,https://amg01131-tracetv-traceurbanuk-samsunguk-6r213.amagi.tv/ts-eu-w1-n2/playlist/amg01131-tracetv-traceurbanuk-samsunguk/cb543e1f796c648e9dd43c66cef340a1f9431fde1d6988693eb5518975d10724d4efa89da914ac30578f6680255f314120369809a11f11afce7ba83e357978738388c33b99c5476ee78a74736eac7f1d56e00d13c03d285aedc43644c531bc720053cf0c6d5d3dc4fd2af5340d98d5158a7b2a95adc361277d4a3cce0b0ca7f941a6fce64346de7eb5e41f49c12c17b6d45f9cd449bf9dd55ac8439b7ea41dcb8fa18d861481d39435a957b5365328481498846addca52a6ca9b1b5af610781c6d3f81a297ed00388f4331349299d08f56d637d3d35deb0736bf13d64b8a24f806c062bcd56f928a9eeb6d710db99e1b0b49a1e1b3c4fa25238262f4afe8d47d0ef79c786366f95de7060415b1d4e509debf7ffab72796fa680d28ff9f449698c0ef85da966bac15f5e9d5b5185f141d6e6f8759b1d479d816ce6cbac71d262e202ec68161e7b9ea6a024b61a19d6ce57968d169638ca56c13e1227272e76ede1b2e63c2331e138f4fd8a94ca70dbb68ff511ce85134fa22b6d87eb0cf538277fc3df689ddde39cfccf58ebab65387007948ddd33f56440355dfe061321b76cd42de02ab8b62240ff6fec1f2c11c6d4969571a218ae1ee7e8f81d3214656e85d326578503a97079646ec4071407f992182f93623cc46003df6ab3a6a5f6ebdc1a5ced2859d0ae6299387d6111b16752ffd3f0c2d6b9391885af637023e595592006946f2560e11a4c587b5d7d02efd9d62ab2a6b5b3696a759125f201c096eb4a328ef2c85c24d86ca9f639b95ca7823a233ac061c9ba2b94de8fd8dc23562b3a245166a92936a855c1e872f964cacd763d3a45a16165e141c22efb7388f13b96d9993273b68469d64fb51966929e9fc/44/1920x1080_5288800/index.m3u8
 TRT Diyanet Çocuk,https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8
 TV Difusao,https://tvdsoultv.acessaradios.com.br/tvdsoultv/tvdsoultv.stream/playlist.m3u8
 TZ-161.KOYUKI.樱花实录EP6.4P岛国,https://t33.cdn2020.com/video/m3u8/2024/07/04/b6861746/index.m3u8
 USANetwork,http://190.11.225.124:5000/live/usa_hd/playlist.m3u8
-USA Network (720p),https://tv123.cc.cd/live.php?ch=1533&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=1e570f73f71274c8ddf9660e4d4e10de4f4d35a983cd5926d7664eb9078b005f
+USA Network (720p),https://tv123.cc.cd/live.php?ch=1336&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=5bb1d240bd2091e85d0d3281c0f4b33851ec38a7028e63e023f8c033c239aa6f
 USA TODAY,http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/220979
-USA Today,https://tv123.cc.cd/live.php?ch=2214&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=fd29cbea12a3d0c516d0431d36eef1db50c69c270b905c7c0a73ef9db150163c
+USA Today,https://tv123.cc.cd/live.php?ch=2017&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=77a1eb99dcfa3ccd3dd97482c0008eee02e98049c4f8a602794278701edebda3
 USA|飞扬直播,http://148.113.160.49:14130
 USA|飞扬直播,http://148.113.160.49:14134
 US | CNN,https://primexclusive.day:443/1444576/5450985/21014
 US| CNN FHD,http://mag.trexlive.me:80/play/live.php?extension=ts&mac=00:1A:79:00:26:C6&stream=442785
 US| CNN HD,http://mag.trexlive.me:80/play/live.php?extension=ts&mac=00:1A:79:00:26:C6&stream=45592
 US | CNN International,https://primexclusive.day:443/1444576/5450985/266707
-World Poker Tour UK (1080p),https://tv123.cc.cd/live.php?ch=1549&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=33781bddeae15ff8597325eafb1efd87d127204bc72f21aed049f3d3c5b7e3b4
+World Poker Tour UK (1080p),https://tv123.cc.cd/live.php?ch=1352&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=5e1af4d313d1912ddc7a7a9bff1c6afdb44bb34983f8e6f9415a4a5334e505e7
 Yuki,https://lunbo.ottiptv.cc/huya/23663418
 上海外语,http://111.22.153.159:35455/itv/2000000002000000001.m3u8?cdn=hnbblive
 上海外语,http://116.232.1.47:6000/tsfile/live/0001_46.m3u8?key=txiptv&playlive=1&authid=0$上海电信酒店
@@ -317,7 +312,7 @@ Yuki,https://lunbo.ottiptv.cc/huya/23663418
 乘风2026 四公直拍机位（上）：曾沛慈《Susan说》吟唱婉转国风,http://mgtv.ottiptv.cc/vod/24421437
 乘风2026 四公直拍机位（上）：曾沛慈《Susan说》吟唱婉转国风,https://mgtv.ottiptv.cc/vod/24421437
 云南国际,http://tvlive.ynradio.com/live/yunnanguoji/playlist.m3u8
-云南澜湄国际,http://121.199.48.54/live1/yntv.m3u8?id=yngj&usign=ZOd7koEZ8hU90KR-NOSHPw@@Referer=https://www.yntv.cn/@@
+云南澜湄国际,http://121.199.48.54/live1/yntv.m3u8?id=yngj&usign=GLrhwaZeYAtvFQqJm84uUg@@Referer=https://www.yntv.cn/@@
 云南澜湄国际|枫斗直播,http://yp.qqqtv.top/1/api.php?id=%E4%BA%91%E5%8D%97%E6%BE%9C%E6%B9%84%E5%9B%BD%E9%99%85&auth=666858
 共助2：国际,https://hd.ijycnd.com/play/xe7pLnGa/index.m3u8
 养蜂人 （英语版）,https://hd.ijycnd.com/play/xe7rGZyd/index.m3u8
@@ -332,12 +327,10 @@ Yuki,https://lunbo.ottiptv.cc/huya/23663418
 北京国际频道,http://123.112.181.227:4022/rtp/239.3.1.235:8000
 北京国际频道,http://123.112.208.143:4022/rtp/239.3.1.235:8000
 北京国际频道,http://123.112.212.121:4022/rtp/239.3.1.235:8000
-北京国际频道,http://123.117.173.7:8118/rtp/239.3.1.235:8000
 北京国际频道,http://123.118.0.170:8012/rtp/239.3.1.235:8000
 北京国际频道,http://123.118.52.88:8686/rtp/239.3.1.235:8000
 北京国际频道,http://124.64.223.62:8686/rtp/239.3.1.235:8000
-北京国际频道,http://125.34.49.252:7077/rtp/239.3.1.235:8000
-北京国际频道,http://222.129.39.39:4022/rtp/239.3.1.235:8000
+北京国际频道,http://125.34.50.15:7077/rtp/239.3.1.235:8000
 北京国际频道,http://[2409:8087:1:20:20::2a]/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226510/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EIfgL7tTUNqHAIdgvKuwj8A%7E_eNUbgU9sJGUcVVduOMKhafLvQUgE_zlz_7pvDimJNPr9j5nfyiWS_jEXD6m401A%2CEND
 北京国际频道,http://bj-zb-lt.sohu.blog:4000/rtp/239.3.1.235:8000
 半岛英语,https://live-hls-web-aje.getaj.net/AJE/01.m3u8
@@ -349,7 +342,6 @@ Yuki,https://lunbo.ottiptv.cc/huya/23663418
 国际化style,https://lunbo.ottiptv.cc/huya/29982623
 国际吸猫协会,https://goodiptv.club/douyu/8657834
 国际吸猫协会,https://live.ottiptv.cc/douyu/8657834
-国际吸猫协会,https://lunbo.ottiptv.cc/douyu/8657834
 国际团结杯 中国男篮vs喀麦隆男篮,https://goodiptv.club/bilibili/1921304247
 国际欧洲|飞扬直播,http://k.061899.xyz/m.php?id=cctv4o
 国际美洲|飞扬直播,http://k.061899.xyz/m.php?id=cctv4m
@@ -357,8 +349,8 @@ Yuki,https://lunbo.ottiptv.cc/huya/23663418
 国际舞曲,https://vd4.bdstatic.com/mda-mkpde77et4yvqx7e/sc/cae_h264/1637766610977026004/mda-mkpde77et4yvqx7e.mp4
 女团韩语,http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=cCOXuC&tk=IaRTZBNZkJti
 守夜人（英语版）,https://hd.ijycnd.com/play/zbq7Wzre/index.m3u8
-安徽国际,http://38.75.136.137:82/live2/ahtv2.m3u8?id=ahgj&usign=ZOd7koEZ8hU90KR-NOSHPw
-安徽国际,http://38.75.136.137:82/live2/ahtv3.m3u8?id=ahgj&usign=ZOd7koEZ8hU90KR-NOSHPw
+安徽国际,http://38.75.136.137:82/live2/ahtv2.m3u8?id=ahgj&usign=GLrhwaZeYAtvFQqJm84uUg
+安徽国际,http://38.75.136.137:82/live2/ahtv3.m3u8?id=ahgj&usign=GLrhwaZeYAtvFQqJm84uUg
 安徽国际,http://43.129.81.169/live.ahsx.ahtv.cn/live/gjtv.m3u8
 安徽国际,http://api2.52tb.xyz/info?id=586&token=20230405tndmhg
 安徽国际,https://m.italkbbtv.com/live/6a3a3784260d0d240f66a62c
@@ -367,8 +359,8 @@ Yuki,https://lunbo.ottiptv.cc/huya/23663418
 山东国际,http://139.129.231.228:50060/rtp/239.21.1.61:5002
 广东国际,http://php.jdshipin.com:8880/chudian.php?id=gdgj
 广西国际,http://107.150.60.122/live/gxgj.m3u8
-广西国际,http://121.199.48.54/live1/jsbv1.m3u8?id=gxgj&usign=ZOd7koEZ8hU90KR-NOSHPw
-广西国际,http://121.199.48.54/live1/jsbv2b.m3u8?id=gxgj&usign=ZOd7koEZ8hU90KR-NOSHPw
+广西国际,http://121.199.48.54/live1/jsbv1.m3u8?id=gxgj&usign=GLrhwaZeYAtvFQqJm84uUg
+广西国际,http://121.199.48.54/live1/jsbv2b.m3u8?id=gxgj&usign=GLrhwaZeYAtvFQqJm84uUg
 广西国际,http://192.151.150.154/live/gxgj.m3u8
 广西国际,http://198.204.228.26/live/gxgj.m3u8
 广西国际,http://38.75.136.137:98/gslb/dsdqpub/gxgj.m3u8?auth=testpub
@@ -394,21 +386,20 @@ Yuki,https://lunbo.ottiptv.cc/huya/23663418
 死神来了【英语】（美国恐怖片）,https://vip1.lz-cdn8.com/20220823/22724_64adbf84/index.m3u8
 江苏国际,http://101.200.122.188:1234/626064674
 江苏国际,http://113.98.11.46:3000/626064674
-江苏国际,http://121.199.48.54/live1/jstv1.m3u8?id=jsgj&usign=ZOd7koEZ8hU90KR-NOSHPw@@Referer=https://live.jstv.com/@@
-江苏国际,http://121.199.48.54/live1/jstv2.m3u8?id=jsgj&usign=ZOd7koEZ8hU90KR-NOSHPw@@Referer=https://live.jstv.com/@@
+江苏国际,http://121.199.48.54/live1/jstv1.m3u8?id=jsgj&usign=GLrhwaZeYAtvFQqJm84uUg@@Referer=https://live.jstv.com/@@
+江苏国际,http://121.199.48.54/live1/jstv2.m3u8?id=jsgj&usign=GLrhwaZeYAtvFQqJm84uUg@@Referer=https://live.jstv.com/@@
 江苏国际,http://175.24.134.198:1234/626064674
 江苏国际,http://180.103.42.133:8800/rtp/239.49.1.23:6000
 江苏国际,http://222.213.105.65:7788/626064674
-江苏国际,http://222.92.158.109:9889/rtp/239.49.1.23:6000
-江苏国际,http://222.92.94.26:9889/rtp/239.49.1.23:6000
 江苏国际,http://2280.eu.org:1234/626064674
-江苏国际,http://38.75.136.137:82/live2/jsqx.m3u8?id=jsgj&usign=ZOd7koEZ8hU90KR-NOSHPw
-江苏国际,http://38.75.136.137:82/live2/jsqx1.m3u8?id=jsgj&usign=ZOd7koEZ8hU90KR-NOSHPw
-江苏国际,http://38.75.136.137:82/live2/jstv.m3u8?id=jsgj&usign=ZOd7koEZ8hU90KR-NOSHPw
+江苏国际,http://38.75.136.137:82/live2/jsqx.m3u8?id=jsgj&usign=GLrhwaZeYAtvFQqJm84uUg
+江苏国际,http://38.75.136.137:82/live2/jsqx1.m3u8?id=jsgj&usign=GLrhwaZeYAtvFQqJm84uUg
+江苏国际,http://38.75.136.137:82/live2/jstv.m3u8?id=jsgj&usign=GLrhwaZeYAtvFQqJm84uUg
 江苏国际,http://58.210.97.102:1234/626064674
 江苏国际,http://8.138.7.223/tv/jstv.php?id=jsgj
 江苏国际,http://A/ku9/js/咪咕超简版.js?id=626064674
 江苏国际,http://bobohome.ignorelist.com:20247/migu?id=626064674
+江苏国际,http://hlsztemgsplive.miguvideo.com:8080/wd_r2/jstv/jsguoji/600/index.m3u8?msisdn=2027010116024362ae4ec54759448c82e8dba23f7e4559&mdspid=&spid=699067&netType=0&sid=5500260577&pid=2028597139&timestamp=20270101160243&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=626064674&ParentNodeID=-99&assertID=5500260577&client_ip=218.28.233.106&SecurityKey=20270101160243&promotionId=&mvid=5100186482&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=acead118e3517fd701775b27608fb35b
 江苏国际,http://kkk.888.3116598.xyz/api.php?n=xxxtw&id=7htTcs&tk=IaRTZBNZkJti
 江苏国际,http://mg.cttv.vip/626064674
 江苏国际,http://wfenf.x3322.net:7788/626064674
@@ -417,26 +408,21 @@ Yuki,https://lunbo.ottiptv.cc/huya/23663418
 江苏国际,https://iptv.raind.fun/626064674
 江苏国际,https://migu.188766.xyz/?migutoken=40b5abcea5c9faab5126430f1c35a453&id=%E6%B1%9F%E8%8B%8F%E5%9B%BD%E9%99%85&type=yy
 江苏国际,https://my9.ltd/tv/migu/?pid=626064674
-江苏国际,https://tv123.cc.cd/live.php?ch=2646&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=fa067050ca0de5fdda1dfcafe688ebd1b4461d890a08af40bc253734fba317be
-江苏国际HD,http://222.92.158.109:9889/rtp/239.49.1.81:8000
-江苏国际HD,http://222.92.94.26:9889/rtp/239.49.1.81:8000
+江苏国际,https://tv123.cc.cd/live.php?ch=2449&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=83b16048ae2b1d9101c03ea9ef02ab3b1eec99aa5d612859453884138e174aec
 江苏国际|枫斗直播,https://3.69mini.com/mg.php?token=80ad1e65541e17d2c2cb7d473f79ed
 江苏国际频道,http://121.237.244.68:8888/rtp/239.49.1.23:6000
-江苏国际频道,http://180.114.245.203:8800/rtp/239.49.1.23:6000
-江苏国际频道,http://180.114.247.225:8800/rtp/239.49.1.23:6000
-江苏国际频道,http://180.114.247.52:8800/rtp/239.49.1.23:6000
 河南国际,http://1.94.31.214/php/hntv.php?id=hngj
-浙江国际,http://121.199.48.54/live1/zjtv.m3u8?id=zjtv10&usign=ZOd7koEZ8hU90KR-NOSHPw
-浙江国际,http://121.199.48.54/live1/zjtv1.m3u8?id=zjtv10&usign=ZOd7koEZ8hU90KR-NOSHPw
-浙江国际,http://121.199.48.54/live1/zjtv2.m3u8?id=zjtv10&usign=ZOd7koEZ8hU90KR-NOSHPw
+浙江国际,http://121.199.48.54/live1/zjtv.m3u8?id=zjtv10&usign=GLrhwaZeYAtvFQqJm84uUg
+浙江国际,http://121.199.48.54/live1/zjtv1.m3u8?id=zjtv10&usign=GLrhwaZeYAtvFQqJm84uUg
+浙江国际,http://121.199.48.54/live1/zjtv2.m3u8?id=zjtv10&usign=GLrhwaZeYAtvFQqJm84uUg
 浙江国际,http://45.192.97.170:8880/play/11768.m3u8
-浙江国际,http://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8$LR•5•IPV4『线路2』
+浙江国际,http://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8$LR•5•IPV4『线路4』
 浙江国际,http://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8$浙江官方
 浙江国际,http://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8$浙江广电
 浙江国际,http://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8?
 浙江国际,http://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8?zzhed
 浙江国际,http://ali-m-l.cztv.com/channels/lantian/channel010/720p.m3u8
-浙江国际,http://ali-m-l.cztv.com/channels/lantian/channel010/720p.m3u8$LR•5•IPV4『线路5』
+浙江国际,http://ali-m-l.cztv.com/channels/lantian/channel010/720p.m3u8$LR•5•IPV4『线路2』
 浙江国际,http://ali-vl.cztv.com/channels/lantian/channel010/360p.m3u8
 浙江国际,http://ali-vl.cztv.com/channels/lantian/channel010/360p.m3u8$LR•5•IPV4『线路3』
 浙江国际,http://ali-vl.cztv.com/channels/lantian/channel010/360p.m3u8?a=1000&d=4e3d476240659192311f471b7b63aec2&k=d26568bae9dd23dd781c769c148459b2&t=1683180450
@@ -448,7 +434,7 @@ Yuki,https://lunbo.ottiptv.cc/huya/23663418
 浙江国际,http://zwebl02.cztv.com/live/channel101080P.m3u8?auth_key=2524708799-0-0-c9473fea1da3eff0f29f4c9cf2b36519
 浙江国际,https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8$LR•5•IPV4『线路1』
 浙江国际,https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8?
-浙江国际,https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8?$LR•5•IPV4『线路4』
+浙江国际,https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8?$LR•5•IPV4『线路5』
 浙江国际,https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8
 浙江国际,https://ali-xwl.cztv.com/live/channel101080Pnew.m3u8
 浙江国际,https://ali-xwl.cztv.com/live/channel10720Pnew.m3u8
@@ -474,21 +460,22 @@ Yuki,https://lunbo.ottiptv.cc/huya/23663418
 浙江国际|枫斗直播,https://stream1.freetv.fun/352b71137b4f026c65b26c34be3a0f8d48f845b620a6bc472a630aed2fa0e2b7.m3u8
 浙江国际频道,http://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8
 海王2：失落的王国 英语版,https://hd.ijycnd.com/play/7ax0g8Pa/index.m3u8
-深圳国际,http://121.199.48.54/live1/jsbv1.m3u8?id=gdszgj&usign=ZOd7koEZ8hU90KR-NOSHPw
-深圳国际,http://121.199.48.54/live1/jsbv2b.m3u8?id=gdszgj&usign=ZOd7koEZ8hU90KR-NOSHPw
+深圳国际,http://121.199.48.54/live1/jsbv1.m3u8?id=gdszgj&usign=GLrhwaZeYAtvFQqJm84uUg
+深圳国际,http://121.199.48.54/live1/jsbv2b.m3u8?id=gdszgj&usign=GLrhwaZeYAtvFQqJm84uUg
 深圳国际,http://nn.7x9d.cn/深圳最新.php?id=szgj
 深圳国际,http://ysift55.xyz/live/Papis0605/4ZVG7R5/269811.ts
 深圳国际|枫斗直播,http://47.108.20.161:8866/guangdong/shenzhen.php?id=szgj
 深圳国际|枫斗直播,http://yp.qqqtv.top/1/api.php?id=%E6%B7%B1%E5%9C%B3%E5%9B%BD%E9%99%85&auth=666858
 湖南.湖南国际,http://tvbox6.icu/tv/mgtv.php?id=229
-湖南国际,http://121.199.48.54/live1/hntv.m3u8?id=hngj&usign=ZOd7koEZ8hU90KR-NOSHPw
-湖南国际,http://121.199.48.54/live1/jsbv1.m3u8?id=hngj&usign=ZOd7koEZ8hU90KR-NOSHPw
-湖南国际,http://121.199.48.54/live1/jsbv2b.m3u8?id=hngj&usign=ZOd7koEZ8hU90KR-NOSHPw
+湖南国际,http://121.199.48.54/live1/hntv.m3u8?id=hngj&usign=GLrhwaZeYAtvFQqJm84uUg
+湖南国际,http://121.199.48.54/live1/jsbv1.m3u8?id=hngj&usign=GLrhwaZeYAtvFQqJm84uUg
+湖南国际,http://121.199.48.54/live1/jsbv2b.m3u8?id=hngj&usign=GLrhwaZeYAtvFQqJm84uUg
 湖南国际,http://220.169.100.41:10087/udp/239.76.246.102:1234$湖南电信
 湖南国际,http://38.75.136.137:98/gslb/dsdqbv/hngj.m3u8?auth=test20251009
-湖南国际,http://8.138.7.223/so/tool/live/20261205082325_00027.m3u8
 湖南国际,http://kkk.jjjj.jiduo.me/api.php?n=tttt&id=1138&tk=23a9aca1f79f
-湖南国际,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk4NzA0MDU0JnV1aWQ9NzdlMjlhYzJjMWNiY2Y4ODE3N2QxNjI3Y2JiOGUyNDgtNmEwZTI2Mzcmcz05NTQ4ODJhZDJmMTA2MDBkMjdjMjJhMjIyMDUxN2FhZCZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA
+湖南国际,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk4NzcyNDU5JnV1aWQ9ZmNlNTExNDVmOGJjNDVkODgzNjI5NzkxYmYxOGE4NzMmcz0wZWYwMDIzNGM3MTUxZDljNDg4OTlkMWVlZmYwMjg5NSZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA
+湖南国际,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk4Nzk3NjU0JnV1aWQ9ZmRhNjJkOGFiODgzNGEzZWI0ZjViZTM5ZmJjM2Y2ZmUmcz1hMGYxNTBhOThlOTA1ZjUyNmZjOGJhOGY1YTczZWNjOSZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA
+湖南国际,http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk4NzkwNDU0JnV1aWQ9NDk1OTA4ZDkwYTFiNDc4NjkxMTljZmM3NzdlY2Y2OTUmcz1iNTlhMDA2MTNhMWUzNDQzMzhlM2Y0ODZjYmJmZjNkNyZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA
 湖南国际,http://phonetx.qing.mgtv.com/nn_live/nn_x64/8.8&/HNGJMPP360.m3u8
 湖南国际,http://php.jdshipin.com/TVOD/iptv.php?id=hngj
 湖南国际,http://php.jdshipin.com:8880/itv6.php?cid=hnbblive&id=5015828848322021526
@@ -516,8 +503,8 @@ Yuki,https://lunbo.ottiptv.cc/huya/23663418
 湖南国际FHD,http://220.169.100.41:10087/udp/239.76.252.124:9000
 湖南国际FHD,http://220.169.109.72:802/udp/239.76.245.124:1234
 湖南国际FHD,http://220.169.109.72:802/udp/239.76.252.124:9000
-湖南国际FHD,http://58.46.28.109:8188/udp/239.76.245.124:1234
-湖南国际FHD,http://58.46.28.109:8188/udp/239.76.252.124:9000
+湖南国际FHD,http://58.46.29.1:8188/udp/239.76.245.124:1234
+湖南国际FHD,http://58.46.29.1:8188/udp/239.76.252.124:9000
 湖南国际|枫斗直播,http://8.07456.me:24901/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0
 湖南国际|枫斗直播,http://8.138.7.223/tv/mgtv.php?id=229
 湖南国际|枫斗直播,http://php.jdshipin.com:8880/iptv.php?id=hngj
@@ -533,9 +520,9 @@ Yuki,https://lunbo.ottiptv.cc/huya/23663418
 湖南国际频道,http://220.169.109.72:802/udp/239.76.246.102:1234
 湖南国际频道,http://220.169.109.72:802/udp/239.76.252.240:9000
 湖南国际频道,http://220.169.109.72:802/udp/239.76.253.102:9000
-湖南国际频道,http://58.46.28.109:8188/udp/239.76.246.102:1234
-湖南国际频道,http://58.46.28.109:8188/udp/239.76.252.240:9000
-湖南国际频道,http://58.46.28.109:8188/udp/239.76.253.102:9000
+湖南国际频道,http://58.46.29.1:8188/udp/239.76.246.102:1234
+湖南国际频道,http://58.46.29.1:8188/udp/239.76.252.240:9000
+湖南国际频道,http://58.46.29.1:8188/udp/239.76.253.102:9000
 澜湄国际频道,http://106.59.3.189:55555/rtp/239.200.200.33:8024
 环海南岛国际公路自行车赛 环岛骑行全民挑战赛day1 2026环岛骑行全民挑战赛Day1全场回放（官方解说） 12:00,http://101.200.122.188:1234/964202820
 环海南岛国际公路自行车赛 环岛骑行全民挑战赛day1 2026环岛骑行全民挑战赛开幕式全场回放（官方解说） 12:00,http://101.200.122.188:1234/964198063
@@ -559,20 +546,17 @@ Yuki,https://lunbo.ottiptv.cc/huya/23663418
 食人鱼3D【英语】（美国恐怖片）,https://vip.lz-cdn3.com/20220919/13848_fa0a86ca/index.m3u8
 🇮🇩印度尼西亚CNN Indonesia,http://live.cnnindonesia.com/livecnn/smil:cnntv.smil/chunklist_w1285822120_b384000_sleng.m3u8
 🇰🇷韩国KBS Drama,http://8.138.7.223/tv/korea.php?id=32
-🌍港奥台国际,https://tv123.cc.cd/live.php?ch=1&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=bad0879ebd3415f8d33142d493269280b23f72dc9a31a3a9c6428f86b2aca58a
-🔴 BBC America US,https://tv123.cc.cd/live.php?ch=132&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=b937eea93bf0ebe9ac2ae5eab6229b7e48e38e717319ace2f8e7eb975f397068
-🔴 BBC Four FHD UK,https://tv123.cc.cd/live.php?ch=83&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=fde5c127d5c42a499fb8de676a24c2075321ee868ca54f82652e0ccf1187d540
-🔴 BBC One FHD UK,https://tv123.cc.cd/live.php?ch=73&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=fbc2c0324fcd00f46c602da6d1d395dfd760f56a5a535fed0856ebe07d211a8a
-🔴 BBC Three FHD UK,https://tv123.cc.cd/live.php?ch=82&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=f641b0da254c664e89a853ac7f054261b3275745c57a77b60cea90a10c3a4fee
-🔴 BBC Two FHD UK,https://tv123.cc.cd/live.php?ch=74&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=b5fd02e6bb4d5939e7be6312668e07eb433c452e71527c35326311f8e0a3c267
-🔴 Channel 4 FHD UK,https://tv123.cc.cd/live.php?ch=75&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=16bcf1800656d9113055c5bfc451d0ec6906d35b4c6fd016a2daaca815847463
-🔴 Channel 5 FHD UK,https://tv123.cc.cd/live.php?ch=76&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=18c1f47cd10a6d3ce40de458694745f0fbdffe27946b54b4cddbd96fcb816b86
-🔴 ITV 1 FHD UK,https://tv123.cc.cd/live.php?ch=77&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=488d5a595dbda3eabae9e1bc3eb7e4aebd181af64cee8d4a6e57e26166cb36c6
-🔴 ITV 2 FHD UK,https://tv123.cc.cd/live.php?ch=78&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=cc7f1af38196ad326116c1ab928db9bbbf2700aeb5cd2154b9ead61cecf8f66b
-🔴 ITV 3 FHD UK,https://tv123.cc.cd/live.php?ch=79&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=ce49c23a00a2327ba19d39f241848e87bb639b5060aff4b1b7491a16c4db70e1
-🔴 ITV 4 FHD UK,https://tv123.cc.cd/live.php?ch=80&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=417d7a5cfef5fdabfc8068a67ec2c303c4395b6e1c54ba85b6d83046ec500495
-🔴 LaLiga TV FHD UK,https://tv123.cc.cd/live.php?ch=72&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=ab884e0d1e7701990bd04d8975e8c2d77f9271dfe6ec045f100c4b1a438872d6
-🔴 National Geographic FHD UK,https://tv123.cc.cd/live.php?ch=89&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=1eed350b471763de3861c975568a03d18ab7f49adc617632b73636ee783d2c34
-🔴 Red Bull TV FHD UK,https://tv123.cc.cd/live.php?ch=71&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=9acb96cb24e498a7338bf7c2964d39b246a9c1b51472be3327f313838ca88837
-🔴 Sky Max FHD UK,https://tv123.cc.cd/live.php?ch=81&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=63bb50c6ab46acd7e62b203eb35eb62b2cc2df888e3c6d7900693f2a7bc159b7
-🔴 USA Network US,https://tv123.cc.cd/live.php?ch=116&sid=dcd5c3c8d1c2bf2787232a3dfe160748&exp=1798756755&sig=0dbe25fd4dd9bc2525d821d0177ed9609f57b11744dfa148ff76f68563870a46
+🌍港奥台国际,https://tv123.cc.cd/live.php?ch=1&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=59baa3e1973e2c94b05b97f61007b4a2a77a733c8d95135fff69573d98e5e961
+🔴 BBC America US,https://tv123.cc.cd/live.php?ch=98&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=964315a4e391fe1f12b5756fcd6262cfd2c38581af94abad4bf3ee86542e6598
+🔴 BBC Four FHD UK,https://tv123.cc.cd/live.php?ch=51&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=a7587ef5a1d9599866411a9afd157eded093f5297f5683b7a89db2b00fdb7b90
+🔴 BBC One FHD UK,https://tv123.cc.cd/live.php?ch=44&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=00120a7fa38e056043ef019443a595eab49755252f70ac16769efb193a440f4c
+🔴 BBC Three FHD UK,https://tv123.cc.cd/live.php?ch=50&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=cfdddb507e3268cc46ad0c8d4f0d22a05a4f6a73aee1926d615be98eb3a6e310
+🔴 BBC Two FHD UK,https://tv123.cc.cd/live.php?ch=45&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=bbdf472c4c3d37824fb60c98f547a3191abce99dd1c8384d24922bad198fda69
+🔴 Channel 4 FHD UK,https://tv123.cc.cd/live.php?ch=46&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=7bb1c58d10a6e66a1b8b79dc7eadd9e499ecbe78dc4021d10a2e5acef9f8507f
+🔴 Channel 5 FHD UK,https://tv123.cc.cd/live.php?ch=47&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=6c2f5997b9ba559092bb0dd799d38d088ee77ceb476c90c20c472f82d819daf1
+🔴 ITV 1 FHD UK,https://tv123.cc.cd/live.php?ch=48&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=b40fa62e489a57b7e30171872a1b7e876acb101c6d573ad0ce7a4418b5a08058
+🔴 LaLiga TV FHD UK,https://tv123.cc.cd/live.php?ch=43&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=5c7deb3e50d81b893c6d00cb087667f9e0c8415128f29612d70ea619fca2a4e4
+🔴 National Geographic FHD UK,https://tv123.cc.cd/live.php?ch=56&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=ff6573633d22ed1fa38d0a18edaffb4620aabf269bb6b73fe31ad94b4440a76a
+🔴 Red Bull TV FHD UK,https://tv123.cc.cd/live.php?ch=42&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=400a7073900541e542a3cbffb2d42c1afb12df4f800850043d66d2b3b2e8d7c5
+🔴 Sky Max FHD UK,https://tv123.cc.cd/live.php?ch=49&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=7791fd64f36c196913b2d4965b18bee4bfd2459940ee5c2c1ffb62f4a4ba3904
+🔴 USA Network US,https://tv123.cc.cd/live.php?ch=82&sid=b974a769b78e04e85596fc34c77af24b&exp=1798844708&sig=d32fb54922697e7356fadcb5fa94c7e8037df6603ebba48f09a7f7d0d910a8e9

@@ -199,8 +199,6 @@ http://jfn.mitetech.cn:280/migu/play/624878970.m3u8
 http://jfn.mitetech.cn:280/migu/play/884121956.m3u8
 #EXTINF:-1 group-title="卫视频道-咪咕",北京卫视
 http://jfn.mitetech.cn:280/migu/play/630287636.m3u8
-#EXTINF:-1 group-title="卫视频道-咪咕",河北卫视
-http://jfn.mitetech.cn:280/migu/play/962042070.m3u8
 #EXTINF:-1 group-title="卫视频道-咪咕",辽宁卫视
 http://jfn.mitetech.cn:280/migu/play/630291707.m3u8
 #EXTINF:-1 group-title="卫视频道-咪咕",吉林卫视
@@ -211,8 +209,6 @@ http://jfn.mitetech.cn:280/migu/play/738906901.m3u8
 http://jfn.mitetech.cn:280/migu/play/651632648.m3u8
 #EXTINF:-1 group-title="卫视频道-咪咕",江苏卫视
 http://jfn.mitetech.cn:280/migu/play/623899368.m3u8
-#EXTINF:-1 group-title="卫视频道-咪咕",东南卫视
-http://jfn.mitetech.cn:280/migu/play/849116810.m3u8
 #EXTINF:-1 group-title="卫视频道-咪咕",江西卫视
 http://jfn.mitetech.cn:280/migu/play/783847495.m3u8
 #EXTINF:-1 group-title="卫视频道-咪咕",河南卫视
@@ -239,8 +235,6 @@ http://jfn.mitetech.cn:280/migu/play/956923145.m3u8
 http://jfn.mitetech.cn:280/migu/play/956904896.m3u8
 #EXTINF:-1 group-title="卫视频道-咪咕",大湾区卫视
 http://jfn.mitetech.cn:280/migu/play/608917627.m3u8
-#EXTINF:-1 group-title="卫视频道-咪咕",海峡卫视
-http://jfn.mitetech.cn:280/migu/play/849119120.m3u8
 #EXTINF:-1 group-title="地方频道-咪咕",上海第一财经
 http://jfn.mitetech.cn:280/migu/play/608780988.m3u8
 #EXTINF:-1 group-title="地方频道-咪咕",上视东方影视
@@ -15342,7 +15336,7 @@ http://47.99.202.156:8021/daili/zjqzly2.m3u8?v=1111vvw&line=1
 #EXTINF:-1 group-title="浙江频道-佳视",龙游生活娱乐
 http://47.99.202.156:8021/daili/zjqzly2.m3u8?v=1111vvw&line=2
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-1综合
-http://hlszymgsplive.miguvideo.com:8080/wd_r2/cctv/cctv1hd/1200/01.m3u8?msisdn=c4e7e8667cf4ba9c41009dfc4825d3dd&mdspid=&spid=699004&netType=0&sid=2201057821&pid=2028597139&timestamp=20261231173833&Channel_ID=0116_2600034600-99000-201600010035600&ProgramID=608807420&ParentNodeID=-99&assertID=2201057821&client_ip=36.133.87.35&SecurityKey=20261231173833&promotionId=&mvid=2201057821&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=00c0d9fdd5ea9ade1d48814f7c96da72&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=9b06ec426aef63fcae379426ec531885$L$i6
+http://hlszymgsplive.miguvideo.com:8080/wd_r2/cctv/cctv1hd/1200/01.m3u8?msisdn=951cf4341199cb611c71201863a712a1&mdspid=&spid=699004&netType=0&sid=2201057821&pid=2028597139&timestamp=20270101172738&Channel_ID=0116_2600034600-99000-201600010021129&ProgramID=608807420&ParentNodeID=-99&assertID=2201057821&client_ip=112.111.186.36&SecurityKey=20270101172738&promotionId=&mvid=2201057821&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=b808e30b196e6ad3198f6216ff3f0401&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=badad3a3c70b10839e3389b040ea35bc$L$i6
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-1综合
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-1综合
@@ -15354,13 +15348,17 @@ http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227262/index.m3u8
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-2财经
 http://pull-hls-f11.douyincdn.com/media/stream-120582480369812140.m3u8?expire=1799309617&sign=7e21472d59e46df6bc52c59e5935f930&exp_hrchy=w1&arch_hrchy=w1&major_anchor_level=common&t_id=037-20261231161337DFF57CE86DB278006E28-lQklPL
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-2财经
-http://hlsztemgsplive.miguvideo.com:8080/wd_r2/cctv/cctv2hd/1500/01.m3u8?msisdn=45d12fd35ce6b4831c352cc21b603e72&mdspid=&spid=699004&netType=0&sid=5500346945&pid=2028597139&timestamp=20261231163838&Channel_ID=0116_2600034600-99000-201600010090519&ProgramID=631780532&ParentNodeID=-99&assertID=5500346945&client_ip=180.163.74.78&SecurityKey=20261231163838&promotionId=&mvid=5101064231&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=1ace2d4dfbb1d61782fb223fa6690430&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=748a44b55f1a653626d02b19e163e123
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/cctv/cctv2hd/1500/01.m3u8?msisdn=0c131b1ba3a299e686af003629dca171&mdspid=&spid=699004&netType=0&sid=5500346945&pid=2028597139&timestamp=20270101164500&Channel_ID=0116_2600034600-99000-201600010095629&ProgramID=631780532&ParentNodeID=-99&assertID=5500346945&client_ip=116.130.185.174&SecurityKey=20270101164500&promotionId=&mvid=5101064231&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=45557fa89fdc1b0cd7605c5e912ccd8f&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=66e91155871b8d4b44265e125cb5f944
+#EXTINF:-1 group-title="央视频道-丰彩",CCTV-2财经
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-2财经
 http://39.134.67.108/PLTV/88888888/224/3221225599/1.m3u8
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-2财经
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225588/index.m3u8
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-3综艺
-http://hlszymgsplive.miguvideo.com:8080/wd_r2/2018/ocn/cctv3hd/2000/01.m3u8?msisdn=1f1846d14dbe8bf9adadfd1cf8356be9&mdspid=&spid=699004&netType=0&sid=5500212864&pid=2028597139&timestamp=20261231171353&Channel_ID=0116_2600034600-99000-201600010084942&ProgramID=624878271&ParentNodeID=-99&assertID=5500212864&client_ip=39.173.178.206&SecurityKey=20261231171353&promotionId=&mvid=5100001683&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=9bea6441a443405fbb0c1f09d4269009&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=324fd592ba9a4739e697990c71eb34b9$L$i6
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/2018/ocn/cctv3hd/2000/01.m3u8?msisdn=b3201a5907d229dfd520c9167fb1e24b&mdspid=&spid=699004&netType=0&sid=5500212864&pid=2028597139&timestamp=20270101165140&Channel_ID=0116_2600034600-99000-201600010038927&ProgramID=624878271&ParentNodeID=-99&assertID=5500212864&client_ip=125.39.93.25&SecurityKey=20270101165140&promotionId=&mvid=5100001683&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=ef4cba762ec848bcf56733ac21155878&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=20c665bdb5c79dd525eda618046c9235$L$i6
+#EXTINF:-1 group-title="央视频道-丰彩",CCTV-3综艺
+http://hlszymgsplive.miguvideo.com:8080/wd_r2/2018/ocn/cctv3hd/2000/01.m3u8?msisdn=83f89cfa2c14695d8fa6bf6ccc43569c&mdspid=&spid=699004&netType=0&sid=5500212864&pid=2028597139&timestamp=20270101171534&Channel_ID=0116_2600034600-99000-201600010059467&ProgramID=624878271&ParentNodeID=-99&assertID=5500212864&client_ip=36.139.100.49&SecurityKey=20270101171534&promotionId=&mvid=5100001683&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=230b9234d9b7d5a51ae8b39be5193966&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=b030c3c7516506c776e8cb9345513540$D$i6
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-3综艺
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-3综艺
@@ -15370,7 +15368,9 @@ http://39.134.67.108/PLTV/88888888/224/3221225799/1.m3u8
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-3综艺
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226021/index.m3u8
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-4中文国际
-http://hlszymgsplive.miguvideo.com:8080/wd_r2/cctv/cctv4hd/1500/01.m3u8?msisdn=2360374ce57c7105423c12cc9a11d779&mdspid=&spid=699004&netType=0&sid=5500346947&pid=2028597139&timestamp=20261231170836&Channel_ID=0116_2600034600-99000-201600010059760&ProgramID=631780421&ParentNodeID=-99&assertID=5500346947&client_ip=39.173.178.193&SecurityKey=20261231170836&promotionId=&mvid=5101064235&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=8d3a7c0dc7b39a399a24dd4ed6c08448&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=4ce818be0195de346f0d429314e07e94$L$i6
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/cctv/cctv4hd/1500/01.m3u8?msisdn=99979f724caa4d7ce0145a9495ba44c6&mdspid=&spid=699004&netType=0&sid=5500346947&pid=2028597139&timestamp=20270101165102&Channel_ID=0116_2600034600-99000-201600010097171&ProgramID=631780421&ParentNodeID=-99&assertID=5500346947&client_ip=125.39.93.161&SecurityKey=20270101165102&promotionId=&mvid=5101064235&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=5ffea88420976c21020c34c790a96794&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=940f01f165430cfa57724d79934a7406$L$i6
+#EXTINF:-1 group-title="央视频道-丰彩",CCTV-4中文国际
+http://hlszymgsplive.miguvideo.com:8080/wd_r2/cctv/cctv4hd/1500/01.m3u8?msisdn=b0307c712038602114098ca48f985a92&mdspid=&spid=699004&netType=0&sid=5500346947&pid=2028597139&timestamp=20270101171249&Channel_ID=0116_2600034600-99000-201600010013799&ProgramID=631780421&ParentNodeID=-99&assertID=5500346947&client_ip=219.152.90.94&SecurityKey=20270101171249&promotionId=&mvid=5101064235&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=d11f819e30ccaba756cdab52545f6011&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=2561437d0ae24784a5176477b63fe854$D$i6
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-4中文国际
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-4中文国际
@@ -15380,7 +15380,7 @@ http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226007/index.m3u8
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-4中文国际
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227235/index.m3u8
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-5体育
-http://hlszymgsplive.miguvideo.com:8080/wd_r2/cctv/cctv5hdnew/1200/01.m3u8?msisdn=ae05fb73aa057812fdddb1b721ca02b8&mdspid=&spid=699004&netType=0&sid=5500516171&pid=2028597139&timestamp=20261231170338&Channel_ID=0116_2600034600-99000-201600010030421&ProgramID=641886683&ParentNodeID=-99&assertID=5500516171&client_ip=123.156.231.125&SecurityKey=20261231170338&promotionId=&mvid=5102048712&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=7058ab71f41ebf46eaf3d2fdd7fec4c6&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=1b8bc98b3e0eefa748a9e22cdd6d4ae7
+http://hlszymgsplive.miguvideo.com:8080/wd_r2/cctv/cctv5hdnew/1200/01.m3u8?msisdn=92b3dc61248062c616d96304d21e0968&mdspid=&spid=699004&netType=0&sid=5500516171&pid=2028597139&timestamp=20270101170635&Channel_ID=0116_2600034600-99000-201600010081980&ProgramID=641886683&ParentNodeID=-99&assertID=5500516171&client_ip=219.152.94.151&SecurityKey=20270101170635&promotionId=&mvid=5102048712&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=882a318868d91a07ddd5a9a3be1b21eb&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=3e97544505101bc5b8cd10b49b281e6b
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-5体育
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5-HQ/G_CCTV-5-HQ.m3u8
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-5体育
@@ -15390,7 +15390,7 @@ http://39.134.67.108/PLTV/88888888/224/3221225818/1.m3u8
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-5体育
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226019/index.m3u8
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-5+体育赛事
-http://hlszymgsplive.miguvideo.com:8080/wd_r2/cctv/cctv5plusnew/1200/01.m3u8?msisdn=100f5e66593fafb76818c91e2ec5f7ee&mdspid=&spid=699004&netType=0&sid=5500516288&pid=2028597139&timestamp=20261231170242&Channel_ID=0116_2600034600-99000-201600010030974&ProgramID=641886773&ParentNodeID=-99&assertID=5500516288&client_ip=211.90.247.199&SecurityKey=20261231170242&promotionId=&mvid=5102048803&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=95aaf81150096713a924666fb9a31b79&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=4d1787bae846a83c958820279c5f0ee7
+http://hlszymgsplive.miguvideo.com:8080/wd_r2/cctv/cctv5plusnew/1200/01.m3u8?msisdn=b6d291674b1c143f8c8884f56a436568&mdspid=&spid=699004&netType=0&sid=5500516288&pid=2028597139&timestamp=20270101170354&Channel_ID=0116_2600034600-99000-201600010001947&ProgramID=641886773&ParentNodeID=-99&assertID=5500516288&client_ip=36.133.192.232&SecurityKey=20270101170354&promotionId=&mvid=5102048803&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=3cc5533e91eb898406aecef73f56f2b3&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=d5a001aba24033c019cb261b9588e04c
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-5+体育赛事
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226477/index.m3u8
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-5+体育赛事
@@ -15398,7 +15398,7 @@ http://39.134.67.108/PLTV/88888888/224/3221225507/1.m3u8
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-5+体育赛事
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225603/index.m3u8
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-6电影
-http://hlszymgsplive.miguvideo.com:8080/wd_r2/2018/ocn/cctv6hd/2000/01.m3u8?msisdn=1d858500eca6d18532dec8520daf454e&mdspid=&spid=699004&netType=0&sid=5500212872&pid=2028597139&timestamp=20261231170609&Channel_ID=0116_2600034600-99000-201600010085918&ProgramID=624878396&ParentNodeID=-99&assertID=5500212872&client_ip=123.156.231.80&SecurityKey=20261231170609&promotionId=&mvid=5100001694&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=d4db9c434321e0a02812d5189a65cbd3&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=176428f3b2b3a08fbaddaa218497ecc4
+http://hlszymgsplive.miguvideo.com:8080/wd_r2/2018/ocn/cctv6hd/2000/01.m3u8?msisdn=48c6e91f5b19fc95c0120333c6ee24f2&mdspid=&spid=699004&netType=0&sid=5500212872&pid=2028597139&timestamp=20270101170739&Channel_ID=0116_2600034600-99000-201600010097748&ProgramID=624878396&ParentNodeID=-99&assertID=5500212872&client_ip=219.152.93.97&SecurityKey=20270101170739&promotionId=&mvid=5100001694&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=6d0c645bb268fa71915f9ac8dbe00a9a&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=354eeee1ceabb3587b3178fda52a3969
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-6电影
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-6电影
@@ -15406,7 +15406,7 @@ http://39.134.67.108/PLTV/88888888/224/3221225814/1.m3u8
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-6电影
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226010/index.m3u8
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-7国防军事
-http://hlszymgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv7hd/51/01.m3u8?msisdn=100f5e66593fafb76818c91e2ec5f7ee&mdspid=&spid=699004&netType=0&sid=5501083622&pid=2028597139&timestamp=20261231170210&Channel_ID=0116_2600034600-99000-201600010062734&ProgramID=673168121&ParentNodeID=-99&assertID=5501083622&client_ip=211.90.247.48&SecurityKey=20261231170210&promotionId=&mvid=5102910278&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=6a86beb42955abb0d79719a096696c0d&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=28c3533be45d64e577d6d57efd646f2c
+http://hlszymgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv7hd/51/01.m3u8?msisdn=b6d291674b1c143f8c8884f56a436568&mdspid=&spid=699004&netType=0&sid=5501083622&pid=2028597139&timestamp=20270101170322&Channel_ID=0116_2600034600-99000-201600010045217&ProgramID=673168121&ParentNodeID=-99&assertID=5501083622&client_ip=36.133.195.82&SecurityKey=20270101170322&promotionId=&mvid=5102910278&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=ce9aebce4e45e2fe68a2238f5157a5cc&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=90c36002d05ec9330c7a5c4efc5c25be
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-7国防军事
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-7国防军事
@@ -15414,7 +15414,7 @@ http://39.134.67.108/PLTV/88888888/224/3221225671/1.m3u8
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-7国防军事
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225733/index.m3u8
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-8电视剧
-http://hlszymgsplive.miguvideo.com:8080/wd_r2/2018/ocn/cctv8hd/2000/01.m3u8?msisdn=9dc6f6ce97b709de3a0d0e2e21b6bf6a&mdspid=&spid=699004&netType=0&sid=5500212868&pid=2028597139&timestamp=20261231170438&Channel_ID=0116_2600034600-99000-201600010039516&ProgramID=624878356&ParentNodeID=-99&assertID=5500212868&client_ip=123.156.231.197&SecurityKey=20261231170438&promotionId=&mvid=5100001695&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=e7f4ea56f36ea597bcd885e9a789962d&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=129342e8502fff9e400d56ddec738675
+http://hlszymgsplive.miguvideo.com:8080/wd_r2/2018/ocn/cctv8hd/2000/01.m3u8?msisdn=86d8f6afef7cf04b70592b730c78e0f6&mdspid=&spid=699004&netType=0&sid=5500212868&pid=2028597139&timestamp=20270101170935&Channel_ID=0116_2600034600-99000-201600010096337&ProgramID=624878356&ParentNodeID=-99&assertID=5500212868&client_ip=113.250.160.56&SecurityKey=20270101170935&promotionId=&mvid=5100001695&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=9021534d2fb3f926feb5cf51d0d98284&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=6590c8445d4a0c4739196f7cf4c2d39c
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-8电视剧
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-8电视剧
@@ -15424,7 +15424,7 @@ http://39.134.67.108/PLTV/88888888/224/3221225795/1.m3u8
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-8电视剧
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226008/index.m3u8
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-9纪录
-http://hlszymgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv9hd/51/01.m3u8?msisdn=100f5e66593fafb76818c91e2ec5f7ee&mdspid=&spid=699004&netType=0&sid=5501083624&pid=2028597139&timestamp=20261231170139&Channel_ID=0116_2600034600-99000-201600010012789&ProgramID=673168140&ParentNodeID=-99&assertID=5501083624&client_ip=211.90.247.224&SecurityKey=20261231170139&promotionId=&mvid=5102910384&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=087c718122d16a38188d9abc32b7d30b&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=55218160226a6e1cc88598f265e2186b
+http://hlszymgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv9hd/51/01.m3u8?msisdn=b6d291674b1c143f8c8884f56a436568&mdspid=&spid=699004&netType=0&sid=5501083624&pid=2028597139&timestamp=20270101170251&Channel_ID=0116_2600034600-99000-201600010007060&ProgramID=673168140&ParentNodeID=-99&assertID=5501083624&client_ip=36.134.127.131&SecurityKey=20270101170251&promotionId=&mvid=5102910384&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=76ad0630e7593550d9bd8df51ec046a9&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=8e3c500252f664d821e0a75eb86cc9ba
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-9纪录
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-9-HQ/G_CCTV-9-HQ.m3u8
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-9纪录
@@ -15434,7 +15434,7 @@ http://39.134.67.108/PLTV/88888888/224/3221225676/1.m3u8
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-9纪录
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225734/index.m3u8
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-10科教
-http://hlszymgsplive.miguvideo.com:8080/wd_r2/2018/ocn/cctv10hd/2000/01.m3u8?msisdn=57e3aa6ba3a9004ab9e13a4a20b526d2&mdspid=&spid=699004&netType=0&sid=5500212874&pid=2028597139&timestamp=20261231165713&Channel_ID=0116_2600034600-99000-201600010042019&ProgramID=624878405&ParentNodeID=-99&assertID=5500212874&client_ip=123.158.252.39&SecurityKey=20261231165713&promotionId=&mvid=5100001696&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=a82fd5298b3f77abc953bc3cce6d18cb&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=f93bfc36e874259a76ec0f1ad3a3d33d
+http://hlszymgsplive.miguvideo.com:8080/wd_r2/2018/ocn/cctv10hd/2000/01.m3u8?msisdn=71ad13a8bbdae913084726d2e9064c5b&mdspid=&spid=699004&netType=0&sid=5500212874&pid=2028597139&timestamp=20270101165948&Channel_ID=0116_2600034600-99000-201600010084297&ProgramID=624878405&ParentNodeID=-99&assertID=5500212874&client_ip=36.134.130.239&SecurityKey=20270101165948&promotionId=&mvid=5100001696&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=8cc995bafe8a33d832a254b18b89e464&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=7e9e1891617e1df2d9fa2a0988eb233d
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-10科教
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-10-HQ/G_CCTV-10-HQ.m3u8
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-10科教
@@ -15442,7 +15442,7 @@ http://39.134.67.108/PLTV/88888888/224/3221225677/1.m3u8
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-10科教
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225730/index.m3u8
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-11戏曲
-http://hlszymgsplive.miguvideo.com:8080/migu/kailu/cctv11hd/51/20200103/01.m3u8?msisdn=57e3aa6ba3a9004ab9e13a4a20b526d2&mdspid=&spid=699004&netType=0&sid=5500988610&pid=2028597139&timestamp=20261231165608&Channel_ID=0116_2600034600-99000-201600010071431&ProgramID=667987558&ParentNodeID=-99&assertID=5500988610&client_ip=123.158.252.210&SecurityKey=20261231165608&promotionId=&mvid=5102751362&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=d17226eb2ea7c2dbcd5281108530d9bc&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=8ccdcb7e164e2af8558f4f0846d26585
+http://hlszymgsplive.miguvideo.com:8080/migu/kailu/cctv11hd/51/20200103/01.m3u8?msisdn=71ad13a8bbdae913084726d2e9064c5b&mdspid=&spid=699004&netType=0&sid=5500988610&pid=2028597139&timestamp=20270101165830&Channel_ID=0116_2600034600-99000-201600010031219&ProgramID=667987558&ParentNodeID=-99&assertID=5500988610&client_ip=27.38.186.179&SecurityKey=20270101165830&promotionId=&mvid=5102751362&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=148527190bd68420073a87667af7e7b7&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=4dfa6f3127e6038ef5586ef25b1b02b7
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-11戏曲
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-11戏曲
@@ -15450,7 +15450,7 @@ http://39.134.67.108/PLTV/88888888/224/3221225517/1.m3u8
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-11戏曲
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225597/index.m3u8
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-12社会与法
-http://hlszymgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv12hd/51/01.m3u8?msisdn=9350741ed73b9e09b8346bca25fce8e5&mdspid=&spid=699004&netType=0&sid=5501083627&pid=2028597139&timestamp=20261231170022&Channel_ID=0116_2600034600-99000-201600010011112&ProgramID=673168185&ParentNodeID=-99&assertID=5501083627&client_ip=211.90.247.95&SecurityKey=20261231170022&promotionId=&mvid=5102910389&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=6b716aefbd423d474bc257dbaf362721&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=059b448a0b244cc0f0054fa4114978ee
+http://hlszymgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv12hd/51/01.m3u8?msisdn=b6d291674b1c143f8c8884f56a436568&mdspid=&spid=699004&netType=0&sid=5501083627&pid=2028597139&timestamp=20270101170220&Channel_ID=0116_2600034600-99000-201600010007194&ProgramID=673168185&ParentNodeID=-99&assertID=5501083627&client_ip=36.138.61.91&SecurityKey=20270101170220&promotionId=&mvid=5102910389&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=b52e3600bf27f5617f29c8d70aa6a584&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=6d9afbf3ac430352ab908b06e287f49a
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-12社会与法
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-12-HQ/G_CCTV-12-HQ.m3u8
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-12社会与法
@@ -15458,11 +15458,11 @@ http://39.134.67.108/PLTV/88888888/224/3221225669/1.m3u8
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-12社会与法
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225731/index.m3u8
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-13新闻
-http://pull-hls-f6.douyinliving.com/media/stream-697133594282820434/index.m3u8?k=3834c44147eb9c9b&t=1799310395&arch_hrchy=s2&s_anchor=1&major_anchor_level=vip&t_id=037-2026123116263474C301F88EBCC16028A1-U3qK41
+http://pull-hls-f26.douyinliving.com/media/stream-697171293290365778.m3u8?expire=6b400b2e&sign=319136add1a42a691e8528fb7ed0281e&s_anchor=1&arch_hrchy=s2&major_anchor_level=vip&t_id=037-2027010106011791B5A10C69DAB65D4341-GlsSVB
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-13新闻
-http://pull-hls-f26.douyinliving.com/media/stream-697129158529516370.m3u8?expire=6b3f4c1d&sign=908c682e73c9ead133a0a1d66f70772d&s_anchor=1&arch_hrchy=s2&major_anchor_level=vip&t_id=037-20261231162604EE30966B51948B5F5DC9-wFzuMm
+http://pull-hls-f26.douyinliving.com/media/stream-697175545986417490.m3u8?expire=6b40add9&sign=8999d548520959501629455558e965b4&arch_hrchy=s2&s_anchor=1&major_anchor_level=vip&t_id=037-20270101173520E6632C4FE8F878659682-IPaXqh
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-13新闻
-http://hlszymgsplive.miguvideo.com:8080/envivo_x/2018/SD/cctv13/2000/01.m3u8?msisdn=2740f03b2dc23a0bec5ffd33933f0315&mdspid=&spid=699004&netType=0&sid=2202208864&pid=2028597139&timestamp=20261231165825&Channel_ID=0116_2600034600-99000-201600010003612&ProgramID=608807423&ParentNodeID=-99&assertID=2202208864&client_ip=211.90.247.209&SecurityKey=20261231165825&promotionId=&mvid=2202208864&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=fa268b41bae8b7cfaf35469871fe3fda&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=338d39fecaa0ec05a1a7b704b61f7c48$L$i6
+http://hlszymgsplive.miguvideo.com:8080/envivo_x/2018/SD/cctv13/2000/01.m3u8?msisdn=4c5db6dfa812b52fe4ee60e2beec1417&mdspid=&spid=699004&netType=0&sid=2202208864&pid=2028597139&timestamp=20270101170107&Channel_ID=0116_2600034600-99000-201600010098122&ProgramID=608807423&ParentNodeID=-99&assertID=2202208864&client_ip=36.137.240.225&SecurityKey=20270101170107&promotionId=&mvid=2202208864&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=eff79ceeaecafa345c55a523b48d7493&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=97a51e74db081d9b3afc982cd24a9094
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-13新闻
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-13新闻
@@ -15470,7 +15470,7 @@ http://39.134.67.108/PLTV/88888888/224/3221225812/1.m3u8
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-13新闻
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226011/index.m3u8
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-14少儿
-http://hlszymgsplive.miguvideo.com:8080/wd_r2/2018/ocn/cctv14hd/2000/01.m3u8?msisdn=57e3aa6ba3a9004ab9e13a4a20b526d2&mdspid=&spid=699004&netType=0&sid=5500212875&pid=2028597139&timestamp=20261231165640&Channel_ID=0116_2600034600-99000-201600010002206&ProgramID=624878440&ParentNodeID=-99&assertID=5500212875&client_ip=123.158.252.107&SecurityKey=20261231165640&promotionId=&mvid=5100001697&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=c04e91226b4ddc67220715083feb6f75&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=0a596b74053c7ddb0bcda8fd3b9e66f3
+http://hlszymgsplive.miguvideo.com:8080/wd_r2/2018/ocn/cctv14hd/2000/01.m3u8?msisdn=a65fbf16a36730c20be8be7d85f68555&mdspid=&spid=699004&netType=0&sid=5500212875&pid=2028597139&timestamp=20270101170052&Channel_ID=0116_2600034600-99000-201600010001661&ProgramID=624878440&ParentNodeID=-99&assertID=5500212875&client_ip=36.134.130.64&SecurityKey=20270101170052&promotionId=&mvid=5100001697&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=bb3f78e970b212f8f14736ae3693a095&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=8b30d881be27329c24ff8eceab67ace6
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-14少儿
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-14少儿
@@ -15478,7 +15478,7 @@ http://39.134.67.108/PLTV/88888888/224/3221225674/1.m3u8
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-14少儿
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225732/index.m3u8
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-15音乐
-http://hlszymgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv15hd/51/01.m3u8?msisdn=57e3aa6ba3a9004ab9e13a4a20b526d2&mdspid=&spid=699004&netType=0&sid=5501083628&pid=2028597139&timestamp=20261231165537&Channel_ID=0116_2600034600-99000-201600010038832&ProgramID=673168223&ParentNodeID=-99&assertID=5501083628&client_ip=183.249.96.80&SecurityKey=20261231165537&promotionId=&mvid=5102910391&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=6eae333c6d5668a596294dd54ca23acf&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=90ab04d32e3858f9dee5f2d435c254ad
+http://hlszymgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv15hd/51/01.m3u8?msisdn=71ad13a8bbdae913084726d2e9064c5b&mdspid=&spid=699004&netType=0&sid=5501083628&pid=2028597139&timestamp=20270101165759&Channel_ID=0116_2600034600-99000-201600010096421&ProgramID=673168223&ParentNodeID=-99&assertID=5501083628&client_ip=36.134.130.180&SecurityKey=20270101165759&promotionId=&mvid=5102910391&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=7e5bae623f1e5cd1b6be3ceb2446558c&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=8d7dc2258f462e813f7d8b6816942b5b
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-15音乐
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-15音乐
@@ -15500,9 +15500,9 @@ http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226100/index.m3u8
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-16奥林匹克
 rtsp://124.152.128.50/PLTV/88888910/224/3221225605/10000100000000060000000000566169_0.smil
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-17农业农村
-http://pull-hs-f5.flive.douyincdn.com/media/stream-697165654669918892/index.m3u8?expire=1799284371&sign=13c870bdf15bd592b6c6167d968a2d74&volcSecret=13c870bdf15bd592b6c6167d968a2d74&volcTime=1799284371&arch_hrchy=w1&exp_hrchy=w1&major_anchor_level=common&t_id=037-202612310912503740400B79002FB9D0B3-LxNNu4
+http://pull-hls-f11.douyincdn.com/media/stream-697171075590259372.m3u8?expire=1799380214&sign=0794cddd9a0bd94b939bfbaa50e6c6ea&arch_hrchy=w1&exp_hrchy=w1&major_anchor_level=common&t_id=037-20270101115013B84CFC03A4E9535A15AA-BQFS2P
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-17农业农村
-http://hlszymgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv17hd/51/01.m3u8?msisdn=fd999150d0eb5cb328d1b452ff0898e2&mdspid=&spid=699004&netType=0&sid=5501083631&pid=2028597139&timestamp=20261231165338&Channel_ID=0116_2600034600-99000-201600010021030&ProgramID=673168256&ParentNodeID=-99&assertID=5501083631&client_ip=183.249.96.75&SecurityKey=20261231165338&promotionId=&mvid=5102910396&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=a51a32ac26e99e61def01f583ae49305&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=ac94bbf0b3977a260385450488eb50d5
+http://hlszymgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv17hd/51/01.m3u8?msisdn=71ad13a8bbdae913084726d2e9064c5b&mdspid=&spid=699004&netType=0&sid=5501083631&pid=2028597139&timestamp=20270101165728&Channel_ID=0116_2600034600-99000-201600010015313&ProgramID=673168256&ParentNodeID=-99&assertID=5501083631&client_ip=36.134.130.15&SecurityKey=20270101165728&promotionId=&mvid=5102910396&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=d89e0ab8bf746b5fa718a07c4991330d&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=8460e983d1ea48e86ba9e912d0f0f435
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-17农业农村
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8
 #EXTINF:-1 group-title="央视频道-丰彩",CCTV-17农业农村
@@ -15564,7 +15564,7 @@ http://live.zhengzhouyunmei.com/playlist/830.m3u8
 #EXTINF:-1 group-title="央视频道-丰彩",欢乐生活
 http://live.zhengzhouyunmei.com/playlist/874.m3u8
 #EXTINF:-1 group-title="卫视频道-丰彩",北京卫视
-http://hlszymgsplive.miguvideo.com:8080/migu/kailu/bjws/51/20251127/01.m3u8?msisdn=c360bfb2ddbb8797acfeffc12ebfe4c6&mdspid=&spid=600697&netType=0&sid=5910022306&pid=2028597139&timestamp=20261231164538&Channel_ID=0116_2600034600-99000-201600010004745&ProgramID=630287636&ParentNodeID=-99&assertID=5910022306&client_ip=101.71.99.181&SecurityKey=20261231164538&promotionId=&mvid=5101042960&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=a4c234c5e59a7438e4a08bf12317511b&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=9bc13a2da8c615c5ec8641843dc860d7$L$i6
+http://hlszymgsplive.miguvideo.com:8080/migu/kailu/bjws/51/20251127/01.m3u8?msisdn=39d295d2535494f8c65d0eff8870512b&mdspid=&spid=600697&netType=0&sid=5910022306&pid=2028597139&timestamp=20270101165345&Channel_ID=0116_2600034600-99000-201600010007062&ProgramID=630287636&ParentNodeID=-99&assertID=5910022306&client_ip=36.133.48.47&SecurityKey=20270101165345&promotionId=&mvid=5101042960&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=aada46e881b2b5aa16d1e770a677761e&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=9dfe3d38886b3e63485b7fd3b3b9da3d
 #EXTINF:-1 group-title="卫视频道-丰彩",北京卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_BEIJING-HQ/G_BEIJING-HQ.m3u8
 #EXTINF:-1 group-title="卫视频道-丰彩",北京卫视
@@ -15590,7 +15590,7 @@ http://play1-qk.nmtv.cn/live/3621481general.m3u8
 #EXTINF:-1 group-title="卫视频道-丰彩",内蒙古卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_NEIMENGGU/G_NEIMENGGU.m3u8
 #EXTINF:-1 group-title="卫视频道-丰彩",辽宁卫视
-http://hlsztemgsplive.miguvideo.com:8080/wd_r2/2018/ocn/liaoningwshd/2000/01.m3u8?msisdn=b2a8c031edeaf209a4a1478997a7d0e8&mdspid=&spid=600572&netType=0&sid=5910022198&pid=2028597139&timestamp=20261231163400&Channel_ID=0116_2600034600-99000-201600010021850&ProgramID=630291707&ParentNodeID=-99&assertID=5910022198&client_ip=210.51.27.218&SecurityKey=20261231163400&promotionId=&mvid=5101043014&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=fed9c1d2c69c7a3d483f16b6cafb2771&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=d4e92cdda9a8f295e51fdfefe223d6b5
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/2018/ocn/liaoningwshd/2000/01.m3u8?msisdn=057fdeaaa26d8ea594e429c9f5b01b3b&mdspid=&spid=600572&netType=0&sid=5910022198&pid=2028597139&timestamp=20270101163847&Channel_ID=0116_2600034600-99000-201600010096193&ProgramID=630291707&ParentNodeID=-99&assertID=5910022198&client_ip=61.240.29.29&SecurityKey=20270101163847&promotionId=&mvid=5101043014&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=5633c804714863a09f4415730f6e7db0&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=f3858d418f4beb82cb3ee6b52bd78709
 #EXTINF:-1 group-title="卫视频道-丰彩",辽宁卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_LIAONING-HQ/G_LIAONING-HQ.m3u8
 #EXTINF:-1 group-title="卫视频道-丰彩",辽宁卫视
@@ -15606,7 +15606,7 @@ rtsp://139.215.98.88/PLTV/88888888/224/3221225835/100001000000000600000000146983
 #EXTINF:-1 group-title="卫视频道-丰彩",吉林卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226397/index.m3u8
 #EXTINF:-1 group-title="卫视频道-丰彩",黑龙江卫视
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/nxjj/51/20251225/01.m3u8?msisdn=b2a8c031edeaf209a4a1478997a7d0e8&mdspid=&spid=600697&netType=0&sid=5910022409&pid=2028597139&timestamp=20261231163431&Channel_ID=0116_2600034600-99000-201600010082863&ProgramID=738906901&ParentNodeID=-99&assertID=5910022409&client_ip=210.51.27.202&SecurityKey=20261231163431&promotionId=&mvid=5900004349&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=fe9b16da21f6041d84a4b0bee872d834&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=d8130e41fb113b04f5a8e161bf681ecb
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/nxjj/51/20251225/01.m3u8?msisdn=057fdeaaa26d8ea594e429c9f5b01b3b&mdspid=&spid=600697&netType=0&sid=5910022409&pid=2028597139&timestamp=20270101163920&Channel_ID=0116_2600034600-99000-201600010095033&ProgramID=738906901&ParentNodeID=-99&assertID=5910022409&client_ip=61.240.29.162&SecurityKey=20270101163920&promotionId=&mvid=5900004349&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=af1b315b4a33c5648895bd1648354ae2&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=3de18e9248ee22fb297aad991b56ace0
 #EXTINF:-1 group-title="卫视频道-丰彩",黑龙江卫视
 https://idclive.hljtv.com:4430/live/hljws_own.m3u8
 #EXTINF:-1 group-title="卫视频道-丰彩",黑龙江卫视
@@ -15618,7 +15618,7 @@ http://39.134.67.108/PLTV/88888888/224/3221226327/index.m3u8
 #EXTINF:-1 group-title="卫视频道-丰彩",黑龙江卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226327/index.m3u8
 #EXTINF:-1 group-title="卫视频道-丰彩",东方卫视
-http://hlszymgsplive.miguvideo.com:8080/wd_r4/dfl/dongfangwshd/1200/01.m3u8?msisdn=e7b5016ecc36d7123725a357bbb31244&mdspid=&spid=600697&netType=0&sid=5910022185&pid=2028597139&timestamp=20261231164744&Channel_ID=0116_2600034600-99000-201600010032871&ProgramID=651632648&ParentNodeID=-99&assertID=5910022185&client_ip=183.249.96.85&SecurityKey=20261231164744&promotionId=&mvid=5100043384&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=c85bfdc187f603fe29f69b6fde7e115b&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=d083837e1c9435fa1d20c7e7cad7e7db$L$i6
+http://hlszymgsplive.miguvideo.com:8080/wd_r4/dfl/dongfangwshd/1200/01.m3u8?msisdn=0bee14df4a5778da5bfa8500397c9a60&mdspid=&spid=600697&netType=0&sid=5910022185&pid=2028597139&timestamp=20270101165446&Channel_ID=0116_2600034600-99000-201600010081403&ProgramID=651632648&ParentNodeID=-99&assertID=5910022185&client_ip=36.133.241.112&SecurityKey=20270101165446&promotionId=&mvid=5100043384&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=4762073456b19c9ebf21bf92c5f515ab&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=d06812e629439f73d6134c4373429679
 #EXTINF:-1 group-title="卫视频道-丰彩",东方卫视
 http://by4.nty.tv189.cn/live/tm-xpdfws-4000k.m3u8
 #EXTINF:-1 group-title="卫视频道-丰彩",东方卫视
@@ -15628,7 +15628,7 @@ http://39.134.67.108/PLTV/88888888/224/3221225942/1.m3u8
 #EXTINF:-1 group-title="卫视频道-丰彩",东方卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225735/index.m3u8
 #EXTINF:-1 group-title="卫视频道-丰彩",江苏卫视
-http://hlszymgsplive.miguvideo.com:8080/wd_r2/cctv/jiangsuhd/1200/01.m3u8?msisdn=fa7c49f52397b696b50f6dcda09b8f3b&mdspid=&spid=699067&netType=0&sid=5500199408&pid=2028597139&timestamp=20261231164933&Channel_ID=0116_2600034600-99000-201600010048575&ProgramID=623899368&ParentNodeID=-99&assertID=5500199408&client_ip=183.249.96.91&SecurityKey=20261231164933&promotionId=&mvid=5100156802&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=5097af81a8f8cc1191c27185141a900c&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=19e9a0f86d8d565c69e62a5b4fb745a9$L$i6
+http://hlszymgsplive.miguvideo.com:8080/wd_r2/cctv/jiangsuhd/1200/01.m3u8?msisdn=53015d5e24fa81de5ccac09bba71dad3&mdspid=&spid=699067&netType=0&sid=5500199408&pid=2028597139&timestamp=20270101165559&Channel_ID=0116_2600034600-99000-201600010030657&ProgramID=623899368&ParentNodeID=-99&assertID=5500199408&client_ip=36.134.127.165&SecurityKey=20270101165559&promotionId=&mvid=5100156802&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=a7a4aa13494ddd70ef15385a37effb9e&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=e7ad2ee473dc3dffcd4fc5f318e38cc8
 #EXTINF:-1 group-title="卫视频道-丰彩",江苏卫视
 https://litchi-play-encrypted-site.jstv.com/applive/jswspro.m3u8
 #EXTINF:-1 group-title="卫视频道-丰彩",江苏卫视
@@ -15668,8 +15668,6 @@ http://39.134.67.108/PLTV/88888888/224/3221225925/1.m3u8
 #EXTINF:-1 group-title="卫视频道-丰彩",安徽卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226391/index.m3u8
 #EXTINF:-1 group-title="卫视频道-丰彩",东南卫视
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/dongnanws/51/20230724/01.m3u8?msisdn=5a280dca3e3bafe00d13cf959a13d49d&mdspid=&spid=600717&netType=0&sid=5910022182&pid=2028597139&timestamp=20261231180707&Channel_ID=0116_2600034600-99000-201600010044934&ProgramID=849116810&ParentNodeID=-99&assertID=5910022182&client_ip=116.128.189.77&SecurityKey=20261231180707&promotionId=&mvid=5900006229&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=d2c0786bbb38a4b31c7858dbdf7eef7f&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=b9eb7ee79fe21eac913d670dcf58be30
-#EXTINF:-1 group-title="卫视频道-丰彩",东南卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_DONGNAN-HQ/G_DONGNAN-HQ.m3u8
 #EXTINF:-1 group-title="卫视频道-丰彩",东南卫视
 rtsp://112.111.36.140/PLTV/88888909/224/3221225774/10000100000000060000000001423288_0.smil?rrsip=220.200.30.136,rrsip=112.111.36.140,rrsip=220.200.30.136&zoneoffset=480&icpid=113&limitflux=-1&limitdur=-1&tenantId=8601&GuardEncType=2&accountinfo=%7E%7EV2.0%7EL4dCrxX0kObW9IvBbekoOA1651f1550fb3b33d5705b34e0be41378%7EK5htgoe84g7T8OZem7TbEJZekwJKcbDucLaZF1gVRz9hBzgnu9I0ItXHdBmYO3cv272PGXCH0sD_HPMW7HgMFnry3bhe7VcAV-_gHbfHLM448af63856f583bbff529cf9c2625679c%7EExtInfogGrI6ORmt0nE8dlyZNriywf13d7fcac6767a759e40936f6a91c0e6%3A20260311225515%2C312115%2C175.42.248.124%2C20260311225515%2CBESTV002000000050000000000004989%2C312115%2C-1%2C0%2C1%2C%2C%2C7%2C%2C%2C%2C4%2C%2C10000100000000060000000001423288_0%2CEND$L
@@ -15694,7 +15692,7 @@ http://27.148.240.185/PLTV/88888888/224/3221226744/1.m3u8$D
 #EXTINF:-1 group-title="卫视频道-丰彩",厦门卫视
 rtsp://112.111.36.140/PLTV/88888909/224/3221225706/10000100000000060000000000391859_0.smil?rrsip=220.200.30.136,rrsip=112.111.36.140,rrsip=220.200.30.136&zoneoffset=480&icpid=113&limitflux=-1&limitdur=-1&tenantId=8601&GuardEncType=2&accountinfo=%7E%7EV2.0%7EBD8PlN1QzI1z95u2BPKE7Q305fd1a2aea98853b60bca0ce509a284%7EK5htgoe84g7T8OZem7TbEJZekwJKcbDucLaZF1gVRz9hBzgnu9I0ItXHdBmYO3cv272PGXCH0sD_HPMW7HgMFnry3bhe7VcAV-_gHbfHLM448af63856f583bbff529cf9c2625679c%7EExtInfogGrI6ORmt0nE8dlyZNriywf13d7fcac6767a759e40936f6a91c0e6%3A20260311225515%2C312115%2C175.42.248.124%2C20260311225515%2C00005000000000000000000000000244%2C312115%2C-1%2C0%2C1%2C%2C%2C7%2C%2C%2C%2C4%2C%2C10000100000000060000000000391859_0%2CEND$L
 #EXTINF:-1 group-title="卫视频道-丰彩",江西卫视
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/jxwshd/51/20190820/01.m3u8?msisdn=b2a8c031edeaf209a4a1478997a7d0e8&mdspid=&spid=600633&netType=0&sid=5910021492&pid=2028597139&timestamp=20261231163503&Channel_ID=0116_2600034600-99000-201600010056789&ProgramID=783847495&ParentNodeID=-99&assertID=5910021492&client_ip=114.80.35.253&SecurityKey=20261231163503&promotionId=&mvid=5900004351&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=0e5d74d73c088a24631a3f8ec4202137&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=3811b3577dacbda1f2ad9dd062edf098
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/jxwshd/51/20190820/01.m3u8?msisdn=c68c35d07d4016a630add90969c9596f&mdspid=&spid=600633&netType=0&sid=5910021492&pid=2028597139&timestamp=20270101164111&Channel_ID=0116_2600034600-99000-201600010007122&ProgramID=783847495&ParentNodeID=-99&assertID=5910021492&client_ip=61.240.29.16&SecurityKey=20270101164111&promotionId=&mvid=5900004351&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=b0a2625f26ce42e9300ff6af4aa0fd64&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=eeb65f87c3bc017df8f32fe00a479cda
 #EXTINF:-1 group-title="卫视频道-丰彩",江西卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGXI-HQ/G_JIANGXI-HQ.m3u8
 #EXTINF:-1 group-title="卫视频道-丰彩",江西卫视
@@ -15738,7 +15736,7 @@ http://222.85.69.6/PLTV/88888888/224/3221227056/index.m3u8?icpid=88888888&servic
 #EXTINF:-1 group-title="卫视频道-丰彩",河南卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226480/index.m3u8
 #EXTINF:-1 group-title="卫视频道-丰彩",湖北卫视
-http://hlszymgsplive.miguvideo.com:8080/wd_r2/2018/ocn/hubeiwshd/2000/01.m3u8?msisdn=c360bfb2ddbb8797acfeffc12ebfe4c6&mdspid=&spid=600633&netType=0&sid=5910022163&pid=2028597139&timestamp=20261231164501&Channel_ID=0116_2600034600-99000-201600010044791&ProgramID=947472496&ParentNodeID=-99&assertID=5910022163&client_ip=101.71.99.184&SecurityKey=20261231164501&promotionId=&mvid=5900004355&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=663e23f79c64a0cb57866c55b7c395fd&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=cb9d05971366dcf463408517b5c2bc7b
+http://hlszymgsplive.miguvideo.com:8080/wd_r2/2018/ocn/hubeiwshd/2000/01.m3u8?msisdn=39d295d2535494f8c65d0eff8870512b&mdspid=&spid=600633&netType=0&sid=5910022163&pid=2028597139&timestamp=20270101165313&Channel_ID=0116_2600034600-99000-201600010063697&ProgramID=947472496&ParentNodeID=-99&assertID=5910022163&client_ip=36.133.197.173&SecurityKey=20270101165313&promotionId=&mvid=5900004355&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=ca137fde5cce595847883af3a53ef0c9&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=c2d2a936a6ef2f52503c335a0e0c9ca4
 #EXTINF:-1 group-title="卫视频道-丰彩",湖北卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HUBEI-HQ/G_HUBEI-HQ.m3u8
 #EXTINF:-1 group-title="卫视频道-丰彩",湖北卫视
@@ -15748,9 +15746,9 @@ http://39.134.67.108/PLTV/88888888/224/3221225975/1.m3u8
 #EXTINF:-1 group-title="卫视频道-丰彩",湖北卫视
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225627/index.m3u8
 #EXTINF:-1 group-title="卫视频道-丰彩",湖南卫视
-http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
-#EXTINF:-1 group-title="卫视频道-丰彩",湖南卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HUNAN-HQ/G_HUNAN-HQ.m3u8
+#EXTINF:-1 group-title="卫视频道-丰彩",湖南卫视
+http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
 #EXTINF:-1 group-title="卫视频道-丰彩",湖南卫视
 http://112.89.33.6/PLTV/88888973/224/3221225716/10000100000000060000000000334645_0.smil/01.m3u8?fmt=ts2hls,504,01.m3u8,0,7859,0,0&accountinfo=Wti4h1vlszvIgmJ2Rn+JT30YqhIlb959YafU65xwPQuFI6KpBBcFipVQNWSpm9U4cljBwkAKGt2Lq1W8IgjWjgzcX+uhk0/ut3dCvLMCowmYFxT4GHZGgEnkV4czc5R/:20181110091937,END&GuardEncType=2$L
 #EXTINF:-1 group-title="卫视频道-丰彩",湖南卫视
@@ -15768,7 +15766,7 @@ http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225610/index.m3u8
 #EXTINF:-1 group-title="卫视频道-丰彩",湖南卫视
 rtsp://124.152.128.50/PLTV/88888910/224/3221225574/10000100000000060000000000107354_0.smil
 #EXTINF:-1 group-title="卫视频道-丰彩",广东卫视
-http://hlszymgsplive.miguvideo.com:8080/ws_w/2018/gdws/gdws711/1000/01.m3u8?msisdn=af294ef74d5aacd074d631b2d577c3fc&mdspid=&spid=699054&netType=0&sid=2202428795&pid=2028597139&timestamp=20261231165138&Channel_ID=0116_2600034600-99000-201600010044006&ProgramID=608831231&ParentNodeID=-99&assertID=2202428795&client_ip=183.249.96.69&SecurityKey=20261231165138&promotionId=&mvid=2202428795&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=a6480464f6285d1c8189c8519fb04558&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=9d06633b54cdea5c1174f145a4bb9b17$L$i6
+http://hlszymgsplive.miguvideo.com:8080/ws_w/2018/gdws/gdws711/1000/01.m3u8?msisdn=313e8fcc751c6871fc1422f77df5d137&mdspid=&spid=699054&netType=0&sid=2202428795&pid=2028597139&timestamp=20270101165713&Channel_ID=0116_2600034600-99000-201600010095257&ProgramID=608831231&ParentNodeID=-99&assertID=2202428795&client_ip=36.133.199.187&SecurityKey=20270101165713&promotionId=&mvid=2202428795&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=ca3b85db7176726ec1c1cb2058082c3a&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=55596e4765e80084efb8f62998970b9d
 #EXTINF:-1 group-title="卫视频道-丰彩",广东卫视
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGDONG-HQ/G_GUANGDONG-HQ.m3u8
 #EXTINF:-1 group-title="卫视频道-丰彩",广东卫视
@@ -20412,7 +20410,7 @@ http://livecdn.dmqhyadmin.com/hls/xjguinan.m3u8
 #EXTINF:-1 group-title="青海地区-丰彩",门源综合
 http://livecdn.dmqhyadmin.com/hls/xjmenyuan.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-1超清
-http://hlszymgsplive.miguvideo.com:8080/wd_r2/cctv/cctv1hd/1200/01.m3u8?msisdn=ccc3e65b096f1da1f0906744175e37e6&mdspid=&spid=699004&netType=0&sid=2201057821&pid=2028597139&timestamp=20261231171601&Channel_ID=0116_2600034600-99000-201600010040660&ProgramID=608807420&ParentNodeID=-99&assertID=2201057821&client_ip=39.173.178.215&SecurityKey=20261231171601&promotionId=&mvid=2201057821&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=256bc2bd68a8b1f79b484cb00b6a0f14&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=383c51c25349c85af236f8e6e45dd911$L$i6
+http://hlszymgsplive.miguvideo.com:8080/wd_r2/cctv/cctv1hd/1200/01.m3u8?msisdn=0d34b9f397fbf89321bfbd8524a2a207&mdspid=&spid=699004&netType=0&sid=2201057821&pid=2028597139&timestamp=20270101171913&Channel_ID=0116_2600034600-99000-201600010009102&ProgramID=608807420&ParentNodeID=-99&assertID=2201057821&client_ip=36.133.235.52&SecurityKey=20270101171913&promotionId=&mvid=2201057821&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=3c6f1e5b28e1906dd0c4592ad5bfe7b9&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=442ee3050dfe2d7ea768741c366f69f6$L$i6
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-1超清
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-1超清
@@ -20424,13 +20422,15 @@ http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227262/index.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-2超清
 http://pull-hls-f11.douyincdn.com/media/stream-120582480369812140.m3u8?expire=1799309617&sign=7e21472d59e46df6bc52c59e5935f930&exp_hrchy=w1&arch_hrchy=w1&major_anchor_level=common&t_id=037-20261231161337DFF57CE86DB278006E28-lQklPL
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-2超清
-http://hlsztemgsplive.miguvideo.com:8080/wd_r2/cctv/cctv2hd/1500/01.m3u8?msisdn=45d12fd35ce6b4831c352cc21b603e72&mdspid=&spid=699004&netType=0&sid=5500346945&pid=2028597139&timestamp=20261231163838&Channel_ID=0116_2600034600-99000-201600010090519&ProgramID=631780532&ParentNodeID=-99&assertID=5500346945&client_ip=180.163.74.78&SecurityKey=20261231163838&promotionId=&mvid=5101064231&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=1ace2d4dfbb1d61782fb223fa6690430&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=748a44b55f1a653626d02b19e163e123
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/cctv/cctv2hd/1500/01.m3u8?msisdn=0c131b1ba3a299e686af003629dca171&mdspid=&spid=699004&netType=0&sid=5500346945&pid=2028597139&timestamp=20270101164500&Channel_ID=0116_2600034600-99000-201600010095629&ProgramID=631780532&ParentNodeID=-99&assertID=5500346945&client_ip=116.130.185.174&SecurityKey=20270101164500&promotionId=&mvid=5101064231&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=45557fa89fdc1b0cd7605c5e912ccd8f&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=66e91155871b8d4b44265e125cb5f944
+#EXTINF:-1 group-title="超清频道-丰彩",CCTV-2超清
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-2-HQ/G_CCTV-2-HQ.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-2超清
 http://39.134.67.108/PLTV/88888888/224/3221225599/1.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-2超清
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225588/index.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-3超清
-http://hlszymgsplive.miguvideo.com:8080/wd_r2/2018/ocn/cctv3hd/2000/01.m3u8?msisdn=63aa3aad7ce51464522b0bbd74b3e049&mdspid=&spid=699004&netType=0&sid=5500212864&pid=2028597139&timestamp=20261231171137&Channel_ID=0116_2600034600-99000-201600010017241&ProgramID=624878271&ParentNodeID=-99&assertID=5500212864&client_ip=39.173.178.199&SecurityKey=20261231171137&promotionId=&mvid=5100001683&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=9785c3b05eada7dd2283ab2ef8f9a6e2&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=03f0f8432dec2de24721f46d3835c8ea
+http://hlszymgsplive.miguvideo.com:8080/wd_r2/2018/ocn/cctv3hd/2000/01.m3u8?msisdn=6aff79100161d7089531633d7ea2f1fd&mdspid=&spid=699004&netType=0&sid=5500212864&pid=2028597139&timestamp=20270101171547&Channel_ID=0116_2600034600-99000-201600010095934&ProgramID=624878271&ParentNodeID=-99&assertID=5500212864&client_ip=36.138.37.25&SecurityKey=20270101171547&promotionId=&mvid=5100001683&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=1dae266b15c2774729a7a18f6974c65b&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=8dbba3519e4c1b86837c498cf17d162a
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-3超清
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-3超清
@@ -20440,7 +20440,7 @@ http://39.134.67.108/PLTV/88888888/224/3221225799/1.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-3超清
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226021/index.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-4超清
-http://hlszymgsplive.miguvideo.com:8080/wd_r2/cctv/cctv4hd/1500/01.m3u8?msisdn=ea02539329f41828c349411068a237b7&mdspid=&spid=699004&netType=0&sid=5500346947&pid=2028597139&timestamp=20261231170626&Channel_ID=0116_2600034600-99000-201600010015095&ProgramID=631780421&ParentNodeID=-99&assertID=5500346947&client_ip=123.156.231.37&SecurityKey=20261231170626&promotionId=&mvid=5101064235&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=0bfd743b766e9039b14c4139c087e8f7&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=a97c1f6b9c0af859e755e1bf37d9f421
+http://hlszymgsplive.miguvideo.com:8080/wd_r2/cctv/cctv4hd/1500/01.m3u8?msisdn=aca6cb528b3e006bb40715effacdedf6&mdspid=&spid=699004&netType=0&sid=5500346947&pid=2028597139&timestamp=20270101171117&Channel_ID=0116_2600034600-99000-201600010006214&ProgramID=631780421&ParentNodeID=-99&assertID=5500346947&client_ip=219.152.90.243&SecurityKey=20270101171117&promotionId=&mvid=5101064235&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=b16b7851b884acd031d3ff43b851c6ce&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=869b83382b08839e85ca2034f440a8ae
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-4超清
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-4超清
@@ -20450,7 +20450,7 @@ http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226007/index.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-4超清
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221227235/index.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-5超清
-http://hlsztemgsplive.miguvideo.com:8080/wd_r2/cctv/cctv5hdnew/1200/01.m3u8?msisdn=98808b772415edc0c06b5300fd86294b&mdspid=&spid=699004&netType=0&sid=5500516171&pid=2028597139&timestamp=20261231164151&Channel_ID=0116_2600034600-99000-201600010033853&ProgramID=641886683&ParentNodeID=-99&assertID=5500516171&client_ip=116.128.189.28&SecurityKey=20261231164151&promotionId=&mvid=5102048712&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=b91dac6ca8c014471895e81372fdbc8f&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=61e2710cfee072c6a18c3041c81d5d6a
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/cctv/cctv5hdnew/1200/01.m3u8?msisdn=7de54e5bc6b1ad0a43c9cd42f89e9f3a&mdspid=&spid=699004&netType=0&sid=5500516171&pid=2028597139&timestamp=20270101164847&Channel_ID=0116_2600034600-99000-201600010017952&ProgramID=641886683&ParentNodeID=-99&assertID=5500516171&client_ip=116.130.185.15&SecurityKey=20270101164847&promotionId=&mvid=5102048712&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=52cc24ef6818cd979d64e90e3b75a800&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=9221f9902b6e7c5f9f8d1937b5acc9aa
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-5超清
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5-HQ/G_CCTV-5-HQ.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-5超清
@@ -20460,7 +20460,7 @@ http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226019/index.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-5超清
 http://39.134.67.108/PLTV/88888888/224/3221225818/1.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-5+超清
-http://hlsztemgsplive.miguvideo.com:8080/wd_r2/cctv/cctv5plusnew/1200/01.m3u8?msisdn=98808b772415edc0c06b5300fd86294b&mdspid=&spid=699004&netType=0&sid=5500516288&pid=2028597139&timestamp=20261231164117&Channel_ID=0116_2600034600-99000-201600010078724&ProgramID=641886773&ParentNodeID=-99&assertID=5500516288&client_ip=116.128.189.6&SecurityKey=20261231164117&promotionId=&mvid=5102048803&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=f4ef868297882615112c5c0d8f88e2b6&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=0a4f1268f86f5b529f3914a8145d0c35
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/cctv/cctv5plusnew/1200/01.m3u8?msisdn=7de54e5bc6b1ad0a43c9cd42f89e9f3a&mdspid=&spid=699004&netType=0&sid=5500516288&pid=2028597139&timestamp=20270101164813&Channel_ID=0116_2600034600-99000-201600010003997&ProgramID=641886773&ParentNodeID=-99&assertID=5500516288&client_ip=116.130.185.6&SecurityKey=20270101164813&promotionId=&mvid=5102048803&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=5641b206999558f97013887c9cb73084&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=d3bbdf43f2ab211115d7602da7c5242d
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-5+超清
 http://iptv.cdn.ha.chinamobile.com/PLTV/88888888/224/3221226477/index.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-5+超清
@@ -20468,7 +20468,7 @@ http://39.134.67.108/PLTV/88888888/224/3221225507/1.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-5+超清
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225603/index.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-6超清
-http://hlsztemgsplive.miguvideo.com:8080/wd_r2/2018/ocn/cctv6hd/2000/01.m3u8?msisdn=98808b772415edc0c06b5300fd86294b&mdspid=&spid=699004&netType=0&sid=5500212872&pid=2028597139&timestamp=20261231164252&Channel_ID=0116_2600034600-99000-201600010046589&ProgramID=624878396&ParentNodeID=-99&assertID=5500212872&client_ip=116.128.189.13&SecurityKey=20261231164252&promotionId=&mvid=5100001694&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=809f2fb0355e64c48b649782f619c8dc&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=4c34f9e1c9da53dd94dac8e762273ff8
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/2018/ocn/cctv6hd/2000/01.m3u8?msisdn=7de54e5bc6b1ad0a43c9cd42f89e9f3a&mdspid=&spid=699004&netType=0&sid=5500212872&pid=2028597139&timestamp=20270101165004&Channel_ID=0116_2600034600-99000-201600010040578&ProgramID=624878396&ParentNodeID=-99&assertID=5500212872&client_ip=125.39.93.12&SecurityKey=20270101165004&promotionId=&mvid=5100001694&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=9a1f2d9028c13cc9901a87996a10afc3&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=6bcdfc980c2f0daf06519fa80bd48cda
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-6超清
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-6超清
@@ -20476,7 +20476,7 @@ http://39.134.67.108/PLTV/88888888/224/3221225814/1.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-6超清
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226010/index.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-7超清
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv7hd/51/01.m3u8?msisdn=98808b772415edc0c06b5300fd86294b&mdspid=&spid=699004&netType=0&sid=5501083622&pid=2028597139&timestamp=20261231164043&Channel_ID=0116_2600034600-99000-201600010065540&ProgramID=673168121&ParentNodeID=-99&assertID=5501083622&client_ip=180.163.74.145&SecurityKey=20261231164043&promotionId=&mvid=5102910278&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=355fb6d47f8a495757caef29b7ecac40&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=09d2c44498cf85d517f95ee19f4f10a5
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv7hd/51/01.m3u8?msisdn=7de54e5bc6b1ad0a43c9cd42f89e9f3a&mdspid=&spid=699004&netType=0&sid=5501083622&pid=2028597139&timestamp=20270101164732&Channel_ID=0116_2600034600-99000-201600010074036&ProgramID=673168121&ParentNodeID=-99&assertID=5501083622&client_ip=116.130.185.147&SecurityKey=20270101164732&promotionId=&mvid=5102910278&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=0ac149b976231502408408bb749524c8&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=38b9a5af053472859f234b2404d9e776
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-7超清
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-7超清
@@ -20484,7 +20484,7 @@ http://39.134.67.108/PLTV/88888888/224/3221225671/1.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-7超清
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225733/index.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-8超清
-http://hlsztemgsplive.miguvideo.com:8080/wd_r2/2018/ocn/cctv8hd/2000/01.m3u8?msisdn=98808b772415edc0c06b5300fd86294b&mdspid=&spid=699004&netType=0&sid=5500212868&pid=2028597139&timestamp=20261231164221&Channel_ID=0116_2600034600-99000-201600010062516&ProgramID=624878356&ParentNodeID=-99&assertID=5500212868&client_ip=116.128.189.97&SecurityKey=20261231164221&promotionId=&mvid=5100001695&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=9307cd4d399e73dc9b493f8a8629c930&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=09d00c41775f94034ea94febb5174563
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/2018/ocn/cctv8hd/2000/01.m3u8?msisdn=7de54e5bc6b1ad0a43c9cd42f89e9f3a&mdspid=&spid=699004&netType=0&sid=5500212868&pid=2028597139&timestamp=20270101164923&Channel_ID=0116_2600034600-99000-201600010025166&ProgramID=624878356&ParentNodeID=-99&assertID=5500212868&client_ip=125.39.93.183&SecurityKey=20270101164923&promotionId=&mvid=5100001695&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=d4ce0e1beebf6a883da8657eb5e0210c&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=c69269617e9f46703c062be6b4bcba7f
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-8超清
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-8-HQ/G_CCTV-8-HQ.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-8超清
@@ -20494,7 +20494,7 @@ http://39.134.67.108/PLTV/88888888/224/3221225795/1.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-8超清
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226008/index.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-9超清
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv9hd/51/01.m3u8?msisdn=98808b772415edc0c06b5300fd86294b&mdspid=&spid=699004&netType=0&sid=5501083624&pid=2028597139&timestamp=20261231164011&Channel_ID=0116_2600034600-99000-201600010077493&ProgramID=673168140&ParentNodeID=-99&assertID=5501083624&client_ip=180.163.74.7&SecurityKey=20261231164011&promotionId=&mvid=5102910384&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=35d977601d5480421ce916769cabf6d0&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=59b0a250babacf34ecd1ffc87003f6c1
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv9hd/51/01.m3u8?msisdn=7de54e5bc6b1ad0a43c9cd42f89e9f3a&mdspid=&spid=699004&netType=0&sid=5501083624&pid=2028597139&timestamp=20270101164646&Channel_ID=0116_2600034600-99000-201600010078475&ProgramID=673168140&ParentNodeID=-99&assertID=5501083624&client_ip=116.130.185.40&SecurityKey=20270101164646&promotionId=&mvid=5102910384&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=ddd0ac583b66f304adc88f3309c5f270&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=93c6a2c967bcef4286e74327df129689
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-9超清
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-9-HQ/G_CCTV-9-HQ.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-9超清
@@ -20502,7 +20502,7 @@ http://39.134.67.108/PLTV/88888888/224/3221225676/1.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-9超清
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225734/index.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-10超清
-http://hlszymgsplive.miguvideo.com:8080/wd_r2/2018/ocn/cctv10hd/2000/01.m3u8?msisdn=57e3aa6ba3a9004ab9e13a4a20b526d2&mdspid=&spid=699004&netType=0&sid=5500212874&pid=2028597139&timestamp=20261231165713&Channel_ID=0116_2600034600-99000-201600010042019&ProgramID=624878405&ParentNodeID=-99&assertID=5500212874&client_ip=123.158.252.39&SecurityKey=20261231165713&promotionId=&mvid=5100001696&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=a82fd5298b3f77abc953bc3cce6d18cb&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=f93bfc36e874259a76ec0f1ad3a3d33d
+http://hlszymgsplive.miguvideo.com:8080/wd_r2/2018/ocn/cctv10hd/2000/01.m3u8?msisdn=71ad13a8bbdae913084726d2e9064c5b&mdspid=&spid=699004&netType=0&sid=5500212874&pid=2028597139&timestamp=20270101165948&Channel_ID=0116_2600034600-99000-201600010084297&ProgramID=624878405&ParentNodeID=-99&assertID=5500212874&client_ip=36.134.130.239&SecurityKey=20270101165948&promotionId=&mvid=5100001696&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=8cc995bafe8a33d832a254b18b89e464&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=7e9e1891617e1df2d9fa2a0988eb233d
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-10超清
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-10-HQ/G_CCTV-10-HQ.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-10超清
@@ -20510,7 +20510,7 @@ http://39.134.67.108/PLTV/88888888/224/3221225677/1.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-10超清
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225603/index.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-11超清
-http://hlszymgsplive.miguvideo.com:8080/migu/kailu/cctv11hd/51/20200103/01.m3u8?msisdn=57e3aa6ba3a9004ab9e13a4a20b526d2&mdspid=&spid=699004&netType=0&sid=5500988610&pid=2028597139&timestamp=20261231165608&Channel_ID=0116_2600034600-99000-201600010071431&ProgramID=667987558&ParentNodeID=-99&assertID=5500988610&client_ip=123.158.252.210&SecurityKey=20261231165608&promotionId=&mvid=5102751362&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=d17226eb2ea7c2dbcd5281108530d9bc&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=8ccdcb7e164e2af8558f4f0846d26585
+http://hlszymgsplive.miguvideo.com:8080/migu/kailu/cctv11hd/51/20200103/01.m3u8?msisdn=71ad13a8bbdae913084726d2e9064c5b&mdspid=&spid=699004&netType=0&sid=5500988610&pid=2028597139&timestamp=20270101165830&Channel_ID=0116_2600034600-99000-201600010031219&ProgramID=667987558&ParentNodeID=-99&assertID=5500988610&client_ip=27.38.186.179&SecurityKey=20270101165830&promotionId=&mvid=5102751362&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=148527190bd68420073a87667af7e7b7&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=4dfa6f3127e6038ef5586ef25b1b02b7
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-11超清
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-11超清
@@ -20518,7 +20518,7 @@ http://39.134.67.108/PLTV/88888888/224/3221225517/1.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-11超清
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225597/index.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-12超清
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv12hd/51/01.m3u8?msisdn=98808b772415edc0c06b5300fd86294b&mdspid=&spid=699004&netType=0&sid=5501083627&pid=2028597139&timestamp=20261231163934&Channel_ID=0116_2600034600-99000-201600010004444&ProgramID=673168185&ParentNodeID=-99&assertID=5501083627&client_ip=180.163.75.159&SecurityKey=20261231163934&promotionId=&mvid=5102910389&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=acea97739808dd38e0d2cf4c11f3791b&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=afa6a711b7c9c4d37ab488011dae6b33
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv12hd/51/01.m3u8?msisdn=7de54e5bc6b1ad0a43c9cd42f89e9f3a&mdspid=&spid=699004&netType=0&sid=5501083627&pid=2028597139&timestamp=20270101164614&Channel_ID=0116_2600034600-99000-201600010083086&ProgramID=673168185&ParentNodeID=-99&assertID=5501083627&client_ip=116.130.185.198&SecurityKey=20270101164614&promotionId=&mvid=5102910389&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=1194e0d8bcbdd95d367bde7531e07e77&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=3fcf0365385bca8618dd554a633375d4
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-12超清
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-12-HQ/G_CCTV-12-HQ.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-12超清
@@ -20526,11 +20526,11 @@ http://39.134.67.108/PLTV/88888888/224/3221225669/1.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-12超清
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225731/index.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-13超清
-http://pull-hls-f1.douyinliving.com/media/stream-697129158529516370/playlist.m3u8?keeptime=00093a80&wsSecret=1643aa42a6c8e003c3f97c54ab49f364&wsTime=6b31d0e0&arch_hrchy=s2&s_anchor=1&major_anchor_level=vip&t_id=037-20261228110047BD8A449BD229BAE0010D-3a87oe
+http://pull-hls-f26.douyinliving.com/media/stream-697171293290365778.m3u8?expire=6b400b2e&sign=319136add1a42a691e8528fb7ed0281e&s_anchor=1&arch_hrchy=s2&major_anchor_level=vip&t_id=037-2027010106011791B5A10C69DAB65D4341-GlsSVB
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-13超清
-http://pull-hls-f6.douyinliving.com/media/stream-697133594282820434/index.m3u8?k=d1f130a1e72b6552&t=1799292708&s_anchor=1&arch_hrchy=s2&major_anchor_level=vip&t_id=037-202612311131487CA07BBA7376168234BA-CepYry
+http://pull-hls-f26.douyinliving.com/media/stream-697175545986417490.m3u8?expire=6b40add9&sign=8999d548520959501629455558e965b4&arch_hrchy=s2&s_anchor=1&major_anchor_level=vip&t_id=037-20270101173520E6632C4FE8F878659682-IPaXqh
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-13超清
-http://hlszymgsplive.miguvideo.com:8080/envivo_x/2018/SD/cctv13/2000/01.m3u8?msisdn=57e3aa6ba3a9004ab9e13a4a20b526d2&mdspid=&spid=699004&netType=0&sid=2202208864&pid=2028597139&timestamp=20261231165745&Channel_ID=0116_2600034600-99000-201600010001309&ProgramID=608807423&ParentNodeID=-99&assertID=2202208864&client_ip=123.158.252.74&SecurityKey=20261231165745&promotionId=&mvid=2202208864&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=d37e720c0f7c40a0107af0c35e2a7320&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=35db2edc924f5b387260bd4f7d29e53d
+http://hlszymgsplive.miguvideo.com:8080/envivo_x/2018/SD/cctv13/2000/01.m3u8?msisdn=b6d291674b1c143f8c8884f56a436568&mdspid=&spid=699004&netType=0&sid=2202208864&pid=2028597139&timestamp=20270101170149&Channel_ID=0116_2600034600-99000-201600010033544&ProgramID=608807423&ParentNodeID=-99&assertID=2202208864&client_ip=36.133.192.251&SecurityKey=20270101170149&promotionId=&mvid=2202208864&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=7f9dc85b2a4f23c5b03d83238aca02c8&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=fb880096a6db646419039ad94ef4cbec
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-13超清
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-13超清
@@ -20538,7 +20538,7 @@ http://39.134.67.108/PLTV/88888888/224/3221225812/1.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-13超清
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226011/index.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-14超清
-http://hlszymgsplive.miguvideo.com:8080/wd_r2/2018/ocn/cctv14hd/2000/01.m3u8?msisdn=57e3aa6ba3a9004ab9e13a4a20b526d2&mdspid=&spid=699004&netType=0&sid=5500212875&pid=2028597139&timestamp=20261231165640&Channel_ID=0116_2600034600-99000-201600010002206&ProgramID=624878440&ParentNodeID=-99&assertID=5500212875&client_ip=123.158.252.107&SecurityKey=20261231165640&promotionId=&mvid=5100001697&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=c04e91226b4ddc67220715083feb6f75&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=0a596b74053c7ddb0bcda8fd3b9e66f3
+http://hlszymgsplive.miguvideo.com:8080/wd_r2/2018/ocn/cctv14hd/2000/01.m3u8?msisdn=a65fbf16a36730c20be8be7d85f68555&mdspid=&spid=699004&netType=0&sid=5500212875&pid=2028597139&timestamp=20270101170052&Channel_ID=0116_2600034600-99000-201600010001661&ProgramID=624878440&ParentNodeID=-99&assertID=5500212875&client_ip=36.134.130.64&SecurityKey=20270101170052&promotionId=&mvid=5100001697&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=bb3f78e970b212f8f14736ae3693a095&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=8b30d881be27329c24ff8eceab67ace6
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-14超清
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-14-HQ/G_CCTV-14-HQ.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-14超清
@@ -20546,7 +20546,7 @@ http://39.134.67.108/PLTV/88888888/224/3221225674/1.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-14超清
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225732/index.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-15超清
-http://hlszymgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv15hd/51/01.m3u8?msisdn=fd999150d0eb5cb328d1b452ff0898e2&mdspid=&spid=699004&netType=0&sid=5501083628&pid=2028597139&timestamp=20261231165409&Channel_ID=0116_2600034600-99000-201600010077811&ProgramID=673168223&ParentNodeID=-99&assertID=5501083628&client_ip=183.249.96.76&SecurityKey=20261231165409&promotionId=&mvid=5102910391&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=2f65315548f290383282a263511ecebc&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=baf3dfc6fca1e3d93e19feef8b8f336c
+http://hlszymgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv15hd/51/01.m3u8?msisdn=71ad13a8bbdae913084726d2e9064c5b&mdspid=&spid=699004&netType=0&sid=5501083628&pid=2028597139&timestamp=20270101165759&Channel_ID=0116_2600034600-99000-201600010096421&ProgramID=673168223&ParentNodeID=-99&assertID=5501083628&client_ip=36.134.130.180&SecurityKey=20270101165759&promotionId=&mvid=5102910391&mcid=500020&playurlVersion=ZQ-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=7e5bae623f1e5cd1b6be3ceb2446558c&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=8d7dc2258f462e813f7d8b6816942b5b
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-15超清
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-15-HQ/G_CCTV-15-HQ.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-15超清
@@ -20566,17 +20566,15 @@ http://39.134.67.108/PLTV/88888888/224/3221225893/1.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-16超清
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226100/index.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-17超清
-http://pull-hs-f5.flive.douyincdn.com/media/stream-697165654669918892/index.m3u8?expire=1799284371&sign=13c870bdf15bd592b6c6167d968a2d74&volcSecret=13c870bdf15bd592b6c6167d968a2d74&volcTime=1799284371&arch_hrchy=w1&exp_hrchy=w1&major_anchor_level=common&t_id=037-202612310912503740400B79002FB9D0B3-LxNNu4
+http://pull-hls-f11.douyincdn.com/media/stream-697171075590259372.m3u8?expire=1799380214&sign=0794cddd9a0bd94b939bfbaa50e6c6ea&arch_hrchy=w1&exp_hrchy=w1&major_anchor_level=common&t_id=037-20270101115013B84CFC03A4E9535A15AA-BQFS2P
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-17超清
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv17hd/51/01.m3u8?msisdn=45d12fd35ce6b4831c352cc21b603e72&mdspid=&spid=699004&netType=0&sid=5501083631&pid=2028597139&timestamp=20261231163909&Channel_ID=0116_2600034600-99000-201600010007637&ProgramID=673168256&ParentNodeID=-99&assertID=5501083631&client_ip=180.163.74.100&SecurityKey=20261231163909&promotionId=&mvid=5102910396&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=f3f7a0df8ee65a4118daa7cf35f6f5c7&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=cc9db231cffe8c44756f85541d05ec20
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/20200324/cctv17hd/51/01.m3u8?msisdn=0c131b1ba3a299e686af003629dca171&mdspid=&spid=699004&netType=0&sid=5501083631&pid=2028597139&timestamp=20270101164531&Channel_ID=0116_2600034600-99000-201600010077722&ProgramID=673168256&ParentNodeID=-99&assertID=5501083631&client_ip=116.130.185.58&SecurityKey=20270101164531&promotionId=&mvid=5102910396&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=b5a0cedb6995e3d592f1bd4bbc288e58&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=3577d3d77357e473183e40ac68d97feb
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-17超清
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-17超清
 http://39.134.67.108/PLTV/88888888/224/3221225708/1.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",CCTV-17超清
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225765/index.m3u8
-#EXTINF:-1 group-title="超清频道-丰彩",东南卫视超清
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/dongnanws/51/20230724/01.m3u8?msisdn=5a280dca3e3bafe00d13cf959a13d49d&mdspid=&spid=600717&netType=0&sid=5910022182&pid=2028597139&timestamp=20261231180707&Channel_ID=0116_2600034600-99000-201600010044934&ProgramID=849116810&ParentNodeID=-99&assertID=5910022182&client_ip=116.128.189.77&SecurityKey=20261231180707&promotionId=&mvid=5900006229&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=d2c0786bbb38a4b31c7858dbdf7eef7f&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=b9eb7ee79fe21eac913d670dcf58be30
 #EXTINF:-1 group-title="超清频道-丰彩",东南卫视超清
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_DONGNAN-HQ/G_DONGNAN-HQ.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",东南卫视超清
@@ -20598,7 +20596,7 @@ http://39.134.67.108/PLTV/88888888/224/3221225950/1.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",东南卫视超清
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226341/index.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",东方卫视超清
-http://hlsztemgsplive.miguvideo.com:8080/wd_r4/dfl/dongfangwshd/1200/01.m3u8?msisdn=b2a8c031edeaf209a4a1478997a7d0e8&mdspid=&spid=600697&netType=0&sid=5910022185&pid=2028597139&timestamp=20261231163654&Channel_ID=0116_2600034600-99000-201600010041284&ProgramID=651632648&ParentNodeID=-99&assertID=5910022185&client_ip=114.80.36.193&SecurityKey=20261231163654&promotionId=&mvid=5100043384&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=893c156edd05e02976190ce889408448&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=5908d78ad3ea53fdae8ed5faaa4a3aaf
+http://hlsztemgsplive.miguvideo.com:8080/wd_r4/dfl/dongfangwshd/1200/01.m3u8?msisdn=384a546350d6b1868c3b6d3991b3b60f&mdspid=&spid=600697&netType=0&sid=5910022185&pid=2028597139&timestamp=20270101164322&Channel_ID=0116_2600034600-99000-201600010098176&ProgramID=651632648&ParentNodeID=-99&assertID=5910022185&client_ip=61.240.29.244&SecurityKey=20270101164322&promotionId=&mvid=5100043384&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=a9dea31a5b27f3c242a1741311273de6&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=2b59ebf1f4fcd56f0dea6af205cda41a
 #EXTINF:-1 group-title="超清频道-丰彩",东方卫视超清
 http://by4.nty.tv189.cn/live/tm-xpdfws-4000k.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",东方卫视超清
@@ -20612,7 +20610,7 @@ http://play1-qk.nmtv.cn/live/3621481general.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",内蒙古卫视超清
 http://play1-qk.nmtv.cn/live/3623978general.flv
 #EXTINF:-1 group-title="超清频道-丰彩",北京卫视超清
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/bjws/51/20251127/01.m3u8?msisdn=7a07fd70bd3dc555c5abda950d8b9a6a&mdspid=&spid=600697&netType=0&sid=5910022306&pid=2028597139&timestamp=20261231163713&Channel_ID=0116_2600034600-99000-201600010075983&ProgramID=630287636&ParentNodeID=-99&assertID=5910022306&client_ip=114.80.35.220&SecurityKey=20261231163713&promotionId=&mvid=5101042960&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=9d2cc5883b59831e5e77bd75c4951d58&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=5b86e3052d7d91d72cd0f9b3845c06f3
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/bjws/51/20251127/01.m3u8?msisdn=384a546350d6b1868c3b6d3991b3b60f&mdspid=&spid=600697&netType=0&sid=5910022306&pid=2028597139&timestamp=20270101164244&Channel_ID=0116_2600034600-99000-201600010071131&ProgramID=630287636&ParentNodeID=-99&assertID=5910022306&client_ip=61.240.29.4&SecurityKey=20270101164244&promotionId=&mvid=5101042960&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=e8d3f04d79ff533358a947e28a45b8e6&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=f957580d96ff51e0c4cb42f7bad00312
 #EXTINF:-1 group-title="超清频道-丰彩",北京卫视超清
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_BEIJING-HQ/G_BEIJING-HQ.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",北京卫视超清
@@ -20666,7 +20664,7 @@ rtsp://60.212.114.219:1554/iptv/import/Tvod/iptv/001/001/ch15050916441119736372.
 #EXTINF:-1 group-title="超清频道-丰彩",山西卫视超清
 http://liveflash.sxrtv.com/live/sxwshd.m3u8?sub_m3u8=true&edge_slice=true
 #EXTINF:-1 group-title="超清频道-丰彩",广东卫视超清
-http://hlsztemgsplive.miguvideo.com:8080/ws_w/2018/gdws/gdws711/1000/01.m3u8?msisdn=45d12fd35ce6b4831c352cc21b603e72&mdspid=&spid=699054&netType=0&sid=2202428795&pid=2028597139&timestamp=20261231163808&Channel_ID=0116_2600034600-99000-201600010076496&ProgramID=608831231&ParentNodeID=-99&assertID=2202428795&client_ip=180.163.74.11&SecurityKey=20261231163808&promotionId=&mvid=2202428795&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=880cd1b8a42972ff72400eb30cb16fcc&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=5dc0ef4024650742b8ad77a206148064
+http://hlsztemgsplive.miguvideo.com:8080/ws_w/2018/gdws/gdws711/1000/01.m3u8?msisdn=384a546350d6b1868c3b6d3991b3b60f&mdspid=&spid=699054&netType=0&sid=2202428795&pid=2028597139&timestamp=20270101164431&Channel_ID=0116_2600034600-99000-201600010024479&ProgramID=608831231&ParentNodeID=-99&assertID=2202428795&client_ip=116.130.185.162&SecurityKey=20270101164431&promotionId=&mvid=2202428795&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=fdc88d73f00dde20e331b32fc6fedd22&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=21905eb8e7712c2b41d8bf24267f1d8c
 #EXTINF:-1 group-title="超清频道-丰彩",广东卫视超清
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUANGDONG-HQ/G_GUANGDONG-HQ.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",广东卫视超清
@@ -20686,7 +20684,7 @@ http://live.zhengzhouyunmei.com/playlist/874.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",江苏卫视4K
 https://litchi-play-encrypted-site.jstv.com/4klive/jsws4kpro.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",江苏卫视超清
-http://hlsztemgsplive.miguvideo.com:8080/wd_r2/cctv/jiangsuhd/1200/01.m3u8?msisdn=45d12fd35ce6b4831c352cc21b603e72&mdspid=&spid=699067&netType=0&sid=5500199408&pid=2028597139&timestamp=20261231163737&Channel_ID=0116_2600034600-99000-201600010057767&ProgramID=623899368&ParentNodeID=-99&assertID=5500199408&client_ip=114.80.35.221&SecurityKey=20261231163737&promotionId=&mvid=5100156802&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=ecc05b0189f85a7e4e69a3409ac53196&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=dbe00c11a976bb8832d66f70be8916eb
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/cctv/jiangsuhd/1200/01.m3u8?msisdn=384a546350d6b1868c3b6d3991b3b60f&mdspid=&spid=699067&netType=0&sid=5500199408&pid=2028597139&timestamp=20270101164358&Channel_ID=0116_2600034600-99000-201600010096770&ProgramID=623899368&ParentNodeID=-99&assertID=5500199408&client_ip=61.240.29.101&SecurityKey=20270101164358&promotionId=&mvid=5100156802&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=484ba644bbd7de446d5a7b76fb2a8062&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=1720eb6fba762227de4515b9bf375870
 #EXTINF:-1 group-title="超清频道-丰彩",江苏卫视超清
 https://litchi-play-encrypted-site.jstv.com/applive/jswspro.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",江苏卫视超清
@@ -20704,7 +20702,7 @@ http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225613/index.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",江苏卫视超清
 http://zv6.ott.mobaibox.com:6060/gitv/live1/G_JIANGSU-HD-265-5M/G_JIANGSU-HD-265-5M
 #EXTINF:-1 group-title="超清频道-丰彩",江西卫视超清
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/jxwshd/51/20190820/01.m3u8?msisdn=b2a8c031edeaf209a4a1478997a7d0e8&mdspid=&spid=600633&netType=0&sid=5910021492&pid=2028597139&timestamp=20261231163503&Channel_ID=0116_2600034600-99000-201600010056789&ProgramID=783847495&ParentNodeID=-99&assertID=5910021492&client_ip=114.80.35.253&SecurityKey=20261231163503&promotionId=&mvid=5900004351&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=0e5d74d73c088a24631a3f8ec4202137&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=3811b3577dacbda1f2ad9dd062edf098
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/jxwshd/51/20190820/01.m3u8?msisdn=c68c35d07d4016a630add90969c9596f&mdspid=&spid=600633&netType=0&sid=5910021492&pid=2028597139&timestamp=20270101164111&Channel_ID=0116_2600034600-99000-201600010007122&ProgramID=783847495&ParentNodeID=-99&assertID=5910021492&client_ip=61.240.29.16&SecurityKey=20270101164111&promotionId=&mvid=5900004351&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=b0a2625f26ce42e9300ff6af4aa0fd64&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=eeb65f87c3bc017df8f32fe00a479cda
 #EXTINF:-1 group-title="超清频道-丰彩",江西卫视超清
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGXI-HQ/G_JIANGXI-HQ.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",江西卫视超清
@@ -20774,7 +20772,7 @@ http://39.134.67.108/PLTV/88888888/224/3221225943/1.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",深圳卫视超清
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225739/index.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",湖北卫视超清
-http://hlsztemgsplive.miguvideo.com:8080/wd_r2/2018/ocn/hubeiwshd/2000/01.m3u8?msisdn=b2a8c031edeaf209a4a1478997a7d0e8&mdspid=&spid=600633&netType=0&sid=5910022163&pid=2028597139&timestamp=20261231163537&Channel_ID=0116_2600034600-99000-201600010045716&ProgramID=947472496&ParentNodeID=-99&assertID=5910022163&client_ip=114.80.36.11&SecurityKey=20261231163537&promotionId=&mvid=5900004355&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=0034ab65706b844233836f153a0fd810&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=e38591a4688578a2111b845c8a7a2b32
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/2018/ocn/hubeiwshd/2000/01.m3u8?msisdn=c68c35d07d4016a630add90969c9596f&mdspid=&spid=600633&netType=0&sid=5910022163&pid=2028597139&timestamp=20270101164152&Channel_ID=0116_2600034600-99000-201600010018593&ProgramID=947472496&ParentNodeID=-99&assertID=5910022163&client_ip=61.240.29.204&SecurityKey=20270101164152&promotionId=&mvid=5900004355&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=4c37875e6061f8fcd91885f90c8cbdab&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=033998236fbdf16468ab5718f94f5d17
 #EXTINF:-1 group-title="超清频道-丰彩",湖北卫视超清
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HUBEI-HQ/G_HUBEI-HQ.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",湖北卫视超清
@@ -20792,9 +20790,9 @@ http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jb
 #EXTINF:-1 group-title="超清频道-丰彩",湖南卫视超清
 http://112.89.33.6/PLTV/88888973/224/3221225716/10000100000000060000000000334645_0.smil/01.m3u8?fmt=ts2hls,504,01.m3u8,0,7859,0,0&accountinfo=Wti4h1vlszvIgmJ2Rn+JT30YqhIlb959YafU65xwPQuFI6KpBBcFipVQNWSpm9U4cljBwkAKGt2Lq1W8IgjWjgzcX+uhk0/ut3dCvLMCowmYFxT4GHZGgEnkV4czc5R/:20181110091937,END&GuardEncType=2$L
 #EXTINF:-1 group-title="超清频道-丰彩",湖南卫视超清
-http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
-#EXTINF:-1 group-title="超清频道-丰彩",湖南卫视超清
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HUNAN-HQ/G_HUNAN-HQ.m3u8
+#EXTINF:-1 group-title="超清频道-丰彩",湖南卫视超清
+http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",湖南卫视超清
 http://182.150.112.112:2025/hls/57/index.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",湖南卫视超清
@@ -20818,7 +20816,7 @@ http://39.134.67.108/PLTV/88888888/224/3221225974/1.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",贵州卫视超清
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226474/index.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",辽宁卫视超清
-http://hlsztemgsplive.miguvideo.com:8080/wd_r2/2018/ocn/liaoningwshd/2000/01.m3u8?msisdn=b2a8c031edeaf209a4a1478997a7d0e8&mdspid=&spid=600572&netType=0&sid=5910022198&pid=2028597139&timestamp=20261231163400&Channel_ID=0116_2600034600-99000-201600010021850&ProgramID=630291707&ParentNodeID=-99&assertID=5910022198&client_ip=210.51.27.218&SecurityKey=20261231163400&promotionId=&mvid=5101043014&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=fed9c1d2c69c7a3d483f16b6cafb2771&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=d4e92cdda9a8f295e51fdfefe223d6b5
+http://hlsztemgsplive.miguvideo.com:8080/wd_r2/2018/ocn/liaoningwshd/2000/01.m3u8?msisdn=057fdeaaa26d8ea594e429c9f5b01b3b&mdspid=&spid=600572&netType=0&sid=5910022198&pid=2028597139&timestamp=20270101163847&Channel_ID=0116_2600034600-99000-201600010096193&ProgramID=630291707&ParentNodeID=-99&assertID=5910022198&client_ip=61.240.29.29&SecurityKey=20270101163847&promotionId=&mvid=5101043014&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=5633c804714863a09f4415730f6e7db0&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=f3858d418f4beb82cb3ee6b52bd78709
 #EXTINF:-1 group-title="超清频道-丰彩",辽宁卫视超清
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_LIAONING-HQ/G_LIAONING-HQ.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",辽宁卫视超清
@@ -20838,7 +20836,7 @@ http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225618/index.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",重庆卫视超清
 http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226409/index.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",黑龙江卫视超清
-http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/nxjj/51/20251225/01.m3u8?msisdn=b2a8c031edeaf209a4a1478997a7d0e8&mdspid=&spid=600697&netType=0&sid=5910022409&pid=2028597139&timestamp=20261231163431&Channel_ID=0116_2600034600-99000-201600010082863&ProgramID=738906901&ParentNodeID=-99&assertID=5910022409&client_ip=210.51.27.202&SecurityKey=20261231163431&promotionId=&mvid=5900004349&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=fe9b16da21f6041d84a4b0bee872d834&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=d8130e41fb113b04f5a8e161bf681ecb
+http://hlsztemgsplive.miguvideo.com:8080/migu/kailu/nxjj/51/20251225/01.m3u8?msisdn=057fdeaaa26d8ea594e429c9f5b01b3b&mdspid=&spid=600697&netType=0&sid=5910022409&pid=2028597139&timestamp=20270101163920&Channel_ID=0116_2600034600-99000-201600010095033&ProgramID=738906901&ParentNodeID=-99&assertID=5910022409&client_ip=61.240.29.162&SecurityKey=20270101163920&promotionId=&mvid=5900004349&mcid=500020&playurlVersion=WX-A1-9.12.2-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&mtv_session=af1b315b4a33c5648895bd1648354ae2&sv=10004&ct=android&HlsSubType=1&HlsProfileId=1&nphaid=0&encrypt=3de18e9248ee22fb297aad991b56ace0
 #EXTINF:-1 group-title="超清频道-丰彩",黑龙江卫视超清
 https://idclive.hljtv.com:4430/live/hljws_own.m3u8
 #EXTINF:-1 group-title="超清频道-丰彩",黑龙江卫视超清
