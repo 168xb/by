@@ -1,4 +1,4 @@
-TVBox 接口抓取报告  20261231_181839
+TVBox 接口抓取报告  20270101_184615
 ==============================================================
 
 [X4更新专用接口] 
@@ -116,7 +116,7 @@ TVBox 接口抓取报告  20261231_181839
   文件: tvbox/王二小.json
   成功URL: https://9280.kstore.vip/aiwex.json
 
-[摸鱼] okhttp/4.9.3
+[摸鱼] okhttp/3.15
   状态: JSON
   文件: tvbox/摸鱼.json
   成功URL: http://我不是.摸鱼儿.top
@@ -126,10 +126,10 @@ TVBox 接口抓取报告  20261231_181839
   文件: tvbox/潇洒.json
   成功URL: https://9877.kstore.space/sun.json
 
-[嗨哥魔改] okhttp/3.15
-  状态: TEXT
-  文件: tvbox/嗨哥魔改.json
-  成功URL: https://api.hgyx.vip/hgyx.json
+[嗨哥魔改] 
+  状态: FAILED
+  文件: None
+  成功URL: 
 
 [老张] okhttp/3.15
   状态: JSON
@@ -361,10 +361,10 @@ TVBox 接口抓取报告  20261231_181839
   文件: None
   成功URL: 
 
-[HG] okhttp/3.15
-  状态: TEXT
-  文件: tvbox/HG.json
-  成功URL: https://api.hgyx.vip/hgyx.json
+[HG] 
+  状态: FAILED
+  文件: None
+  成功URL: 
 
 [天微] 
   状态: FAILED
