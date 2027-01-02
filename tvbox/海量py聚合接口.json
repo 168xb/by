@@ -97,7 +97,7 @@
       "key": "还行",
       "name": "还行",
       "type": 3,
-      "api": "https://pan.29o.cn/down.php/58019eaac174bc33efa304e43e2898fb.py",
+      "api": "https://pan.vron.cn/down.php/58019eaac174bc33efa304e43e2898fb.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -133,7 +133,7 @@
       "key": "4k-av",
       "name": "💓‍4k-av",
       "type": 3,
-      "api": "https://pan.szfx.top/down.php/21da377c5e328d67e943a2acc1947ff3.py",
+      "api": "http://150.158.52.248/tgyglib/21da377c5e328d67e943a2acc1947ff3.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -158,9 +158,9 @@
     },
     {
       "key": "布布",
-      "name": "🐷布布",
+      "name": "酷喵🐱布布4K（备）",
       "type": 3,
-      "api": "https://meow.668yun.top/api/s/v0Xfu7h1qtUVcXDSvxUvp3gh5BW8E5co/这是布布.py",
+      "api": "https://pan.szfx.top/down.php/ca1d0aee761c0cf8d47d1fddcddb9a30.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -259,7 +259,7 @@
       "key": "甜圈短剧",
       "name": "甜圈短剧",
       "type": 3,
-      "api": "https://pan.vron.cn/down.php/e9c44ed748739aeb4abfdb3408631302.py",
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/hanhan8127/TVBox/main/lib/甜圈短剧.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -302,7 +302,7 @@
     },
     {
       "key": "耐看",
-      "name": "👀耐看┃",
+      "name": "👀耐看",
       "type": 3,
       "api": "https://mpimg.cn/down.php/64822fa89d2b95024b3d621b379dc166.py",
       "searchable": 1,
@@ -347,9 +347,9 @@
     },
     {
       "key": "星芽短剧",
-      "name": "🌟丨星芽丨短剧",
+      "name": "星芽｜短剧",
       "type": 3,
-      "api": "https://chigua.eu.org/py/星芽短剧.py",
+      "api": "https://cnb.cool/luotao-dev/tvbo/-/git/raw/main/py/星芽短剧.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -437,18 +437,18 @@
     },
     {
       "key": "爱听音乐",
-      "name": "爱听｜音乐",
+      "name": "🎤闪电┃爱听",
       "type": 3,
-      "api": "https://cnb.cool/luotao-dev/tvbo/-/git/raw/main/py/爱听音乐.py",
+      "api": "https://mpimg.cn/down.php/b3284feb00815ddd5d7e71e1468d9cf1.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
     },
     {
       "key": "网络直播",
-      "name": "🌇｜网络｜直播",
+      "name": "网络｜直播",
       "type": 3,
-      "api": "https://chigua.eu.org/py/网络直播.py",
+      "api": "https://cnb.cool/luotao-dev/tvbo/-/git/raw/main/py/网络直播.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -815,9 +815,9 @@
     },
     {
       "key": "SZ",
-      "name": "山楂影视",
+      "name": "📺[4K]山楂影视",
       "type": 3,
-      "api": "https://mpimg.cn/down.php/e02034214f0705bfe1e5f4d936f0925f.py",
+      "api": "http://xn--oev29b.top/files/py/山楂影视.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -860,9 +860,9 @@
     },
     {
       "key": "py_文才",
-      "name": "聚合🥇三方🥇文才🥇影视",
+      "name": "文才影视[py]",
       "type": 3,
-      "api": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/py/文才影视.py",
+      "api": "https://clun.top/py/文才影视.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -878,9 +878,9 @@
     },
     {
       "key": "瓜子影视",
-      "name": "💥｜瓜子 | 影视",
+      "name": "酷喵🐱瓜子",
       "type": 3,
-      "api": "https://chigua.eu.org/py/瓜子影视.py",
+      "api": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/py/瓜子.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1573,7 +1573,7 @@
       "key": "咕噜1080p.py",
       "name": "咕噜1080",
       "type": 3,
-      "api": "http://150.158.52.248/tgyg/py/咕噜1080p.py",
+      "api": "http://150.158.52.248/tgyglib/咕噜1080p.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1582,7 +1582,7 @@
       "key": "九合一版",
       "name": "九合一版.py",
       "type": 3,
-      "api": "http://150.158.52.248/tgyg/py/九合一版.py",
+      "api": "http://150.158.52.248/tgyglib/九合一版.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1591,7 +1591,7 @@
       "key": "各种豆采集.py",
       "name": "各种豆采集",
       "type": 3,
-      "api": "http://150.158.52.248/tgyg/py/各种豆采集.py",
+      "api": "http://150.158.52.248/tgyglib/各种豆采集.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1600,7 +1600,7 @@
       "key": "初见影视.py",
       "name": "初见影视.py",
       "type": 3,
-      "api": "http://150.158.52.248/tgyg/py/初见影视.py",
+      "api": "http://150.158.52.248/tgyglib/初见影视.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -3221,6 +3221,24 @@
       "name": "👌聚合4K[4k]",
       "type": 3,
       "api": "https://gh-proxy.com/https://raw.githubusercontent.com/energy65/yl-zy/main/111_聚合4K.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "开心果",
+      "name": "开心果",
+      "type": 3,
+      "api": "https://mpimg.cn/down.php/620f57c1d2f9be766dfcf5eac230b5c1.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "mino",
+      "name": "山楂影视",
+      "type": 3,
+      "api": "https://mpimg.cn/down.php/e02034214f0705bfe1e5f4d936f0925f.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
